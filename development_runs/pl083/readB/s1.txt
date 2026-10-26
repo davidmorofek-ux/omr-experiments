@@ -1,0 +1,28 @@
+key 3#
+meter 6/8
+bar 1
+  a: 4:=B5+=E5+=B4 8r 8:=E4 8:=G4 8:=B4
+  b1: 4:=C2+=C3 4:=G3 4:=D4
+  b2: 4r 2:=C3
+// b1 conf=M
+bar 2
+  a: 8:=A4 8:=E4 8:=A4 8:=E5 8:=A4 8:=A5
+  b: 4:=F3+=C4 4r 4:=Fn2+=Fn3
+// b2 conf=M
+bar 3
+  a: 4:=Fn6+=A5+=Fn5 8r 8:=A4 8:=F5 8:=A5
+  b1: 4:=D2+=D3 4:=A3 4:=E4
+  b2: 4r 2:=D3
+// b3 conf=L accidentals
+bar 4
+  a: 4:=B5+=Fn5+=B4 8r 8:=B4 8:=F5 8:=B5
+  b: 4:=D4 4:=Gn3 4:=Gn4
+// b4 conf=L
+bar 5
+  a: 4:=D6+=F5+=D5 8r 8:=Cn6 8:=A5 8:=D6
+  b: 4:=A4+=Cn4 4:=C4 4:=Fn4
+// b5 conf=L
+bar 6
+  a: 8:=Cn6 8:=A5 8:=Fn5 8:=Cn5 8:=A4 8:=D5
+  b: 4:=A4 4r 4r
+// b6 conf=M

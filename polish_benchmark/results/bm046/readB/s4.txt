@@ -1,0 +1,24 @@
+key 2-
+meter 3/4
+bar 21
+  a: 16:=A6 16:=Bn5 16:=D6 16:=F6 16:=F#6 16:=G6 16:=C7 16:=E7 8:=G7 8r
+  b: 8:=E3 8r 2:=B3+=C4+=G4
+// b21 conf=L 8va start uncertain (applied from G5 after F#6); chord heads guessed
+bar 22
+  a1: 2.:=A5+=C6+=E6+=A6
+  a2: 4r 12r 12:=F5+=G4 12r 4:=C6+=C5
+  b: 8:=F2+=F1 8r 12:=En3+=En2 12r 12:=A3+=A2 4r
+// b22 conf=L middle chords staff assignment guessed
+bar 23
+  a1: 2.:=G6+=E6+=C6+=A5
+  a2: 4r 12r 12:=G4+=A3 12r 4:=E5+=E4
+  b: 8:=G2+=G1 8r 12:=F#3+=F#2 12r 12:=B3+=B2 4r
+// b23 conf=L
+bar 24
+  a: 4r 8r 16:=F4 16:=C5 16:=D5 16:=E5 16:=F5 16:=C6 16:=E6
+  b: 8:=A2+=A1 8r 2:=F3+=C4+=E4
+// b24 conf=L unresolved-sum (13 sixteenths printed)
+bar 25
+  a: 16:=D6 16:=F5 16:=B5 16:=D6 16:=En6 16:=F6 16:=B6 16:=D7 8:=F7 8r
+  b: *clefG2 8:=G4 8r 2:=D5+=F5+=A5
+// b25 conf=M

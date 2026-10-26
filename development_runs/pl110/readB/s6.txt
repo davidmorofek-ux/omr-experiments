@@ -1,0 +1,22 @@
+key 6-
+meter 3/4
+bar 25
+  a: 12r 12:=Dn6 12:=F6 12r 12:=En6 12:=Gn6 12r 12:=D6 12:=F6
+  b: 12:=En6+=C6 12r 12r 12:=G6+=E6 12r 12r 12:=E6+=C6 12r 12r
+// b25 conf=L triplet groups chord+2 notes beamed cross staff; rests in b and a first slot not printed, chord flags seen; chord 2 G6/E6 uncertain
+bar 26
+  a: 12r 12:=En6 12:=Gn6 12r 12:=Dn6 12:=F6 12r 12:=En6 12:=Gn6
+  b: 12:=G-6+=E6 12r 12r 12:=En6+=C6 12r 12r 12:=G-6+=E-6 12r 12r
+// b26 conf=L same structure as 25; 8va on b so sounding pitch written
+bar 27
+  a: 12r 12:=Dn6 12:=F6 12r 12:=En6 12:=Gn6 12r 12:=An6 12:=Cn7
+  b: 12:=En6+=C6 12r 12r 12:=G-6+=E6 12r 12r 12:=Bn6+=A-6 12r 12r
+// b27 conf=L same structure; last chord B/A with natural and flat
+bar 28
+  a: 4r 4r 4:=F6
+  b: 8:=En7+=C7 8r 4r 4r
+// b28 conf=M high note F6 four ledger lines, chord under 8va
+bar 29
+  a: 4r 4:=F4 4r
+  b: 4:=F5 4r *clefF4 4:=F3
+// b29 conf=L stray ledger lines near heads, F4 and F5 read from head position

@@ -1,0 +1,573 @@
+{
+ "reference": "dataset kern (btrkeks/polish-scores)",
+ "notes": {
+  "notes_ref": 509,
+  "notes_pred": 413,
+  "pitch_correct": 0.7525,
+  "exact": 0.7485,
+  "pitch_errors": 22,
+  "accidental_errors": 4,
+  "duration_errors": 2,
+  "missing": 100,
+  "extra": 4,
+  "cross_staff": 0,
+  "bars_ref": 20,
+  "bars_pred": 16,
+  "bar_length_errors": 4
+ },
+ "text": {
+  "raw": {
+   "CER": 0.277,
+   "SER": 0.3131,
+   "LER": 0.4572
+  },
+  "normalised": {
+   "CER": 0.2645,
+   "SER": 0.2878,
+   "LER": 0.3921
+  }
+ },
+ "marks": {
+  "slur": {
+   "ref": 63,
+   "pred": 54,
+   "correct": 44,
+   "precision": 0.815,
+   "recall": 0.698,
+   "f1": 0.752
+  },
+  "tie": {
+   "ref": 11,
+   "pred": 10,
+   "correct": 10,
+   "precision": 1.0,
+   "recall": 0.909,
+   "f1": 0.952
+  },
+  "beam": {
+   "ref": 188,
+   "pred": 187,
+   "correct": 187,
+   "precision": 1.0,
+   "recall": 0.995,
+   "f1": 0.997
+  },
+  "articulation": {
+   "ref": 6,
+   "pred": 0,
+   "correct": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  }
+ },
+ "error_kinds": {
+  "accidental": 4,
+  "pitch": 22,
+  "extra": 4,
+  "duration": 2,
+  "missing": 100,
+  "bar": 4
+ },
+ "per_bar": {
+  "1": {
+   "accidental": 2,
+   "mark:beam": 1,
+   "mark:slur": 2
+  },
+  "2": {
+   "pitch": 5,
+   "mark:slur": 4
+  },
+  "3": {
+   "accidental": 2,
+   "pitch": 1
+  },
+  "4": {
+   "pitch": 5
+  },
+  "6": {
+   "pitch": 5
+  },
+  "7": {
+   "extra": 1,
+   "mark:slur": 1
+  },
+  "8": {
+   "pitch": 5
+  },
+  "10": {
+   "mark:slur": 1
+  },
+  "11": {
+   "mark:slur": 2
+  },
+  "12": {
+   "mark:slur": 3
+  },
+  "13": {
+   "mark:slur": 3
+  },
+  "14": {
+   "pitch": 1,
+   "mark:slur": 2
+  },
+  "15": {
+   "duration": 1,
+   "missing": 1,
+   "extra": 3,
+   "mark:slur": 5,
+   "mark:tie": 1
+  },
+  "16": {
+   "duration": 1,
+   "mark:slur": 3,
+   "mark:articulation": 6
+  },
+  "17": {
+   "missing": 28,
+   "bar": 1
+  },
+  "18": {
+   "missing": 23,
+   "bar": 1
+  },
+  "19": {
+   "missing": 22,
+   "bar": 1
+  },
+  "20": {
+   "missing": 26,
+   "bar": 1
+  }
+ },
+ "examples": [
+  [
+   "1",
+   "1",
+   "accidental",
+   "B#4",
+   "B4"
+  ],
+  [
+   "1",
+   "1",
+   "accidental",
+   "B#3",
+   "B3"
+  ],
+  [
+   "2",
+   "1",
+   "pitch -7 steps",
+   "F#6",
+   "F#5"
+  ],
+  [
+   "2",
+   "1",
+   "pitch -7 steps",
+   "G#6",
+   "G#5"
+  ],
+  [
+   "2",
+   "1",
+   "pitch -7 steps",
+   "F#6",
+   "F#5"
+  ],
+  [
+   "2",
+   "1",
+   "pitch -7 steps",
+   "B5",
+   "B4"
+  ],
+  [
+   "2",
+   "1",
+   "pitch +7 steps",
+   "B5",
+   "B6"
+  ],
+  [
+   "3",
+   "1",
+   "accidental",
+   "B#4",
+   "B4"
+  ],
+  [
+   "3",
+   "1",
+   "accidental",
+   "B#3",
+   "B3"
+  ],
+  [
+   "3",
+   "1",
+   "pitch -2 steps",
+   "E5",
+   "C#5"
+  ],
+  [
+   "4",
+   "1",
+   "pitch -7 steps",
+   "F#6",
+   "F#5"
+  ],
+  [
+   "4",
+   "1",
+   "pitch -7 steps",
+   "G#6",
+   "G#5"
+  ],
+  [
+   "4",
+   "1",
+   "pitch -7 steps",
+   "F#6",
+   "F#5"
+  ],
+  [
+   "4",
+   "1",
+   "pitch -7 steps",
+   "B5",
+   "B4"
+  ],
+  [
+   "4",
+   "1",
+   "pitch +7 steps",
+   "B5",
+   "B6"
+  ],
+  [
+   "6",
+   "1",
+   "pitch -7 steps",
+   "E7",
+   "E6"
+  ],
+  [
+   "6",
+   "1",
+   "pitch -7 steps",
+   "A6",
+   "A5"
+  ],
+  [
+   "6",
+   "1",
+   "pitch -7 steps",
+   "C#7",
+   "C#6"
+  ],
+  [
+   "6",
+   "1",
+   "pitch -7 steps",
+   "A6",
+   "A5"
+  ],
+  [
+   "6",
+   "1",
+   "pitch -7 steps",
+   "E6",
+   "E5"
+  ],
+  [
+   "7",
+   "1",
+   "extra",
+   "F#5",
+   "1"
+  ],
+  [
+   "8",
+   "1",
+   "pitch -7 steps",
+   "E7",
+   "E6"
+  ],
+  [
+   "8",
+   "1",
+   "pitch -7 steps",
+   "B6",
+   "B5"
+  ],
+  [
+   "8",
+   "1",
+   "pitch -7 steps",
+   "C#7",
+   "C#6"
+  ],
+  [
+   "8",
+   "1",
+   "pitch -7 steps",
+   "B6",
+   "B5"
+  ],
+  [
+   "8",
+   "1",
+   "pitch -7 steps",
+   "E6",
+   "E5"
+  ],
+  [
+   "14",
+   "1",
+   "pitch -1 steps",
+   "F#3",
+   "E3"
+  ],
+  [
+   "15",
+   "0",
+   "duration",
+   "G1",
+   "1/2",
+   "1/4"
+  ],
+  [
+   "15",
+   "0",
+   "missing",
+   "G1",
+   "1"
+  ],
+  [
+   "15",
+   "1",
+   "extra",
+   "B2",
+   "1"
+  ],
+  [
+   "15",
+   "1",
+   "extra",
+   "E3",
+   "1"
+  ],
+  [
+   "15",
+   "1",
+   "extra",
+   "B3",
+   "1"
+  ],
+  [
+   "16",
+   "1",
+   "duration",
+   "E3",
+   "2",
+   "2/3"
+  ],
+  [
+   "17",
+   "0",
+   "missing",
+   "F#1",
+   "1/4"
+  ],
+  [
+   "17",
+   "0",
+   "missing",
+   "A2",
+   "1/4"
+  ],
+  [
+   "17",
+   "0",
+   "missing",
+   "E2",
+   "1/4"
+  ],
+  [
+   "17",
+   "0",
+   "missing",
+   "C2",
+   "1/4"
+  ],
+  [
+   "17",
+   "0",
+   "missing",
+   "F#1",
+   "1/2"
+  ],
+  [
+   "17",
+   "0",
+   "missing",
+   "F#2",
+   "1"
+  ],
+  [
+   "17",
+   "0",
+   "missing",
+   "C3",
+   "1"
+  ],
+  [
+   "17",
+   "0",
+   "missing",
+   "E3",
+   "1"
+  ],
+  [
+   "17",
+   "0",
+   "missing",
+   "A3",
+   "1"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "E3",
+   "1"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "A3",
+   "1"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "C4",
+   "1"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "E4",
+   "1"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "E6",
+   "1"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "A5",
+   "1/4"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "C6",
+   "1/4"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "A5",
+   "1/4"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "E5",
+   "1/4"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "E5",
+   "1"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "A4",
+   "1/4"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "C5",
+   "1/4"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "A4",
+   "1/4"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "E4",
+   "1/4"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "E4",
+   "1"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "A3",
+   "1/4"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "C4",
+   "1/4"
+  ],
+  [
+   "17",
+   "1",
+   "missing",
+   "A3",
+   "1/4"
+  ]
+ ],
+ "post_hoc": {
+  "note": "Reference has 20 bars; the page image shows 16 (orchestrator checked the full page). 99 reference notes in bars 17-20 are not on the image. On-page figures exclude them.",
+  "pitch_on_page": 0.9341,
+  "exact_on_page": 0.9293
+ }
+}

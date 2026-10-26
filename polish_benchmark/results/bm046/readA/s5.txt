@@ -1,0 +1,32 @@
+key 2-
+meter 3/4
+bar 26
+  a: <"meno"> <f> 8r (4:=C5+=C6 8:=D-5+=D-6L) 8:=E5+=E6 8:=F5+=F6J
+  b1: 4:=C-3 (4:=D-4 4:=G-4)
+  b2: 4r 2:=B-3+=D-4
+// b26 conf=M lower staff stays bass clef (no clef sign seen); D-4 on black head not printed (carried from chord flat)
+bar 27
+  a: 4.:=A-5+=A-6 8:=G-5+=G-6 8:=F5+=F6L 8:=F-5+=F-6J
+  b1: 4:=B2 (4:=D-4 4:=G-4)
+  b2: 4r 2:=B3+=D-4
+// b27 conf=M hollow D4 follows flatted black D4 in same bar -> D-4
+bar 28
+  a: 4.:=E5+=E6 8:=E--5+=E--6 8:=D-5+=D-6L 8:=Cn5+=Cn6J
+  b1: 4:=F3+=F2 (4:=D-4 4:=G-4)
+  b2: 4r 2:=B-3+=D-4
+// b28 conf=M double flats on E pair; D-4 on black head not printed
+bar 29
+  a: 4.:=C-5+=C-6 8:=B4+=B5 8:=A-4+=A-5L 8:=G-4+=G-5J
+  b1: 4:=F-3+=F-2 (4:=B-3 4:=D-4)
+  b2: 4r 2:=B3+=G3
+// b29 conf=M
+bar 30
+  a: <p> 4.:=F4+=F5 8:=Gn4+=Gn5L 8:=G#4+=G#5 8:=A4+=A5J
+  b1: 4:=E3+=E2 (4:=An3 4:=C4)
+  b2: 4r 2:=A3+=E3
+// b30 conf=M lower hollow chord A3+E3 uncertain
+bar 31
+  a: 4.:=C5+=C6 8:=B4+=B5L 8:=A4+=A5 8:=B4+=B5J
+  b1: 4:=D2 (4:=F3 4:=B3)
+  b2: 4r 2:=D3+=F3
+// b31 conf=H

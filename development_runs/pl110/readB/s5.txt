@@ -1,0 +1,18 @@
+key 6-
+meter 3/4
+bar 21
+  a: 8:=D-6+=En5 8:=B5+=D5 8:=A-4+=Cn4 8:=G4+=B3
+  b: 4r 8:=Cn5+=En4 8:=B4+=D-4 4r
+// b21 conf=L a has no rest in beat 2, sums short; clef to bass at end of bar
+bar 22
+  a: 8:=F4+=An3 8r 6r 12:=En3 12:=F3 12:=An3 12:=Bn3
+  b: *clefF4 4r 8:=F2+=F1 8r 4r
+// b22 conf=M triplet 6r+12 then 3x12
+bar 23
+  a: 12:=E4+=Cn4 12:=Dn4 12:=F4 12:=G4+=E4 12:=En4 12:=Gn4 12:=F4 12:=An4 12:=Bn4
+  b: 8:=E4+=Cn4 8r 8:=G4+=E4 8r 4r
+// b23 conf=L cross-staff chords from bass staff written in a (beam owner) and b (flagged); treble clef at bar end
+bar 24
+  a: 12:=E5+=C5 12:=Dn5 12:=F5 12:=G5+=E5 12:=En5 12:=Gn5 12:=F5 12:=An5 12:=Bn5
+  b: *clefG2 8:=E5+=C5 8r 8:=G5+=E5 8r 4r
+// b24 conf=M same cross-staff treatment

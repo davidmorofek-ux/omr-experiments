@@ -1,0 +1,18 @@
+key 2#
+meter 4/4
+bar 7
+  a: 4:=D4+=F4+=B4 4:=D4+=F4+=B4 8:=E4+=G4+=C5 8:=A4 8:=F4 8:=G4
+  b: 4:=B2 4:=B3 4:=B2 4:=B3
+// b7 conf=M chord pitches
+bar 8
+  a: 8:=E4 8:=F4 8:=D4 8:=E4 4:=D4+=F4 4:=F4+=D5
+  b: 4:=B2 4:=B3 4:=B2 4:=B3
+// b8 conf=M
+bar 9
+  a: 4:=D4+=F4 4:=F4+=C5 4:=D4+=F4 4:=F4+=B4
+  b: 4:=A2 4:=A3 4:=G2 4:=G3
+// b9 conf=M
+bar 10
+  a: 8:=B3+=E#4+=G#4 8:=A#4 8:=F4 8:=G4 4:=C4+=F4+=A4 4:=A#3+=C4+=F4
+  b: 4:=C2 4:=C3 4:=F2 4:=F3
+// b10 conf=M sharps on chord uncertain

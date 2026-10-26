@@ -1,0 +1,41 @@
+key 0
+meter 3/8
+bar 19
+  a1: (4:=F4 16:=E4L 16:=B-4J
+  a2: 8r 8:=B-3+=C#4L 8:=B3+=C4J
+  b: <"sotto-voce"> 8r (8:=G3'L 8:=G3'J)
+// b19 conf=L accidentals on lower chords uncertain
+bar 20
+  a1: 8.:=B-4L 16:=A4 16:=F4 16:=D4J)
+  a2: 8:=C#4+=G#3L 8:=D4+=A3J
+  b: (8:=F3L 16:=F2J) 16r 8r
+// b20 conf=L a2 sums 2/8, no third event printed; accidentals uncertain
+bar 21
+  a: (4:=C4 16:=B3L 16:=F4J
+  b1: 8r (8:=G3'L 8:=G3'J)
+  b2: 8r 8:=F#3+=D3L 8:=F3+=D3J
+// b21 conf=M
+bar 22
+  a: 8.:=F4L 16:=E4 16:=C4 16:=A3J)
+  b1: 8:=G#3+=D3:L 16:=A3+=E3J 16r 8r
+  b2: (8:=C3L 16:=C2J) 16r 8r
+// b22 conf=L arpeggio, accidentals at left unclear
+bar 23
+  a: 8:=E4L (8:=D#4+=A#3 8:=G4+=Dn4+=G3J
+  b: <cresc.> 8r (8:=B2L 8:=B-2J
+// b23 conf=M
+bar 24
+  a: 8:=C#4+=G3L 8:=Fn4+=Cn4+=Fn3^ 8:=E4+=C4+=E3J)
+  b: 8:=A2L 8:=A-2 8:=G2J)
+// b24 conf=L
+bar 25
+  a1: 8.:=D4+=C4L 16:=E4 16:=F4 16:=G4J
+  a2: 8r 8r 8:=B3
+  b1: <sf> <dim.> 8.:=D3L 16:=E3 16:=F3 16:=G3J
+  b2: 16:=F#2L 16:=A2J 8:=G2L 8:=G1J
+// b25 conf=L small head near B3 ignored
+bar 26
+  a: (8:=G4+=B3L 8:=C4J) 8:=G3[
+  b1: 8:=F3L 8:=E3J 8r
+  b2: 8:=C2L 8:=C3J 8r
+// b26 conf=L b1 sums 2/8

@@ -1,0 +1,22 @@
+key 6-
+meter 3/4
+clef b F4 @22
+clef b G2 @24
+bar 21
+  a: (8:=D-6+=En5L 8:=B5+=D5J) 4r (8:=A-4+=Cn4L 8:=G4+=B3J
+  b: 4r (8:=Cn5+=En4L 8:=B4+=D-4J) 4r
+// b21 conf=H upper pairs on beats 1 and 3, 4r fills beat 2 (above lower eighths); bass clef sign printed after last rest
+bar 22
+  a: 8:=F4+=An3) 8r 6r (12:=En3 12:=F3L 12:=An3 12:=Bn3J)
+  b: 4r 8:=F2+=F1 8r 4r
+// b22 conf=M triplet 3: quarter rest + flagged E3 as 6r 12; beamed three F3 A3n B3n; lower staff bass clef
+bar 23
+  a: <"cresc.-sempre-e-stringendo"> 12rL 12:=Dn4 12:=F4J 12rL 12:=En4 12:=Gn4J 12:=F4L 12:=An4 12:=Bn4J
+  b1: <"marc."> 12:=En4L 12r 12rJ 12:=G4L 12r 12rJ 4r
+  b2: 8:=Cn4 8r 8:=E4 8r 4r
+// b23 conf=M beamed triplets cross staff: lower chords stem-up top heads (E4, G4) beam with upper notes (12r placeholders in a for those); stem-down flagged eighths C4, E4; lower staff bass clef, treble clef sign printed at end of bar
+bar 24
+  a: 12rL 12:=Dn5 12:=F5J 12rL 12:=En5 12:=Gn5J 12:=F5L 12:=An5 12:=Bn5J
+  b1: 12:=E5L 12r 12rJ 12:=G5L 12r 12rJ 4r
+  b2: 8:=Cn5 8r 8:=E5 8r 4r
+// b24 conf=M same cross-staff structure as b23, lower staff treble

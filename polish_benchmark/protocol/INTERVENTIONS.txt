@@ -1,0 +1,5 @@
+bm006 ADDSTAFF=258:338 GROUP=2; bm008 ADDSTAFF=1420:1499 GROUP=2; bm023 GROUP=2 (image-only staff fixes)
+bm006 meter 4/4 -> 2/4 after readers (consensus of reader sums)
+bm022 meter 2/4 -> 3/4 (reader consensus S2-S4), S1 re-read; key 4- from S3 per facts
+bm046 meter 4/4 -> 3/4 (reader consensus S1-S3)
+bm069 meter 4/4 -> 3/8 (all readers)

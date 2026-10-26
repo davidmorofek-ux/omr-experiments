@@ -1,0 +1,15 @@
+key 3-
+meter 3/4
+clef b G2 @9
+bar 9
+  a: 4.:=G4 (16:=C5L 16:=Bn4J) (16:=D5L 16:=C5 16:=E5 16:=D5J)
+  b: <fp> (8:=E4+=C4L 8:=G3J) (8:=E4+=C4L 8:=G3 8:=E4+=C4 8:=G3J)
+// b9 conf=M low-note G3 below 2nd ledger
+bar 10
+  a: (16:=F5L 16:=E5 16:=G5 16:=F5J) (16:=A5L 16:=G5 16:=F5 16:=E5J) (16:=D5L 16:=C5 16:=Bn4 16:=C5J)
+  b: (8:=E4+=C4L 8:=G3J) (8:=E4+=C4L 8:=G3 8:=E4+=C4 8:=G3J)
+// b10 conf=M
+bar 11
+  a: qq32:=G5 qq32:=A5 qq32:=B5 (8.:=A5L 16:=G5J) 4:=G5 *clefF4 8r 8:=G3
+  b: (8:=Bn3+=D4+=F4L 8:=G4J) (8:=B3+=D4+=F4L 8:=G4 8:=B3+=D4+=F4 8:=G4J)
+// b11 conf=M grace pitches and 3-note chords uncertain

@@ -1,0 +1,90 @@
+{
+ "agents": {
+  "bm080": 21,
+  "bm006": 29,
+  "bm046": 25,
+  "bm003": 21,
+  "bm023": 21,
+  "bm102": 17,
+  "bm069": 25,
+  "bm008": 17,
+  "bm091": 17,
+  "bm022": 23
+ },
+ "roles": {
+  "seg": 10,
+  "verify": 51,
+  "read": 104,
+  "marks": 51
+ },
+ "tools": {
+  "Read": 2205,
+  "Bash": 553,
+  "SubagentHandback": 216,
+  "Write": 6
+ },
+ "programs": {
+  "zoom.py": 17,
+  "cd": 71,
+  "check.py": 270,
+  "render.py": 120,
+  "tiles.py": 187,
+  "pitchcheck.py": 74,
+  "cat": 7,
+  "ls": 12,
+  "python3": 12,
+  "sed": 4,
+  "e6.py": 2,
+  "crop.py": 3
+ },
+ "flags": [
+  {
+   "job": "bm008",
+   "agent": "aa326724edba2a521",
+   "prompt": "marks_s2.md",
+   "tool": "Bash",
+   "flag": "omr-or-network",
+   "arg": "cd /home/claude/omr/jobs/bm008/readA && python3 - <<'E'\ns=open('s2.txt').read()\nr=[(\"a1: 32:=G4 8..:=F4 2:\",\"a1: 32:=G4L 8..:=F4J 2:\"),\n(\"a2: 4:=A#3\",\"a2: <\\\"legato.\\\"> 4:=A#3\"),\n(\"b1: 4r 4:=C4\",\"b1: 4r <p> 4:=C4\"),\n(\"4:=C3+=F2\",\"4:=C3]+=F2\"),\n(\"a: 8..:=B5+=F5+=B4 32:=E5 28:=E5 28:=E5 28:=E5 28:=E5 "
+  },
+  {
+   "job": "bm008",
+   "agent": "aa326724edba2a521",
+   "prompt": "marks_s2.md",
+   "tool": "SubagentHandback",
+   "flag": "omr-or-network",
+   "arg": "{\"message\": \"bm008 s2 marks done in /home/claude/omr/jobs/bm008/readA/s2.txt. Beam groups: 10 (2 in bar 2, 8 in bar 3). Slurs: 4 (one from A5 runs off the right edge, open for the next system). Ties: 1 (C3 closing at the start of bar 2). Words/dynamics: 4 (legato, p, pp, equalmente). pitchcheck unch"
+  },
+  {
+   "job": "bm003",
+   "agent": "a2596de42bcc2e2b8",
+   "prompt": "seg.md",
+   "tool": "Bash",
+   "flag": "omr-or-network",
+   "arg": "cd /home/claude/omr/jobs/bm003; python3 - <<'E'\nimport json\nB={1:[935,1341,1744,2152],2:[738,1089,1442,1794,2155],3:[828,1274,1704,2152],4:[835,1269,1716,2146],5:[738,1089,1442,1794,2145]}\ns=[{\"system\":i,\"x0\":None,\"staves\":[{\"clef\":\"G2\",\"name\":\"\"},{\"clef\":\"F4\",\"name\":\"\"}],\"key\":\"3#\",\"barlines\":[{\"x\""
+  },
+  {
+   "job": "bm003",
+   "agent": "a787ea51797104af3",
+   "prompt": "marks_s1.md",
+   "tool": "Bash",
+   "flag": "omr-or-network",
+   "arg": "cd /home/claude/omr/jobs/bm003/readA && python3 - <<'E'\ns=open('s1.txt').read()\nR=[(\"a1: 4r 4:=E4 4:=F4\",'a1: <\"ben-legato\"> 4r (4:=E4 4:=F4'),\n(\"a2: 12r 12:=A3 12:=C4 12:=E4 12:=A3 12:=C4 12:=F4 12:=A3 12:=C4\",\"a2: 12r 12:=A3L 12:=C4J 12:=E4L 12:=A3 12:=C4J 12:=F4L 12:=A3 12:=C4J\"),\n(\"  b: 2.:=A2\\n"
+  },
+  {
+   "job": "bm003",
+   "agent": "a787ea51797104af3",
+   "prompt": "marks_s1.md",
+   "tool": "SubagentHandback",
+   "flag": "omr-or-network",
+   "arg": "{\"message\": \"bm003 s1 done (/home/claude/omr/jobs/bm003/readA/s1.txt). check.py and pitchcheck.py passed (\\\"unchanged\\\"). 11 beam groups (all in a2), 6 slurs, 2 ties (A2 bars 1-2, A2 bars 3-4), 2 words: <p> on staff b, <\\\"ben-legato\\\"> on a1. Unsure: ben-legato staff (printed above system); b slur o"
+  },
+  {
+   "job": "bm008",
+   "agent": "aef1ed7184a5fc4b1",
+   "prompt": "seg.md",
+   "tool": "Bash",
+   "flag": "omr-or-network",
+   "arg": "cat > /home/claude/omr/jobs/bm008/facts.json <<'E'\n{\"key\":\"2#\",\"meter\":\"4/4\",\"meter_printed\":false,\"tuplets\":\"Many printed groups: S1 treble run with fingering numbers and a printed 5 before bar 1480; S2 printed 7 and 5 (treble), printed 5 (bass, twice); S3 treble printed 3 and 7 (several); S4 trebl"
+  }
+ ]
+}

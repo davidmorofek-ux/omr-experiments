@@ -1,0 +1,27 @@
+key 6-
+meter 3/4
+bar 11
+  a: 4:=B5[+=D5[ 8.:=B5]+=D5]L 16:=B5+=D5J 4:=A5[+=C5[
+  b1: 4:=F-3+=F-2 (4:=A3 4:=C4)
+  b2: 4r 4:=A3+=F3 4r
+// b11 conf=M lower inner chord reading (stem down third)
+bar 12
+  a: <"poco-a-poco-cresc."> 8:=A5]+=C5]L (8:=A5+=C5 8:=C6+=Dn5) 8:=A5+=C5 8:=F5+=A4 8:=D5+=F4J
+  b1: 4:=Fn3+=Fn2 (4:=A3 4:=Dn4)
+  b2: 4r 4:=A3+=F3 4r
+// b12 conf=M
+bar 13
+  a: 8r (8:=E5+=G4L 8:=F5+=B4 8:=E5+=G4 8:=G5+=B4 8:=E5+=G4J)
+  b1: 4:=G3+=G2 (4:=B3 4:=E4)
+  b2: 4r 4:=B3+=G3 4r
+// b13 conf=M
+bar 14
+  a: 8r (8:=G5+=E6L 8:=An5+=G6) 8:=G5+=E6' 8:=Cn6+=E5' 8:=A5+=Cn5'J
+  b1: 4:=Cn3+=Cn2 (4:=An3 4:=E4)
+  b2: 4r 4:=An3+=G3 4r
+// b14 conf=M
+bar 15
+  a: 8r (8:=B5+=D5L 8:=Cn6+=F5) 8:=B5+=D5' 8:=D6+=F5' 8:=B5+=D5'J
+  b1: 4:=D3+=D2 (4:=F3 4:=B3)
+  b2: 4r 4:=F3+=D3 4r
+// b15 conf=M

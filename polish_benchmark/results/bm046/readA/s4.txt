@@ -1,0 +1,25 @@
+key 2-
+meter 3/4
+clef b G2 @25
+bar 21
+  a: 16:=A6L) (16:=Bn5 16:=C6 16:=E6J 16:=F#6L 16:=G6 16:=C7 16:=E7J 8:=G7) 8r
+  b: 8:=E3 8r 2:=B3+=C4+=G4
+// b21 conf=M 8va start read at the G5 head (8 sign sits over it, F#6 left of it unraised); B3 C4 G4 chord counted by ovals
+bar 22
+  a1: 2.:=A5+=C6+=E6+=A6
+  a2: 4.r 8:=F4+=F5L 8r 8:=C5+=C6J
+  b: 8:=F1+=F2 8r 8:=En2+=En3L 8r 8:=A2+=A3J 8r
+// b22 conf=M 8va over whole bar, a2 heads are cross-staff eighths beamed to the bass group, raised with the 8va; last a2 chord has no flag drawn, taken as eighth
+bar 23
+  a1: 2.:=G5+=B5+=E6+=G6
+  a2: 4.r 8:=G3+=G4L 8r 8:=E4+=E5J
+  b: 8:=G1+=G2 8r 8:=F#2+=F#3L 8r 8:=B2+=B3J 8r
+// b23 conf=M 8va ends by hook after the chord, a2 not raised; a2 lower heads counted by ledger lines
+bar 24
+  a: 4r 16r (16:=F4L 16:=C5 16:=D5J 16:=E5L 16:=F5 16:=C6 16:=E6J
+  b: 8:=A1+=A2 8r 2:=F3+=C4+=E4
+// b24 conf=M rest before the sixteenths read as sixteenth rest (double flag); treble clef printed at bar end, applied from bar 25
+bar 25
+  a: 16:=D6L) (16:=F5 16:=B5 16:=D6J 16:=En6L 16:=F6 16:=B6 16:=D7J 8:=F7) 8r
+  b: 8:=G4 8r 2:=D5+=G5+=B5
+// b25 conf=M 8va starts at the natural-sign group; lower staff read in treble (chord D5 G5 B5); bass clef printed at bar end for next system, not written

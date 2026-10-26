@@ -1,0 +1,14 @@
+key 3-
+meter 3/4
+bar 1
+  a: qq32:=E4 qq32:=G4 qq32:=C5 (8.:=E5^L 16:=D5J) 2:=C5
+  b: <f> <"con-espressione"> qq32:=C2 qq32:=E2 qq32:=G2 8:=C3L 8:=C4+=E4J' 8:=C4+=E4L' 8:=C4+=E4' 8:=C4+=E4' 8:=C4+=E4J'
+// b1 conf=M bass C3 undotted single beam
+bar 2
+  a: qq32:=G4 qq32:=C5 qq32:=E5 (8.:=G5^L 16:=F5J) 2:=E5
+  b: qq32:=C2 qq32:=E2 qq32:=G2 8:=C3L 8:=C4+=E4J' 8:=C4+=E4L' 8:=C4+=E4' 8:=C4+=E4' 8:=C4+=E4J'
+// b2 conf=M grace order G4 C5 E5
+bar 3
+  a: qq32:=C5 qq32:=E5 qq32:=G5 4:=C5+=C6 4:=E5+=E6 16r (32:=E6L 32:=F6 32:=G6 32:=F6 32:=E6 32:=D6J)
+  b: qq32:=C2 qq32:=E2 qq32:=G2 8:=C3L 8:=C4+=E4J' 8:=C4+=E4L' 8:=C4+=E4' 8:=C4+=E4' 8:=C4+=E4J'
+// b3 conf=M run E6-D6 32nds, 16th rest; bass clef to G2 at bar end, no notes after

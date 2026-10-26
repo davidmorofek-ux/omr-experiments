@@ -1,0 +1,33 @@
+key 0
+meter 3/8
+bar 1
+  a1: 16:=E4[L 16:=E4] 16:=D#4 (16:=E4+=C#4+=G3 16:=F4+=Dn4+=A3 16:=G4+=E4+=B-3J
+  a2: 16r 8:=A3 8.r
+  b: <"crescendo-molto"> 16r (16:=C3L 16:=B2 16:=B-2 16:=A2 16:=G2J
+// b1 conf=L pickup of 6 sixteenths; chords and A3 stem-down 8th uncertain
+bar 2
+  a1: 8:=A3+=A4L 16:=B3+=E#4+=G#4) (16:=C#4+=F#4+=A4 16:=Fn4+=G#4+=B4 16:=F4+=G4+=C5J
+  a2: 16:=E4L 16:=D4J 4r
+  b: 16:=F2L 16:=F3 16:=E3 16:=D#3 16:=Dn3 16:=C3J
+// b2 conf=L chord pitches and accidentals uncertain
+bar 3
+  a1: 4r 8:=B4
+  a2: 16:=F#4+=G#4+=D5~L) (16:=Gn4[+=C#5[+=E5~ 16:=G4]+=C#5]+=G5~^) (16:=F4+=Cn5+=F5~ 16:=G4+=E5~ 16:=F4+=D5~J)
+  b: 16:=B2L) (16:=B-2+=B-1 16:=A2+=A1) (16:=A-2+=A-1 16:=G2+=G1) 16:=G3[+=G2[J
+// b3 conf=L upper chords uncertain
+bar 4
+  a: (8:=G5+=B4+=F4L 16:=C5+=E4J) 16r 8r
+  b: 16:=G3]+=G2]L (8:=C2J 16:=G2L 16:=C3 16:=G3J)
+// b4 conf=L
+clef b G2 @5
+bar 5
+  a: 8.r (16:=G5L 16:=F5 16:=E5J
+  b1: <"dolce"> 16:=G3L 16:=G4 16:=F4 16:=E4 16:=D4 (16:=C#4J
+  b2: 4.:=G3
+// b5 conf=L
+bar 6
+  a: 8.:=B-5L 16:=A5 16:=F5 16:=D5J)
+  b1: 16:=C4L) 16:=E4 16:=D4J 16r 8r
+  b2: 4.:=F3
+// b6 conf=M bass clef at end of bar
+clef b F4 @7

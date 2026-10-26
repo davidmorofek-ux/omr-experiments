@@ -1,0 +1,858 @@
+[
+ {
+  "job": "bm003",
+  "page": 3,
+  "key": "3#",
+  "meter": "3/4",
+  "systems": 5,
+  "staves": 2,
+  "notes": {
+   "notes_ref": 299,
+   "notes_pred": 301,
+   "pitch_correct": 0.9933,
+   "exact": 0.9933,
+   "pitch_errors": 2,
+   "accidental_errors": 0,
+   "duration_errors": 0,
+   "missing": 0,
+   "extra": 2,
+   "cross_staff": 0,
+   "bars_ref": 22,
+   "bars_pred": 22,
+   "bar_length_errors": 0
+  },
+  "text": {
+   "raw": {
+    "CER": 0.0261,
+    "SER": 0.0329,
+    "LER": 0.1623
+   },
+   "normalised": {
+    "CER": 0.0155,
+    "SER": 0.0157,
+    "LER": 0.0489
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 69,
+    "pred": 69,
+    "correct": 54,
+    "precision": 0.783,
+    "recall": 0.783,
+    "f1": 0.783
+   },
+   "tie": {
+    "ref": 15,
+    "pred": 12,
+    "correct": 12,
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.889
+   },
+   "beam": {
+    "ref": 131,
+    "pred": 130,
+    "correct": 130,
+    "precision": 1.0,
+    "recall": 0.992,
+    "f1": 0.996
+   }
+  },
+  "kinds": {
+   "pitch": 2,
+   "extra": 2
+  },
+  "ned": 2.2,
+  "ser_err": 55,
+  "ser_n": 1670,
+  "agents": 21,
+  "cost": 6.42,
+  "secs": 1610,
+  "interv": "None.",
+  "imgs": [
+   [
+    "/home/claude/testreport/img/bm003_1.jpg",
+    2049,
+    3185
+   ],
+   [
+    "/home/claude/testreport/img/bm003_2.jpg",
+    2049,
+    2280
+   ]
+  ]
+ },
+ {
+  "job": "bm006",
+  "page": 6,
+  "key": "4#",
+  "meter": "2/4",
+  "systems": 7,
+  "staves": 2,
+  "notes": {
+   "notes_ref": 654,
+   "notes_pred": 652,
+   "pitch_correct": 0.9817,
+   "exact": 0.9817,
+   "pitch_errors": 4,
+   "accidental_errors": 6,
+   "duration_errors": 0,
+   "missing": 2,
+   "extra": 0,
+   "cross_staff": 0,
+   "bars_ref": 48,
+   "bars_pred": 48,
+   "bar_length_errors": 0
+  },
+  "text": {
+   "raw": {
+    "CER": 0.0339,
+    "SER": 0.0497,
+    "LER": 0.1595
+   },
+   "normalised": {
+    "CER": 0.019,
+    "SER": 0.0284,
+    "LER": 0.0816
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 115,
+    "pred": 124,
+    "correct": 106,
+    "precision": 0.855,
+    "recall": 0.922,
+    "f1": 0.887
+   },
+   "tie": {
+    "ref": 35,
+    "pred": 34,
+    "correct": 32,
+    "precision": 0.941,
+    "recall": 0.914,
+    "f1": 0.928
+   },
+   "beam": {
+    "ref": 241,
+    "pred": 239,
+    "correct": 239,
+    "precision": 1.0,
+    "recall": 0.992,
+    "f1": 0.996
+   }
+  },
+  "kinds": {
+   "accidental": 6,
+   "pitch": 4,
+   "missing": 2
+  },
+  "ned": 6.7,
+  "ser_err": 116,
+  "ser_n": 2332,
+  "agents": 29,
+  "cost": 13.2,
+  "secs": 3744,
+  "interv": "Missed top staff added (ADDSTAFF), staves grouped in pairs; meter set to 2/4 after all readers found 8 sixteenths per bar.",
+  "imgs": [
+   [
+    "/home/claude/testreport/img/bm006_1.jpg",
+    2396,
+    3997
+   ],
+   [
+    "/home/claude/testreport/img/bm006_2.jpg",
+    2396,
+    2921
+   ]
+  ]
+ },
+ {
+  "job": "bm008",
+  "page": 8,
+  "key": "2#",
+  "meter": "4/4",
+  "systems": 4,
+  "staves": 2,
+  "notes": {
+   "notes_ref": 280,
+   "notes_pred": 278,
+   "pitch_correct": 0.1321,
+   "exact": 0.1143,
+   "pitch_errors": 35,
+   "accidental_errors": 0,
+   "duration_errors": 28,
+   "missing": 208,
+   "extra": 206,
+   "cross_staff": 0,
+   "bars_ref": 9,
+   "bars_pred": 6,
+   "bar_length_errors": 8
+  },
+  "text": {
+   "raw": {
+    "CER": 0.4074,
+    "SER": 0.3272,
+    "LER": 0.8421
+   },
+   "normalised": {
+    "CER": 0.3452,
+    "SER": 0.2842,
+    "LER": 0.7378
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 9,
+    "pred": 3,
+    "correct": 3,
+    "precision": 1.0,
+    "recall": 0.333,
+    "f1": 0.5
+   },
+   "tie": {
+    "ref": 5,
+    "pred": 5,
+    "correct": 4,
+    "precision": 0.8,
+    "recall": 0.8,
+    "f1": 0.8
+   },
+   "beam": {
+    "ref": 14,
+    "pred": 10,
+    "correct": 9,
+    "precision": 0.9,
+    "recall": 0.643,
+    "f1": 0.75
+   }
+  },
+  "kinds": {
+   "duration": 5,
+   "pitch": 35,
+   "missing": 208,
+   "extra": 206,
+   "bar": 8
+  },
+  "ned": 89.3,
+  "ser_err": 339,
+  "ser_n": 1036,
+  "agents": 17,
+  "cost": 9.05,
+  "secs": 2725,
+  "interv": "Missed staff added in system 3 (ADDSTAFF), staves grouped in pairs.",
+  "imgs": [
+   [
+    "/home/claude/testreport/img/bm008_1.jpg",
+    1785,
+    3358
+   ]
+  ]
+ },
+ {
+  "job": "bm022",
+  "page": 22,
+  "key": "1-",
+  "meter": "3/4",
+  "systems": 5,
+  "staves": 2,
+  "notes": {
+   "notes_ref": 327,
+   "notes_pred": 329,
+   "pitch_correct": 0.8899,
+   "exact": 0.8685,
+   "pitch_errors": 15,
+   "accidental_errors": 9,
+   "duration_errors": 9,
+   "missing": 12,
+   "extra": 14,
+   "cross_staff": 0,
+   "bars_ref": 27,
+   "bars_pred": 27,
+   "bar_length_errors": 0
+  },
+  "text": {
+   "raw": {
+    "CER": 0.2003,
+    "SER": 0.2235,
+    "LER": 0.4928
+   },
+   "normalised": {
+    "CER": 0.1645,
+    "SER": 0.1759,
+    "LER": 0.4109
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 80,
+    "pred": 62,
+    "correct": 55,
+    "precision": 0.887,
+    "recall": 0.688,
+    "f1": 0.775
+   },
+   "tie": {
+    "ref": 49,
+    "pred": 31,
+    "correct": 29,
+    "precision": 0.935,
+    "recall": 0.592,
+    "f1": 0.725
+   },
+   "beam": {
+    "ref": 67,
+    "pred": 65,
+    "correct": 65,
+    "precision": 1.0,
+    "recall": 0.97,
+    "f1": 0.985
+   }
+  },
+  "kinds": {
+   "accidental": 9,
+   "pitch": 15,
+   "extra": 14,
+   "missing": 12,
+   "duration": 7
+  },
+  "ned": 12.6,
+  "ser_err": 278,
+  "ser_n": 1244,
+  "agents": 23,
+  "cost": 10.87,
+  "secs": 2974,
+  "interv": "Meter set to 3/4 from reader consensus in systems 2 to 4; system 1 re-read by both readers.",
+  "imgs": [
+   [
+    "/home/claude/testreport/img/bm022_1.jpg",
+    2124,
+    4185
+   ],
+   [
+    "/home/claude/testreport/img/bm022_2.jpg",
+    2124,
+    1035
+   ]
+  ]
+ },
+ {
+  "job": "bm023",
+  "page": 23,
+  "key": "0",
+  "meter": "3/4",
+  "systems": 5,
+  "staves": 2,
+  "notes": {
+   "notes_ref": 381,
+   "notes_pred": 381,
+   "pitch_correct": 0.9948,
+   "exact": 0.9948,
+   "pitch_errors": 2,
+   "accidental_errors": 0,
+   "duration_errors": 0,
+   "missing": 0,
+   "extra": 0,
+   "cross_staff": 0,
+   "bars_ref": 17,
+   "bars_pred": 17,
+   "bar_length_errors": 0
+  },
+  "text": {
+   "raw": {
+    "CER": 0.0155,
+    "SER": 0.0228,
+    "LER": 0.0882
+   },
+   "normalised": {
+    "CER": 0.0012,
+    "SER": 0.0021,
+    "LER": 0.006
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 43,
+    "pred": 45,
+    "correct": 42,
+    "precision": 0.933,
+    "recall": 0.977,
+    "f1": 0.955
+   },
+   "tie": {
+    "ref": 4,
+    "pred": 2,
+    "correct": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667
+   },
+   "beam": {
+    "ref": 157,
+    "pred": 145,
+    "correct": 145,
+    "precision": 1.0,
+    "recall": 0.924,
+    "f1": 0.96
+   }
+  },
+  "kinds": {
+   "pitch": 2
+  },
+  "ned": 12.0,
+  "ser_err": 22,
+  "ser_n": 966,
+  "agents": 21,
+  "cost": 7.22,
+  "secs": 1839,
+  "interv": "Staves grouped in pairs (the last strip had merged two systems).",
+  "imgs": [
+   [
+    "/home/claude/testreport/img/bm023_1.jpg",
+    2206,
+    4068
+   ],
+   [
+    "/home/claude/testreport/img/bm023_2.jpg",
+    2206,
+    972
+   ]
+  ]
+ },
+ {
+  "job": "bm046",
+  "page": 46,
+  "key": "2-",
+  "meter": "3/4",
+  "systems": 6,
+  "staves": 2,
+  "notes": {
+   "notes_ref": 457,
+   "notes_pred": 452,
+   "pitch_correct": 0.9103,
+   "exact": 0.8906,
+   "pitch_errors": 25,
+   "accidental_errors": 3,
+   "duration_errors": 13,
+   "missing": 13,
+   "extra": 8,
+   "cross_staff": 8,
+   "bars_ref": 37,
+   "bars_pred": 37,
+   "bar_length_errors": 0
+  },
+  "text": {
+   "raw": {
+    "CER": 0.1323,
+    "SER": 0.1464,
+    "LER": 0.3553
+   },
+   "normalised": {
+    "CER": 0.1195,
+    "SER": 0.1252,
+    "LER": 0.2906
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 68,
+    "pred": 63,
+    "correct": 58,
+    "precision": 0.921,
+    "recall": 0.853,
+    "f1": 0.885
+   },
+   "tie": {
+    "ref": 10,
+    "pred": 6,
+    "correct": 6,
+    "precision": 1.0,
+    "recall": 0.6,
+    "f1": 0.75
+   },
+   "beam": {
+    "ref": 80,
+    "pred": 78,
+    "correct": 76,
+    "precision": 0.974,
+    "recall": 0.95,
+    "f1": 0.962
+   }
+  },
+  "kinds": {
+   "pitch": 25,
+   "duration": 9,
+   "missing": 13,
+   "extra": 8,
+   "accidental": 3
+  },
+  "ned": 13.9,
+  "ser_err": 241,
+  "ser_n": 1646,
+  "agents": 25,
+  "cost": 11.34,
+  "secs": 3220,
+  "interv": "Meter set to 3/4 from reader consensus.",
+  "imgs": [
+   [
+    "/home/claude/testreport/img/bm046_1.jpg",
+    2134,
+    4103
+   ],
+   [
+    "/home/claude/testreport/img/bm046_2.jpg",
+    2134,
+    2230
+   ]
+  ]
+ },
+ {
+  "job": "bm069",
+  "page": 69,
+  "key": "0",
+  "meter": "3/8",
+  "systems": 6,
+  "staves": 2,
+  "notes": {
+   "notes_ref": 483,
+   "notes_pred": 473,
+   "pitch_correct": 0.9172,
+   "exact": 0.9068,
+   "pitch_errors": 2,
+   "accidental_errors": 8,
+   "duration_errors": 5,
+   "missing": 30,
+   "extra": 20,
+   "cross_staff": 193,
+   "bars_ref": 30,
+   "bars_pred": 29,
+   "bar_length_errors": 5
+  },
+  "text": {
+   "raw": {
+    "CER": 0.0966,
+    "SER": 0.1261,
+    "LER": 0.3194
+   },
+   "normalised": {
+    "CER": 0.0613,
+    "SER": 0.0691,
+    "LER": 0.1605
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 84,
+    "pred": 79,
+    "correct": 69,
+    "precision": 0.873,
+    "recall": 0.821,
+    "f1": 0.847
+   },
+   "tie": {
+    "ref": 28,
+    "pred": 18,
+    "correct": 18,
+    "precision": 1.0,
+    "recall": 0.643,
+    "f1": 0.783
+   },
+   "beam": {
+    "ref": 96,
+    "pred": 93,
+    "correct": 93,
+    "precision": 1.0,
+    "recall": 0.969,
+    "f1": 0.984
+   }
+  },
+  "kinds": {
+   "accidental": 8,
+   "duration": 5,
+   "missing": 30,
+   "extra": 20,
+   "pitch": 2,
+   "bar": 5
+  },
+  "ned": 62.4,
+  "ser_err": 227,
+  "ser_n": 1800,
+  "agents": 25,
+  "cost": 14.48,
+  "secs": 4131,
+  "interv": "Meter set to 3/8 from reader consensus.",
+  "imgs": [
+   [
+    "/home/claude/testreport/img/bm069_1.jpg",
+    2258,
+    3208
+   ],
+   [
+    "/home/claude/testreport/img/bm069_2.jpg",
+    2258,
+    3219
+   ]
+  ]
+ },
+ {
+  "job": "bm080",
+  "page": 80,
+  "key": "5#",
+  "meter": "4/4",
+  "systems": 5,
+  "staves": 2,
+  "notes": {
+   "notes_ref": 350,
+   "notes_pred": 350,
+   "pitch_correct": 0.9771,
+   "exact": 0.9743,
+   "pitch_errors": 7,
+   "accidental_errors": 0,
+   "duration_errors": 1,
+   "missing": 1,
+   "extra": 1,
+   "cross_staff": 7,
+   "bars_ref": 15,
+   "bars_pred": 15,
+   "bar_length_errors": 0
+  },
+  "text": {
+   "raw": {
+    "CER": 0.0777,
+    "SER": 0.0862,
+    "LER": 0.3125
+   },
+   "normalised": {
+    "CER": 0.0653,
+    "SER": 0.0662,
+    "LER": 0.2227
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 43,
+    "pred": 54,
+    "correct": 33,
+    "precision": 0.611,
+    "recall": 0.767,
+    "f1": 0.68
+   },
+   "tie": {
+    "ref": 18,
+    "pred": 17,
+    "correct": 16,
+    "precision": 0.941,
+    "recall": 0.889,
+    "f1": 0.914
+   },
+   "beam": {
+    "ref": 140,
+    "pred": 140,
+    "correct": 140,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "kinds": {
+   "duration": 1,
+   "pitch": 7,
+   "missing": 1,
+   "extra": 1
+  },
+  "ned": 11.1,
+  "ser_err": 136,
+  "ser_n": 1578,
+  "agents": 21,
+  "cost": 11.07,
+  "secs": 3219,
+  "interv": "None.",
+  "imgs": [
+   [
+    "/home/claude/testreport/img/bm080_1.jpg",
+    2184,
+    3227
+   ],
+   [
+    "/home/claude/testreport/img/bm080_2.jpg",
+    2184,
+    2119
+   ]
+  ]
+ },
+ {
+  "job": "bm091",
+  "page": 91,
+  "key": "3-",
+  "meter": "3/4",
+  "systems": 4,
+  "staves": 2,
+  "notes": {
+   "notes_ref": 245,
+   "notes_pred": 236,
+   "pitch_correct": 0.9184,
+   "exact": 0.9061,
+   "pitch_errors": 8,
+   "accidental_errors": 3,
+   "duration_errors": 3,
+   "missing": 9,
+   "extra": 0,
+   "cross_staff": 0,
+   "bars_ref": 14,
+   "bars_pred": 14,
+   "bar_length_errors": 0
+  },
+  "text": {
+   "raw": {
+    "CER": 0.0768,
+    "SER": 0.0831,
+    "LER": 0.1592
+   },
+   "normalised": {
+    "CER": 0.0645,
+    "SER": 0.0627,
+    "LER": 0.0993
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 81,
+    "pred": 83,
+    "correct": 80,
+    "precision": 0.964,
+    "recall": 0.988,
+    "f1": 0.976
+   },
+   "tie": {
+    "ref": 0,
+    "pred": 1,
+    "correct": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "beam": {
+    "ref": 93,
+    "pred": 92,
+    "correct": 92,
+    "precision": 1.0,
+    "recall": 0.989,
+    "f1": 0.995
+   }
+  },
+  "kinds": {
+   "pitch": 8,
+   "duration": 3,
+   "accidental": 3,
+   "missing": 9
+  },
+  "ned": 7.7,
+  "ser_err": 63,
+  "ser_n": 758,
+  "agents": 17,
+  "cost": 6.96,
+  "secs": 1692,
+  "interv": "None.",
+  "imgs": [
+   [
+    "/home/claude/testreport/img/bm091_1.jpg",
+    2239,
+    3394
+   ],
+   [
+    "/home/claude/testreport/img/bm091_2.jpg",
+    2239,
+    1074
+   ]
+  ]
+ },
+ {
+  "job": "bm102",
+  "page": 102,
+  "key": "0",
+  "meter": "2/4",
+  "systems": 4,
+  "staves": 3,
+  "notes": {
+   "notes_ref": 281,
+   "notes_pred": 281,
+   "pitch_correct": 0.9537,
+   "exact": 0.9395,
+   "pitch_errors": 4,
+   "accidental_errors": 1,
+   "duration_errors": 9,
+   "missing": 8,
+   "extra": 8,
+   "cross_staff": 0,
+   "bars_ref": 22,
+   "bars_pred": 22,
+   "bar_length_errors": 4
+  },
+  "text": {
+   "raw": {
+    "CER": 0.0733,
+    "SER": 0.0683,
+    "LER": 0.2409
+   },
+   "normalised": {
+    "CER": 0.0676,
+    "SER": 0.0581,
+    "LER": 0.1852
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 34,
+    "pred": 31,
+    "correct": 31,
+    "precision": 1.0,
+    "recall": 0.912,
+    "f1": 0.954
+   },
+   "tie": {
+    "ref": 19,
+    "pred": 12,
+    "correct": 12,
+    "precision": 1.0,
+    "recall": 0.632,
+    "f1": 0.774
+   },
+   "beam": {
+    "ref": 80,
+    "pred": 79,
+    "correct": 79,
+    "precision": 1.0,
+    "recall": 0.988,
+    "f1": 0.994
+   }
+  },
+  "kinds": {
+   "duration": 4,
+   "pitch": 4,
+   "missing": 8,
+   "extra": 8,
+   "bar": 4,
+   "accidental": 1
+  },
+  "ned": 11.7,
+  "ser_err": 69,
+  "ser_n": 1010,
+  "agents": 17,
+  "cost": 5.93,
+  "secs": 1262,
+  "interv": "None.",
+  "imgs": [
+   [
+    "/home/claude/testreport/img/bm102_1.jpg",
+    2334,
+    4102
+   ],
+   [
+    "/home/claude/testreport/img/bm102_2.jpg",
+    2334,
+    1359
+   ]
+  ]
+ }
+]

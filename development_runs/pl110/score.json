@@ -1,0 +1,661 @@
+{
+ "reference": "dataset kern (btrkeks/polish-scores)",
+ "notes": {
+  "notes_ref": 376,
+  "notes_pred": 377,
+  "pitch_correct": 0.8644,
+  "exact": 0.8059,
+  "pitch_errors": 11,
+  "accidental_errors": 23,
+  "duration_errors": 23,
+  "missing": 17,
+  "extra": 18,
+  "cross_staff": 8,
+  "bars_ref": 29,
+  "bars_pred": 29,
+  "bar_length_errors": 0
+ },
+ "text": {
+  "raw": {
+   "CER": 0.1808,
+   "SER": 0.213,
+   "LER": 0.5238
+  },
+  "normalised": {
+   "CER": 0.1771,
+   "SER": 0.189,
+   "LER": 0.4866
+  }
+ },
+ "marks": {
+  "slur": {
+   "ref": 86,
+   "pred": 91,
+   "correct": 84,
+   "precision": 0.923,
+   "recall": 0.977,
+   "f1": 0.949
+  },
+  "tie": {
+   "ref": 25,
+   "pred": 22,
+   "correct": 22,
+   "precision": 1.0,
+   "recall": 0.88,
+   "f1": 0.936
+  },
+  "beam": {
+   "ref": 73,
+   "pred": 86,
+   "correct": 73,
+   "precision": 0.849,
+   "recall": 1.0,
+   "f1": 0.918
+  },
+  "partial beam": {
+   "ref": 3,
+   "pred": 3,
+   "correct": 3,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "articulation": {
+   "ref": 2,
+   "pred": 1,
+   "correct": 1,
+   "precision": 1.0,
+   "recall": 0.5,
+   "f1": 0.667
+  }
+ },
+ "error_kinds": {
+  "pitch": 11,
+  "missing": 17,
+  "extra": 18,
+  "duration": 22,
+  "accidental": 23
+ },
+ "per_bar": {
+  "1": {
+   "pitch": 1,
+   "missing": 1,
+   "extra": 2
+  },
+  "2": {
+   "pitch": 1,
+   "missing": 1,
+   "extra": 2
+  },
+  "3": {
+   "pitch": 1,
+   "missing": 1
+  },
+  "4": {
+   "duration": 2,
+   "pitch": 1,
+   "missing": 4,
+   "extra": 4
+  },
+  "5": {
+   "duration": 2,
+   "pitch": 1,
+   "missing": 4,
+   "extra": 4
+  },
+  "6": {
+   "accidental": 1,
+   "extra": 1
+  },
+  "7": {
+   "pitch": 1,
+   "mark:slur": 4,
+   "mark:tie": 3
+  },
+  "8": {
+   "pitch": 1,
+   "missing": 1
+  },
+  "9": {
+   "accidental": 6
+  },
+  "10": {
+   "accidental": 2
+  },
+  "11": {
+   "duration": 2,
+   "accidental": 2
+  },
+  "12": {
+   "duration": 2,
+   "accidental": 4
+  },
+  "13": {
+   "duration": 2,
+   "pitch": 1
+  },
+  "14": {
+   "duration": 2,
+   "accidental": 1,
+   "mark:slur": 1
+  },
+  "15": {
+   "duration": 2
+  },
+  "16": {
+   "accidental": 1
+  },
+  "17": {
+   "accidental": 1
+  },
+  "20": {
+   "accidental": 1,
+   "pitch": 1,
+   "mark:slur": 2
+  },
+  "21": {
+   "mark:slur": 2
+  },
+  "22": {
+   "pitch": 1
+  },
+  "23": {
+   "accidental": 1,
+   "extra": 1,
+   "missing": 1,
+   "mark:beam": 2
+  },
+  "24": {
+   "accidental": 1,
+   "mark:beam": 2
+  },
+  "25": {
+   "duration": 2,
+   "accidental": 1,
+   "extra": 3,
+   "missing": 3,
+   "mark:beam": 3
+  },
+  "26": {
+   "duration": 3,
+   "extra": 1,
+   "missing": 1,
+   "mark:beam": 3
+  },
+  "27": {
+   "duration": 3,
+   "mark:beam": 3
+  },
+  "28": {
+   "accidental": 1,
+   "mark:articulation": 1
+  },
+  "29": {
+   "pitch": 1
+  }
+ },
+ "examples": [
+  [
+   "1",
+   "0",
+   "pitch +1 steps",
+   "B-3",
+   "C4"
+  ],
+  [
+   "1",
+   "0",
+   "missing",
+   "D-4",
+   "2"
+  ],
+  [
+   "1",
+   "0",
+   "extra",
+   "F2",
+   "1"
+  ],
+  [
+   "1",
+   "0",
+   "extra",
+   "F3",
+   "1"
+  ],
+  [
+   "2",
+   "0",
+   "pitch +1 steps",
+   "F3",
+   "G-3"
+  ],
+  [
+   "2",
+   "0",
+   "missing",
+   "A3",
+   "2"
+  ],
+  [
+   "2",
+   "0",
+   "extra",
+   "F2",
+   "1"
+  ],
+  [
+   "2",
+   "0",
+   "extra",
+   "F3",
+   "1"
+  ],
+  [
+   "3",
+   "0",
+   "pitch +1 steps",
+   "B-3",
+   "C4"
+  ],
+  [
+   "3",
+   "0",
+   "missing",
+   "D-4",
+   "2"
+  ],
+  [
+   "4",
+   "0",
+   "duration",
+   "E2",
+   "1/3",
+   "1/2"
+  ],
+  [
+   "4",
+   "0",
+   "duration",
+   "E3",
+   "1/3",
+   "1/2"
+  ],
+  [
+   "4",
+   "1",
+   "pitch +1 steps",
+   "F3",
+   "G-3"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "F3",
+   "1/3"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "F4",
+   "1/3"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "G-2",
+   "1/3"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "G-3",
+   "1/3"
+  ],
+  [
+   "4",
+   "0",
+   "extra",
+   "G-2",
+   "1/2"
+  ],
+  [
+   "4",
+   "0",
+   "extra",
+   "G-3",
+   "1/2"
+  ],
+  [
+   "4",
+   "1",
+   "extra",
+   "F3",
+   "1"
+  ],
+  [
+   "4",
+   "1",
+   "extra",
+   "F4",
+   "1"
+  ],
+  [
+   "5",
+   "0",
+   "duration",
+   "E2",
+   "1/3",
+   "1/2"
+  ],
+  [
+   "5",
+   "0",
+   "duration",
+   "E3",
+   "1/3",
+   "1/2"
+  ],
+  [
+   "5",
+   "1",
+   "pitch +1 steps",
+   "F3",
+   "G-3"
+  ],
+  [
+   "5",
+   "0",
+   "missing",
+   "F3",
+   "1/3"
+  ],
+  [
+   "5",
+   "0",
+   "missing",
+   "F4",
+   "1/3"
+  ],
+  [
+   "5",
+   "0",
+   "missing",
+   "G-2",
+   "1/3"
+  ],
+  [
+   "5",
+   "0",
+   "missing",
+   "G-3",
+   "1/3"
+  ],
+  [
+   "5",
+   "0",
+   "extra",
+   "G-2",
+   "1/2"
+  ],
+  [
+   "5",
+   "0",
+   "extra",
+   "G-3",
+   "1/2"
+  ],
+  [
+   "5",
+   "1",
+   "extra",
+   "F3",
+   "1"
+  ],
+  [
+   "5",
+   "1",
+   "extra",
+   "F4",
+   "1"
+  ],
+  [
+   "6",
+   "1",
+   "accidental",
+   "C-4",
+   "C4"
+  ],
+  [
+   "6",
+   "0",
+   "extra",
+   "B-3",
+   "1"
+  ],
+  [
+   "7",
+   "1",
+   "pitch +2 steps",
+   "C-5",
+   "E-5"
+  ],
+  [
+   "8",
+   "0",
+   "pitch -1 steps",
+   "F-4",
+   "E-4"
+  ],
+  [
+   "8",
+   "0",
+   "missing",
+   "B-3",
+   "2"
+  ],
+  [
+   "9",
+   "0",
+   "accidental",
+   "C-4",
+   "C4"
+  ],
+  [
+   "9",
+   "0",
+   "accidental",
+   "C-4",
+   "C4"
+  ],
+  [
+   "9",
+   "1",
+   "accidental",
+   "C-6",
+   "C6"
+  ],
+  [
+   "9",
+   "1",
+   "accidental",
+   "C-6",
+   "C6"
+  ],
+  [
+   "9",
+   "1",
+   "accidental",
+   "C-6",
+   "C6"
+  ],
+  [
+   "9",
+   "1",
+   "accidental",
+   "C-5",
+   "C5"
+  ],
+  [
+   "10",
+   "1",
+   "accidental",
+   "C-6",
+   "C6"
+  ],
+  [
+   "10",
+   "1",
+   "accidental",
+   "C-5",
+   "C5"
+  ],
+  [
+   "11",
+   "0",
+   "duration",
+   "F-3",
+   "2",
+   "1"
+  ],
+  [
+   "11",
+   "0",
+   "duration",
+   "A-3",
+   "2",
+   "1"
+  ],
+  [
+   "11",
+   "0",
+   "accidental",
+   "C-4",
+   "C4"
+  ],
+  [
+   "11",
+   "1",
+   "accidental",
+   "C-5",
+   "C5"
+  ],
+  [
+   "12",
+   "0",
+   "duration",
+   "F3",
+   "2",
+   "1"
+  ],
+  [
+   "12",
+   "0",
+   "duration",
+   "A-3",
+   "2",
+   "1"
+  ],
+  [
+   "12",
+   "1",
+   "accidental",
+   "C-5",
+   "C5"
+  ],
+  [
+   "12",
+   "1",
+   "accidental",
+   "C-5",
+   "C5"
+  ],
+  [
+   "12",
+   "1",
+   "accidental",
+   "C-6",
+   "C6"
+  ],
+  [
+   "12",
+   "1",
+   "accidental",
+   "C-5",
+   "C5"
+  ],
+  [
+   "13",
+   "0",
+   "duration",
+   "G-3",
+   "2",
+   "1"
+  ],
+  [
+   "13",
+   "0",
+   "duration",
+   "B-3",
+   "2",
+   "1"
+  ],
+  [
+   "13",
+   "1",
+   "pitch +1 steps",
+   "A-4",
+   "B-4"
+  ],
+  [
+   "14",
+   "0",
+   "duration",
+   "G-3",
+   "2",
+   "1"
+  ],
+  [
+   "14",
+   "0",
+   "duration",
+   "A3",
+   "2",
+   "1"
+  ]
+ ],
+ "post_hoc": {
+  "note": "Orchestrator miscounted the key as 5 flats mid-run (it is 6). Re-scored after restoring 6 flats; not a clean-room figure.",
+  "keyfix": {
+   "notes_ref": 376,
+   "notes_pred": 377,
+   "pitch_correct": 0.9096,
+   "exact": 0.8511,
+   "pitch_errors": 11,
+   "accidental_errors": 6,
+   "duration_errors": 23,
+   "missing": 17,
+   "extra": 18,
+   "cross_staff": 8,
+   "bars_ref": 29,
+   "bars_pred": 29,
+   "bar_length_errors": 0,
+   "text": {
+    "raw": {
+     "CER": 0.1721,
+     "SER": 0.1979,
+     "LER": 0.4762
+    },
+    "normalised": {
+     "CER": 0.1689,
+     "SER": 0.1752,
+     "LER": 0.442
+    }
+   }
+  }
+ }
+}

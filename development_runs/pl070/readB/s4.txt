@@ -1,0 +1,22 @@
+key 5#
+meter 4/4
+bar 16
+  a: 4:=G5 4:=B4 4:=G4 4:=A4
+  b: 4:=F3+=Dn4 4:=B3 4:=F3+=D4 4:=B3
+// b16 conf=M D4 natural sign, ledger counts
+bar 17
+  a: qq16:=G4 qq16:=A4 4:=G4 8:=A4 8:=B4 2:=C5
+  b: 4:=F3+=G3+=C4 4:=B3 4:=F3+=G3+=C4 4:=B3
+// b17 conf=M grace small 16ths (slash unclear)
+bar 18
+  a: 2:=C5 2:=C5
+  b: 4:=F3+=G3+=C4 4:=B3 4:=F3+=G3+=E#4 4:=B3
+// b18 conf=M
+bar 19
+  a: 4:=En5 4:=D5 4:=C5 4:=G4
+  b: 4:=F3+=G3+=En4 4:=B3 4:=F3+=G3+=E4 4:=B3
+// b19 conf=M
+bar 20
+  a: 1:=C5
+  b: 4:=F3+=G3+=E4 4:=B3 4:=F3+=G3+=E4 4:=B3
+// b20 conf=M

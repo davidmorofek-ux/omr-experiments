@@ -1,0 +1,26 @@
+key 3#
+meter 3/4
+bar 10
+  a1: 4:=F5 4:=E5 4:=D5
+  a2: 12:=F5 12:=A4 12:=D#5 12:=E5 12:=G4 12:=C5 12:=D5 12:=F4 12:=A4
+  b1: 2.r
+  b2: 2:=C3 4:=B#2
+// b10 conf=M triplet groups unmarked in print; a1 stem-up top notes plus a2 beamed figures share first heads; whole-bar rest mid bar
+bar 11
+  a1: 4:=Dn5 4:=C5 4:=Cn5
+  a2: 12:=Dn5 12:=E#4 12:=G4 12:=C5 12:=F4 12:=A4 12:=Cn5 12:=F4 12:=A4
+  b1: 4r 4:=C4 4:=D#4
+  b2: 4:=Bn2 4:=A2 4:=A3
+// b11 conf=M sign before 2nd treble head read as sharp (E#4), D4 on ledger
+bar 12
+  a1: 2:=B4 4:=F5
+  a2: 12:=B4 12:=B3 12:=G4 12r 12:=B3 12:=G4 12:=F5 12:=A4 12:=B4
+  b1: 4:=F4 4:=E4 4:=D#4
+  b2: 2:=E3 4r
+// b12 conf=M
+bar 13
+  a1: 4:=F5 4:=E5 4:=E5
+  a2: 12:=F5 12:=G4 12:=B4 12:=E5 12:=Gn4 12:=B4 12:=E5 12:=E4 12:=A#4
+  b1: 4:=Dn4 4:=C4 4:=Cn4
+  b2: 2.r
+// b13 conf=M

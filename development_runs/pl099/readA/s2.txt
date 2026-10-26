@@ -1,0 +1,19 @@
+key 5#
+meter 4/4
+clef b F4 @5
+clef b G2 @6
+bar 4
+  a1: 4r 4:=B6 4:=B6 4:=B4
+  a2: 4:=F5+=F4) (16:=F5L 16:=G5 16:=F5 16:=B4J 16:=F5L 16:=G5 16:=F5 16:=B4J 16:=F4L 16:=G4 16:=F4 16:=B3J)
+  b: (16:=D3L 16:=F3 *clefG2 16:=B3 16:=D4J 8:=F4L) 8:=B4'J 8:=D5' 8r 4r
+// b4 conf=M ledger heads and voice split
+bar 5
+  a1: 2r 4:=D5 4:=E5
+  a2: 4r (4:=F5+=F4 16:=D4L 16:=B4 16:=C5 16:=B4J 16:=E4L 16:=B4 16:=C5 16:=B4J
+  b: (16:=G2L 16:=B3 16:=C4 16:=B3J 16:=G3L 16:=B3 16:=C4 16:=B3J 16:=G3L 16:=B3 16:=C4 16:=B3J 16:=G3L 16:=B3 16:=C4 16:=B3J)
+// b5 conf=M
+bar 6
+  a1: 4r 4:=E6 4:=E6 4:=E5
+  a2: <sf> 4:=C6+=C5) (16:=An5L 16:=C6 16:=A5 16:=E5J 16:=A5L 16:=C6 16:=A5 16:=E5J 16:=An4L 16:=C5 16:=A4 16:=E4J)
+  b: (16:=An3L 16:=C4 16:=E4 16:=An4J 8:=C5L) 8:=E5'J 8:=C6' 8r 4r
+// b6 conf=M low ledger heads of b

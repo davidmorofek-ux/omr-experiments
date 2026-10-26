@@ -1,0 +1,22 @@
+key 5#
+meter 2/4
+bar 7
+  a: (16:=E5L 16:=F5 16:=Gn5 16:=F5)J 8:=E5L 8:=E5J
+  b: 8:=E2 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+// b7 conf=M ledger E4 and natural
+bar 8
+  a: 2:=E5[
+  b: 8:=E2 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+// b8 conf=M
+bar 9
+  a: 16:=E5]L 16:=F5 16:=Gn5 16:=A#5J 4:=B5[
+  b: 8:=E2 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+// b9 conf=M
+bar 10
+  a: (16:=B5]L 16:=E6 16:=Cn6 16:=B5J 16:=A5L 16:=B5 16:=A5 16:=Gn5J
+  b: 8:=E2 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+// b10 conf=M ledger notes
+bar 11
+  a: 16:=F5L 16:=An5 16:=Gn5 16:=F5J 8:=E5L) 8:=E5J
+  b: 8:=E2 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+// b11 conf=M

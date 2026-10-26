@@ -1,0 +1,31 @@
+key 0
+meter 3/8
+bar 27
+  a1: 4:=E4 8:=D4
+  a2: 4:=G3_ 16:=G3] 16:=E3
+  b: 16:=C2 16:=E2 16:=D2 16:=C2 16:=B1 16:=B-1
+// b27 conf=M ledger counts bass, lower voice treble
+bar 28
+  a1: 16:=D4 16:=C4 16:=F4 16:=E4 16:=B4 16:=A4
+  a2: 8:=F3 8:=B-3+=A3+=G3 8:=E-4+=C4
+  b: 16:=A1 16:=A-1 16:=G1 16:=D-3 16:=C3 16:=F#2
+// b28 conf=M chord at beat 2 is overlapped heads
+bar 29
+  a1: 16:=A4 16:=G#4 8.:=Gn4 16:=F#4
+  a2: 8:=D4+=Bn3 4:=C4
+  b: 16:=Fn2 8:=E2 16:=E-2 16:=D2 16:=A-2
+// b29 conf=M
+bar 30
+  a1: 8:=Fn4 8:=E4 8:=E4+=D4
+  a2: 16:=C4 16:=B3 16:=C4 8.r
+  b1: 8.r 16:=En3 16:=F#3 16:=G#3
+  b2: 16:=G2 16:=D-2 16:=C2 16:=D3 16:=C3 16:=B2
+// b30 conf=M cross-staff beam, ledger notes, accidental on E3 uncertain
+bar 31
+  a: 16:=C5+=E4+=C4 16:=B4+=E4+=B3 4:=C5+=E4+=C4
+  b: 8.:=A2 16:=A2+=A1 16:=G#2+=G#1 16:=A2+=A1
+// b31 conf=M possible second dot after bass first note
+bar 32
+  a: 16:=E-4+=C4+=E-3 16:=D4+=C4+=D3 4:=E4+=C4+=E3
+  b: 8.:=Gn2+=Gn1 16:=G2+=G1 16:=F#2+=F#1 16:=G2+=G1
+// b32 conf=M

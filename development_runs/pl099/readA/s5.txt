@@ -1,0 +1,17 @@
+key 5#
+meter 4/4
+bar 14
+  a1: 4:=E#4 (4:=En4 4:=D4 4:=C4
+  a2: 12:=E#3L 12:=C4 12:=B3J 12:=En3L 12:=C4 12:=B3J 12:=D3L 12:=A3 12:=F3J 12:=C3L 12:=A3 12:=E3J
+  b: 12:=F1L 12:=F2 12:=C2J 12:=F1L 12:=F2 12:=C2J 12:=F1L 12:=F2 12:=D2J 12:=F1L 12:=F2 12:=E2J
+// b14 conf=M eighth triplets read as 12 to fill 4/4 (no 3 seen); last head of group 4 in a2 read E3 (A major over E bass)
+bar 15
+  a1: 4:=B3+=E3+=B2) 4r *clefG2 4r 16r (16:=B3L 16:=B4 16:=B4J
+  a2: 4:=B3+=E3+=B2 4r 2:=B3[+=E3[+=B2[
+  b: <pp> (16:=Gn1L 16:=B1 16:=C2 16:=D2J 16:=E2+=G1L 16:=D2 16:=E2 16:=F2J) (16:=Gn2L 16:=G2 16:=B2 16:=E3J) 8:=Gn3 8r
+// b15 conf=M chord voices and group-2 chord E2+G1 with tie
+bar 16
+  a1: 8:=C6) 8r 4r *clefF4 6:=B3 6:=Cn4 6:=Dn4
+  a2: 2:=B3]+=E3]+=B2] 6:=E3+=B2 6:=Cn3 6:=Dn3
+  b: 16r (16:=Gn3L 16:=E3 16:=B2J 16:=Gn2L 16:=G2 16:=E2 16:=B1J 16:=Gn1L 16:=E2 16:=Cn2 16:=B1J 16:=G1L 16:=E2 16:=C2 16:=B1J)
+// b16 conf=M; a16 two voices: hollow tied chord plus triplet lower voice

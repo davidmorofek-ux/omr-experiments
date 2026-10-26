@@ -1,0 +1,19 @@
+key 0
+meter 4/4
+clef b G2 @1:493
+clef b F4 @1:672
+clef a F4 @3:1971
+bar 1
+  a1: 4r 4:=Cn7 4:=C6 4r
+  a2: 8:=F#5+=C#5+=F#4 8r 16:=D#5 16:=F5 16:=D5 16:=C5 16:=D5 16:=F5 16:=D5 16:=C5 12:=F5+=C5+=F4 12:=G5+=G4 12:=A5+=A4
+  b: 16:=D#3+=C4+=B3+=A3 16:=A2 16:=D3 16:=F#3 8:=C4 4.:=C5+=F4+=D4+=A3 12:=A3 12:=B3 12:=C4
+// b1 conf=L two-voice treble; 8va only on first high C (undecided if run notes also 8va); bass chords uncertain
+bar 2
+  a1: 4r 4:=D7 4:=D6 4r
+  a2: 8:=B5+=F#5+=B4 8r 16:=F5 16:=B5 16:=F5 16:=D5 16:=F5 16:=B5 16:=F5 16:=D5 12:=A5+=F#5+=A#4 12:=B5+=B4 12:=C#6+=C#5
+  b: 16:=G#3+=D4+=Fn4 16:=G#2 16:=D3 16:=F3 8:=B3 8r 16r 16:=C#4 16:=D4 16:=E4 8:=G#3+=F4 8r
+// b2 conf=L chords and accidentals uncertain
+bar 3
+  a: 8:=D6+=F5+=D5 8r 12:=A#3+=F#4+=A#4 12:=B3+=B4 12:=C#4+=C#5 8:=D5+=F4+=D4 8r 12:=A#3+=F#3+=A#2 12:=B3+=B2 12:=C#4+=C#3
+  b: 16r 16:=C#3 16:=D3 16:=E3 8:=F#3+=G#2 8r 16r 16:=C#2 16:=D2 16:=E2 8:=Fn2+=G#1 8r
+// b3 conf=L

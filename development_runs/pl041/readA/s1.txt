@@ -1,0 +1,26 @@
+key 5#
+meter 4/4
+bar 1
+  a: 2:=F4+=F5 2:=F4[+=F5[
+  b: 4:=Fn3+=Dn4 4:=B3 4:=E3+=C4 4:=A3
+// b1 conf=M naturals on first bass chord
+bar 2
+  a: 2:=F4]+=F5] 2:=F4[
+  b: 4:=E3+=C4 4:=A3 4:=D3+=B#3 4:=An3
+// b2 conf=M
+bar 3
+  a: 2:=F4] 2:=F4[
+  b: 2:=D3+=B#3 2:=D3[+=An3[+=B3[
+// b3 conf=M
+bar 4
+  a: 2:=F4] 2:=F4[+=G4[
+  b: 2:=D3]+=A3]+=B3] 2:=D3[+=G3[+=B#3[
+// b4 conf=M
+bar 5
+  a: 2:=F4]+=G4] 2:=F4[+=An4[
+  b: 2:=D3]+=G3]+=B3] 2:=Dn3[+=F3[+=B#3[
+// b5 conf=M
+bar 6
+  a: 2:=F4]+=A4] 2:=E4+=A#4;
+  b: 2:=D3]+=F3]+=B3] 2:=C3+=F3+=C4;
+// b6 conf=M

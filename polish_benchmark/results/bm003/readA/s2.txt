@@ -1,0 +1,31 @@
+key 3#
+meter 3/4
+bar 5
+  a1: 4r (4:=A4 4:=B4
+  a2: 12r (12:=G3L 12:=D4J) 12:=A4L 12:=A3 12:=C4J 12:=B4L 12:=D4 12:=G4J
+  b1: (4:=Fn3 4:=E3) 4r
+  b2: 2.:=A2[
+// b5 conf=M unhesitating on rhythm (unnumbered triplet eighths); ledger pitches G3 A3 C4 checked
+bar 6
+  a1: 4:=D5 4:=C5 4:=B4
+  a2: 12:=D5L 12:=F4 12:=A4J 12:=C5L 12:=E4 12:=A4J 12:=B4L 12:=D4 12:=G4J
+  b: 2.:=A2_
+// b6 conf=M
+bar 7
+  a1: 4:=B4 4:=A4) 4r
+  a2: 12:=B4L 12:=D4 12:=G4J 12:=A4L (12:=C4 12:=E4J) 12r (12:=D4L 12:=A4J)
+  b1: 4r (4:=A3 4:=B3
+  b2: 4:=A2] 4r 4r
+// b7 conf=M
+bar 8
+  a1: 2.r
+  a2: 12r (12:=F4L 12:=A4J) 12r (12:=E4L 12:=A4J) 12r (12:=D4L 12:=G4J)
+  b1: 4:=D4 4:=C4 4:=B3
+  b2: 4r 4r 4:=E#3
+// b8 conf=M whole-bar rest in a1; sign before E3 read as sharp
+bar 9
+  a1: 4r (4:=C5 4:=D#5
+  a2: 12r (12:=D4L 12:=G4J) 12:=C5L 12:=C4 12:=A4J 12:=D#5L 12:=F4 12:=A4J
+  b1: 4:=B3 4:=A3) 4r
+  b2: 2.:=F3
+// b9 conf=M

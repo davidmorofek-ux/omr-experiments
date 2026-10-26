@@ -1,0 +1,37 @@
+key 4#
+meter 2/4
+bar 8
+  a: 16:=G6L') (16:=E5 16:=G5 16:=B5J 16:=E6L') (16:=E5 16:=G5 16:=B5J
+  b1: (8:=B4L 8:=G4) 8:=E4' 8:=Dn4'J
+  b2: 2:=A3)
+// b8 conf=M 8va applied; bars read as 2/4 (8 sixteenths), not 4/4
+bar 9
+  a: <cresc.> 8:=E6') (16:=C7L 16:=C6 16:=C7 16:=C6 16:=B6 16:=B5J
+  b1: (4:=C4 8:=D4L 8:=E#4J
+  b2: 2:=A3[
+// b9 conf=M 2/4; sign before E4 read as sharp
+bar 10
+  a: 16:=A6L 16:=A5 16:=G6 16:=G5J 16:=F6L 16:=F5 16:=F##6 16:=F##5J)
+  b1: 8:=F4L 8:=G4 8:=A4 8:=C4J)
+  b2: 2:=A3]
+// b10 conf=M X signs read as double sharps
+bar 11
+  a: 16:=G6L 16:=G5 16:=F#6 16:=F#5J 16:=E6L 16:=E5 16:=D6 16:=D5J
+  b1: (4:=C4 4:=B#3
+  b2: 2:=G3
+// b11 conf=M natural+sharp before F read as F#; low half note G3 vs A3 uncertain
+bar 12
+  a: 16:=F6L 16:=F5 16:=E6 16:=E5J 16:=D6L 16:=D5 16:=C6 16:=C5J
+  b1: 4:=B3 4:=E4[)
+  b2: 2:=Gn3
+// b12 conf=M natural before low half note
+bar 13
+  a: (16:=B5L 16:=B4 16:=C6 16:=C5J 16:=D6L 16:=D5 16:=E6 16:=E5J
+  b1: (8:=E4]L 8:=D4 8:=B4 8:=G4J
+  b2: 2:=F3[
+// b13 conf=H
+bar 14
+  a: 16:=E#6L 16:=E#5 16:=F6 16:=F5J 16:=G6L 16:=G5 16:=A#6 16:=A#5J)
+  b1: 8:=F4L 8:=E#4 8:=En4 8:=C4J)
+  b2: 4:=F3] 4:=F3
+// b14 conf=M accidentals

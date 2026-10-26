@@ -1,0 +1,15 @@
+key 3-
+meter 3/4
+clef b G2 @9
+bar 9
+  a: 4.:=G4 16:=C5 16:=B4 16:=D5 16:=C5 16:=E5 16:=D5
+  b: 8:=C4+=E4 8:=G3 8:=C4+=E4 8:=G3 8:=C4+=E4 8:=G3
+// b9 conf=M first pass
+bar 10
+  a: 16:=F5 16:=E5 16:=G5 16:=F5 16:=A5 16:=G5 16:=F5 16:=E5 16:=D5 16:=C5 16:=Bn4 16:=C5
+  b: 8:=C4+=E4 8:=G3 8:=C4+=E4 8:=G3 8:=C4+=E4 8:=G3
+// b10 conf=M
+bar 11
+  a: qq32:=G5 qq32:=A5 qq32:=B5 8.:=A5 16:=G5 4:=G5 *clefF4 8r 8:=G3
+  b: 8:=Bn3+=D4+=F4 8:=G4 8:=B3+=D4+=F4 8:=G4 8:=B3+=D4+=F4 8:=G4
+// b11 conf=M grace trio and chord inner pitches read from zoom

@@ -1,0 +1,32 @@
+key 4#
+meter 2/4
+bar 15
+  a: 8:=B5+=B6 8r 4r
+  b: 8:=B3+=D4 8:=A#3 8:=C4 8:=B3
+// b15 conf=M meter read as 2/4 (8 sixteenths per bar) from beams and rests, not 4/4; 8va applied
+bar 16
+  a: 2r
+  b: 8:=A#3 8:=B3 q16:=D4 8:=C4 8:=B3
+// b16 conf=M whole-bar rest glyph written as 2r; grace D4 pitch uncertain
+clef b F4 @17
+bar 17
+  a: 8r 4:=A5+=A6 8:=F5+=F6
+  b: 16:=B2 16:=B3 *clefG2 16:=C5 16:=B3 16:=C5 16:=B3 16:=A4 16:=B3
+// b17 conf=M first two notes in bass clef
+bar 18
+  a: 8:=E#5+=E#6 8:=F5+=F6 8:=C5+=C6 8:=D5+=D6
+  b: 16:=G4 16:=B3 16:=A4 16:=B3 16:=E4 16:=B3 16:=F4 16:=B3
+// b18 conf=M sharps on E read as sharps
+bar 19
+  a: 8:=E5+=E6 4:=G5+=G6 8:=C6+=C7
+  b: 16:=G4 16:=B3 16:=E4 16:=G4 16:=C5 16:=G4 16:=E4 16:=B3
+// b19 conf=M a middle chord lower head G4 or A4, top head C6 or D6
+bar 20
+  a: 8:=B5+=B6 8:=G5+=G6 8:=E5+=E6 8:=C5+=C6
+  b: 16:=B4 16:=G4 16:=E4 16:=B3 16:=B4 16:=G4 16:=E4 16:=B3
+// b20 conf=M
+clef b F4 @21
+bar 21
+  a: 8:=B4+=B5 4:=A5+=A6 8:=F5+=F6
+  b: 16:=B2 16:=B3 *clefG2 16:=B#4 16:=B3 16:=C5 16:=B3 16:=A4 16:=B3
+// b21 conf=M

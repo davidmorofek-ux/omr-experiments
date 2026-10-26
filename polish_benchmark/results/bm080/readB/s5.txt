@@ -1,0 +1,16 @@
+key 5#
+meter 4/4
+bar 13
+  a1: 2:=F4 4:=E4 4r
+  a2: 12:=F3 12:=B#3 12:=G3 12:=F3 12:=B3 12:=G3 4:=E3 4r
+  b: 12:=C2 12:=C3 12:=G2 12:=C2 12:=C3 12:=G2 12:=C2 12:=G2 12:=C3 12:=E3 12:=G3 12:=C4
+// b13 conf=M triplet 8ths unprinted, B#3 sign doubtful
+bar 14
+  a: 1r
+  b: 12:=E4 12:=C4 12:=G3 12:=E3 12:=G3 12:=E3 12:=C3 12:=E3 12:=C3 12:=G2 12:=C3 12:=G2
+// b14 conf=M
+bar 15
+  a1: 4r 4:=An4 *clefF4 4r 4:=E4
+  a2: 4r 12:=An3 12:=Gn4 12:=E4 12r 12:=An3 12:=Gn3 12:=E3 12:=A3 12:=G3
+  b: 12:=C2 12:=An2 12:=E3 4r 4:=D4+=D3 4r
+// b15 conf=L chord and naturals need zoom

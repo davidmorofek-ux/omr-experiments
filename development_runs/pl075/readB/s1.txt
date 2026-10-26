@@ -1,0 +1,10 @@
+key 2#
+meter 4/4
+bar 1
+  a: 4:=F5
+  b: 4r
+// b1 conf=M pickup quarter; rest glyph small
+bar 2
+  a: 8..:=B5 32:=E5 28:=E5 28:=E5 28:=E5 28:=E5 28:=E5 28:=E5 28:=E5 8:=E5 32:=E5 32:=F5 32:=E5 32:=F5 32.:=A5 64:=G5 32:=F5 32:=E5 64.:=D5 128:=C5 192:=C5 192:=D5 192:=C5 64:=B4 64:=C5 64:=D5 64:=E5
+  b: 16:=G2 16:=E3 16:=B3 16:=G4 4r 16:=G2 16:=E3 16:=B3 16:=G4 4r
+// b2 conf=L final beat beams uncertain

@@ -1,0 +1,10 @@
+key 2#
+meter 4/4
+bar 1
+  a: <p> 4:=F5
+  b: 4r
+// b1 conf=M pickup quarter F5 and quarter rest
+bar 2
+  a: <"dolente"> (8..:=B5L 32:=E5J) 28:=E5L 28:=E5 28:=E5 28:=E5 28:=E5 28:=E5 28:=E5J <cresc.> 8:=E5[L 32:=E5] 32:=F5 32:=E5 32:=F5J <"riten."> (32.:=A5L 64:=G5 32:=F5 32:=E5J 64.:=D5L 128:=C5 96:=C5 96:=D5 96:=C5J 64:=B4L 64:=C5 64:=D5 64:=E5J)
+  b: (16:=G2L 16:=E3 16:=B3 16:=G4J) 4r (16:=A2L 16:=E3 16:=C4 16:=G4J) 4r
+// b2 conf=M B5 double-dotted eighth; beat 4: A5 group 32nds with G5 64th hook, D5. 64th + C5 128th, triplet C5 D5 C5 printed with 5 beams read as 64th triplet so bar sums

@@ -1,0 +1,19 @@
+key 3#
+meter 6/8
+clef b F4 @32
+bar 31
+  a: 8:=C6 16:=C5 16:=G5 16:=C6 16:=G5 16:=C6 16:=G6
+  b: 8r 16:=C4 16:=G4 16:=C5 16:=E#5
+// b31 conf=L unresolved-sum: no rests printed for a (after first 8th) nor b (after E5); beats alignment suggests a rests 4 sixteenths before C5 G5
+bar 32
+  a: 16:=C7 16:=C6 16:=G6 16:=C7 16:=C6 16:=G6 16:=C7 16:=C6 16:=G6 16:=C7 16:=C6 16:=G6
+  b: 2.r
+// b32 conf=M
+bar 33
+  a: 16:=C7 16:=C6 16:=G6 16:=C7 16:=C6 16:=G6 16:=C7 16:=C6 16:=G6 16:=C7 16:=C6 16:=G6
+  b: 2.r
+// b33 conf=M
+bar 34
+  a: 8:=C7 8r 4:=A-3 4:=B-3
+  b: 2.r
+// b34 conf=M

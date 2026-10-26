@@ -1,0 +1,14 @@
+key 0
+meter 3/4
+bar 12
+  a: 4:=C6[ 16:=C6]L (16:=G5 16:=A5 16:=B5J 16:=C6L 16:=D6 16:=E6 16:=C6J
+  b: 8:=C3L 8:=G3J 8:=C4+=E4L 8:=G3 8:=C4+=E4 8:=G3J
+// b12 conf=M
+bar 13
+  a: 8.:=B5L) 16:=D6J 8.:=F6L (16:=G5J 16:=F#5L 16:=G5 16:=A5 16:=B5J
+  b: 8:=G2L 8:=G3J 8:=D4+=F4L 8:=G3 8:=D4+=F4 8:=G3J
+// b13 conf=M chord D4+F4 (head above C4 ledger, F4 above E4 ledger; G7 harmony)
+bar 14
+  a: 8.:=C6L) 16:=D6 8:=E6 8:=G6 8:=F6 8:=D6J
+  b: <f> 16:=C3L 16:=G3 16:=E3 16:=G3J 16:=C3L 16:=G3 16:=E3 16:=G3J 16:=B2L 16:=G3 16:=D3 16:=G3J
+// b14 conf=M

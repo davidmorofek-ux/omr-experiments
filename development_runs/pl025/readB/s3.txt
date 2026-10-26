@@ -1,0 +1,16 @@
+key 0
+meter 4/4
+bar 8
+  a: 16r 16:=F#3 16:=A#3 16:=C#4 4.:=F#4+=F3 8:=F4+=F3
+  b: 16:=En2 16:=F#2 16:=A#2 16:=C#3 4:=E3 16r 16:=E4 16:=A#3 16:=F#3 16:=E3 16:=E3 16:=A2 16:=F2
+// b8 conf=L treble beat 1 empty in print, sums to 3 beats; bass signs/pitches M
+bar 9
+  a1: 2r 16r 16:=F4 16:=B4 16:=D#5 16:=F#5 16:=F5 16:=B5 16:=D6
+  a2: 1:=F#4[+=F#3[
+  b: 16r 16:=D#2 16:=F#2 16:=B2 16:=D#3 16:=D3 16:=F#3 16:=B3 8:=D#4 8r 4r
+// b9 conf=M last treble note D6 sign unchecked
+bar 10
+  a1: 8:=F#6 8r 4r q16:=F#3 4.:=F#4 8:=F4+=F3
+  a2: 2:=F#4]+=F#3] 2r
+  b: 16r 16:=En2 16:=F#2 16:=G#2 16:=D3 16:=D3 16:=F#3 16:=G#3 16r 16:=E#4 16:=B3 16:=G#3 16:=D3 16:=E#3 16:=B2 16:=G2
+// b10 conf=M bass accidentals doubtful

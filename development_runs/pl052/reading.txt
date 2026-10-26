@@ -1,0 +1,118 @@
+key 0
+meter 2/4 hidden
+clef a G2
+clef b G2
+clef c F4
+bar 1
+  a: <"a-tempo"> 4:=E5 8:=C5 8:=B4
+  b: <"a-tempo"> <"leggiero"> 4r q16:=E5 8:=E5+=G5 8r
+  c: 8:=C3L 8:=G3+=E4J 8:=C3L 8:=G3+=E4J
+bar 2
+  a: (8:=A4L 8:=B4J) 8:=C5 (16:=E5L 16:=D5J)
+  b: 4r q16:=F5 8:=F5+=C6 8r
+  c: 8:=C3L 8:=A3+=F4J 8:=C3L 8:=A3+=F4J
+bar 3
+  a: (8:=C5L 8:=B4J) 8:=A4 8:=G4
+  b: 4r q16:=F5 8:=F5+=D6 8r
+  c: 8:=C3L 8:=G3+=F4J 8:=C3L 8:=G3+=F4J
+bar 4
+  a: 4:=C5 8:=G5 8:=G5
+  b: 4r q16:=E5 8:=E5+=G6 8r
+  c: 8:=C3L 8:=G3+=E4J 8:=C3L 8:=G3+=E4J
+bar 5
+  a: 4:=G5 8:=E5 8:=D5
+  b: 16r 16:=C5L 16:=C6 16:=C5[J 8:=C5]+=C6 8r
+  c: 8:=E3L 8:=C4+=G4J 8:=E3L 8:=C4+=B-4J
+bar 6
+  a: 4:=C5 4:=F5
+  b: 8r 16:=C5[L 16:=C5]+=C6J 8r 16:=C5[L 16:=C5]+=C6J
+  c: 8:=F3L 8:=C4+=A4J 8:=A3L 8:=C4+=F4J
+bar 7
+  a: 8:=E5 (16:=D5L 16:=F5J) 8:=E5 8:=D5
+  b: 8r 16:=G5[L 16:=G5]+=G6J 8r 16:=G5[L 16:=G5]+=G6J
+  c: 8:=G3L 8:=C4+=E4J 8:=G3L 8:=B3+=F4J
+bar 8
+  a: 4.:=C5 8:=C5
+  b: 4r 16:=F4L 16:=C5 16:=F4 16:=C5J
+  c1: 4r 4:=A3
+  c2: 2:=C3[
+bar 9
+  a: 8:=C5 8:=C5 8:=C5 8:=C5
+  b: 16:=E4L 16:=C5 16:=E4 16:=C5J 16:=D4L 16:=C5 16:=D4 16:=C5J
+  c1: 4:=G3 4:=F3
+  c2: 2:=C3_
+bar 10
+  a: (4.:=C5 16:=E5L 16:=D5J)
+  b: 16:=C4L 16:=C5 16:=C4 16:=C5J 16:=F4L 16:=C5 16:=F4 16:=C5J
+  c1: 4:=E3 4:=A-3
+  c2: 2:=C3_
+bar 11
+  a: 4.:=C5 8:=C5
+  b: 4.:=E4+=C5 8r
+  c1: 4.:=G3 8r
+  c2: 4.:=C3] 8r
+bar 12
+  a: 4:=D5 8:=C5 8:=C5
+  b: <p> 8r 8:=C4+=F4+=A4 8r 8:=A3+=C4+=F4
+  c: 8:=F2 8r 8:=F3 8r
+bar 13
+  a: (8:=D5L 8:=C5J) 8:=E4 8:=F4
+  b: 8r 8:=C4+=F4+=A4 8r 8:=A3+=C4+=F4
+  c: 8:=F2 8r 8:=F3 8r
+bar 14
+  a: (8:=G4L 8:=A4J) 8:=B-4 8:=Bn4
+  b: 8r 8:=E4+=G4+=B-4 8r 8:=A-3+=C4+=E4+=G4
+  c: 8:=F2 8r 8:=F3 8r
+bar 15
+  a: (8:=C5L 16:=E5 16:=D5J) 8:=C5 8:=C5
+  b: 8r 8:=C4+=F4+=A4 8r 8:=A3+=C4+=F4
+  c: 8:=F2 8r 8:=F3 8r
+bar 16
+  a: 4:=C5 8:=D5 8:=C5
+  b: 8r 8:=C4+=F4+=C5 8r 8:=C4+=F4+=C5
+  c: 8:=A2 8r 8:=A-2 8r
+bar 17
+  a: 4:=Bn4 8:=G5 8:=B-4
+  b: 8r 8:=D4+=F4+=Bn4 8r 8:=D4+=F4+=B-4
+  c: 8:=G2 8r 8:=G3 8r
+bar 18
+  a: (4:=B-4 8:=C5L 8:=B4J)
+  b: 8r 8:=D4+=E4+=B-4 8r 8:=C4+=D4+=E4+=B4
+  c: 8:=C3 8r 8:=C2 8r
+bar 19
+  a: 4.:=A4 8:=C5
+  b: 8r 8:=C4+=F4+=A4 8r 8:=C4+=F4+=A4
+  c: 8:=F2 8r 8:=F3 8r
+bar 20
+  a: <"grazioso"> 4:=C5 8:=B-4 8:=A4
+  b: 8r (8:=E-4+=A4+=C5L 8:=D4+=G4+=B-4J) 8r
+  c: 8r 8:=F#2L 8:=G2J 8r
+bar 21
+  a: 4:=A4 8:=G4 8:=G4
+  b: 8r (8:=C#4+=F#4+=A4L 8:=B-3+=D4+=G4J) 8r
+  c: 8r 8:=A2L 8:=B-2J 8r
+bar 22
+  a: (8:=G4L 16:=A4 16:=B-4J) 8:=A4 8:=G4
+  b: 8r 8:=B-3+=E4+=G4 8r 8:=B3+=E4+=G4
+  c: 8:=C3 8r 8:=C2 8r
+bar 23
+  a: 8:=F4 8:=C5 8r <f> 8:=C5
+  b: 8r 4:=C4+=F4+=A4 8r
+  c: 8:=F2 8r 8:=F3' 8:=C4^'
+bar 24
+  a: 4:=C5 8:=C5 <p> 8:=C5
+  b: 8r 8:=E4+=G4L 8:=F4+=A-4J 8r
+  c: <f> 4.:=C3 8:=C4^'
+bar 25
+  a: <"con-duolo"> 4:=C5 8:=C5 8:=C5
+  b: 8r 8:=D4+=F4L 8:=E4+=G4J 8r
+  c: <p> 4.:=C3 8:=C4^'
+bar 26
+  a: <"ritard."> (4.:=C5 16:=E-5L 16:=D-5J)
+  b: 8r 8:=C4+=E4L 8:=D4+=F4 8:=F4+=A-4J
+  c: <"ritard."> 2:=C3[
+bar 27
+  a: 4.:=C5 8:=C5
+  b1: 4.:=E4+=G4 8r
+  b2: 8:=E4+=G4L 8:=D4+=F4 8:=C4+=E4J 8ryy // completed with invisible rests
+  c: 4.:=C3] 8r

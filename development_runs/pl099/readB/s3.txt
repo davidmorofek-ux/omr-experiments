@@ -1,0 +1,19 @@
+key 5#
+meter 4/4
+clef b G2 @8
+clef b F4 @9
+bar 7
+  a1: 4r 4r 4:=D5 4:=E5
+  a2: 4r 4:=F5+=F4 16:=D4 16:=B4 16:=C5 16:=B4 16:=E4 16:=B4 16:=C5 16:=B4
+  b: 16:=G2 16:=B3 16:=C4 16:=B3 16:=G3 16:=B3 16:=C4 16:=B3 16:=G3 16:=B3 16:=C4 16:=B3 16:=G3 16:=B3 16:=C4 16:=B3
+// b7 conf=M first bass note G2 vs A2; clef to treble printed at end of bar for b
+bar 8
+  a1: 4r 4:=E6 4:=E6 4:=E5
+  a2: 4:=C5+=C6 16:=B5 16:=C6 16:=B5 16:=E5 16:=B5 16:=C6 16:=B5 16:=E5 16:=B4 16:=C5 16:=B4 16:=E4
+  b: 16:=Gn3 16:=B3 16:=E4 16:=Gn4 8:=B4 8:=E5 8:=Gn5 8r 4r
+// b8 conf=M
+bar 9
+  a1: 2:=E5 2:=D5
+  a2: 12:=E4 12:=C5 12:=A4 12:=E4 12:=C5 12:=A4 12:=D4 12:=B4 12:=F4 12:=D4 12:=B4 12:=F4
+  b: 12r 12:=F3 12:=C3 12:=F2 12:=F3 12:=D3 12:=F2 12:=F3 12:=D3 12:=F2 12:=F3 12:=D3
+// b9 conf=M triplet eighths unprinted; C3 vs D3 uncertain

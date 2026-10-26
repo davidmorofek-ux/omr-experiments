@@ -1,0 +1,30 @@
+key 4-
+meter 3/4
+bar 17
+  a: 8:=Bn4L 16r 16:=C5J <sf> (4.:=C6+=E5+=C5 8:=A5+=C5
+  b: 4:=D2 4.:=E4+=A3+=E3 (8:=D2
+// b17 conf=L meter 3/4 assumed (bars sum to 3/4 not 2/4); bass last D2 quarter vs eighth unsure; E4 ledger count
+bar 18
+  a: 8:=G5+=E5)L 16r 16:=F5[+=D5+=F4J 4:=F5]+=D5+=F4 4:=D5+=G4
+  b: 8:=E3) 8r 4:=D4+=A3+=E3 4:=D4+=B3+=E3
+// b18 conf=L
+bar 19
+  a: 4:=A4 16r 8r 16:=G4 4:=En4+=B3
+  b: 4:=A2 4:=C4+=A3+=E3 4:=G3+=G2
+// b19 conf=L treble rests after A4 unclear
+bar 20
+  a1: q16:=C5 8:=F5L 16r 16:=F5J 4:=C5 qq16:=D5 qq16:=E5 4:=D5
+  a2: 2:=E4 4:=En4
+  b1: <p> 4:=A3+=C3 4:=A3+=C3 4:=G3+=B2
+  b2: 2:=E2 4r
+// b20 conf=L faint hollow E4/E2 heads with down stems read as half notes
+bar 21
+  a1: 4:=C5[ (16:=C5]L 16:=C5 16:=Bn4J 16:=B4L 16:=An4 16:=A4J)
+  a2: 8:=F4 8r
+  b: (4:=F2 4:=A3+=C3) 4:=F2
+// b21 conf=L unresolved-sum treble (signs before B4/A4 are flats, not rests; chromatic C C Bn Bb An Ab)
+bar 22
+  a: q16:=G4 8:=C5L 16r (16:=C5+=E4J 4:=G4 4:=A4)
+  b1: 4r 4:=G3+=C3 4:=Bn2
+  b2: 4:=En2 4r 4:=F2
+// b22 conf=L

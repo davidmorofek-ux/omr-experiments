@@ -1,0 +1,32 @@
+key 4#
+meter 2/4
+bar 22
+  a: (8:=E#5+=E#6L 8:=F5+=F6) 8:=C5+=C6' 8:=D5+=D6'J
+  b: (16:=G4L 16:=B3 16:=A4 16:=B3J 16:=E4L 16:=B3 16:=F4 16:=B3J)
+// b22 conf=L unresolved-sum printed bar is 2 quarters (looks like 2/4)
+bar 23
+  a: 8:=E5+=E6 (4:=G5+=G6 8:=C6+=C7)
+  b1: 16:=G4L 16:=B3 16:=E4 16:=G4J 16:=C5L 16:=G4 16:=E4 16:=B3J
+  b2: 4r 4:=C5
+// b23 conf=M C5 has extra down stem (second voice)
+bar 24
+  a: (8:=B5+=B6L 8:=G5+=G6) 8:=E5+=E6 8:=Dn5+=Dn6J
+  b1: 16:=B4L 16:=G4 16:=E4 16:=B3J 16:=B4L 16:=G4 16:=E4 16:=B3J
+  b2: 4:=B4 4:=B4
+// b24 conf=M both B4 have down stems (second voice)
+bar 25
+  a: (4:=C5+=C6 8:=D#5+=D#6L 8:=E#5+=E#6J
+  b: <"espressivo-molto"> 16:=E#4L 16:=G4 16:=E4 16:=B3J 16:=E4L 16:=G4 16:=E4 16:=B3J
+// b25 conf=L unresolved-sum 2 quarters
+bar 26
+  a: 8:=F5+=F6L 8:=G5+=G6 8.:=A5+=A6) 16:=C5+=C6J
+  b: 16:=F4L 16:=A4 16:=F4 16:=C4J 16:=A3L 16:=C4 16:=F4 16:=A4J
+// b26 conf=L unresolved-sum 2 quarters
+bar 27
+  a: (4:=C5+=C6 4:=Cn5[+=Cn6[
+  b: 16:=D4L 16:=F4 16:=D4 16:=A3J 16:=D4L 16:=F4 16:=D4 16:=A3J
+// b27 conf=L unresolved-sum 2 quarters
+bar 28
+  a: 4:=C5]+=C6] 4:=B4+=B5)
+  b: 16:=D4L 16:=F4 16:=D4 16:=A3J 16:=D4L 16:=F4 16:=D4 16:=A3J *clefF4
+// b28 conf=L unresolved-sum 2 quarters

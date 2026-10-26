@@ -1,0 +1,26 @@
+key 1-
+meter 3/4
+bar 7
+  a1: qq16:=F4 8:=F4+=B4+=D5 8:=A4+=C5 4:=A4+=C5 4r
+  a2: 2r 8.:=F4 16:=D4
+  b: 8:=B2 8:=G1 4:=C1 4r
+// b7 conf=L meter looks 3/4 not 2/4; chords and bass unclear
+bar 8
+  a1: 8.:=A4+=C5 16:=A4+=C5 4:=C5+=E5 4:=A4+=C5
+  a2: 2.:=F4
+  b1: 4r 4:=E4 4:=C4
+  b2: 4:=E2 2:=E3
+// b8 conf=L
+bar 9
+  a: 8:=B4+=D5+=G4 8:=G4+=B4 4:=B4+=D5 4:=B4+=D5
+  b1: 4:=C4 4:=C4 4:=C4
+  b2: 8.:=E3 16:=E3 8:=E3 8:=E3 4:=C3
+// b9 conf=L
+bar 10
+  a: 8:=E4+=G4+=B4 8:=A3+=C4 8:=F4+=A4 8:=C4+=E4 8:=C5+=A4 8:=G4+=B4
+  b: 8r 8:=E2 8r 8:=C4 4:=C3
+// b10 conf=L
+bar 11
+  a: 8:=B5+=C5 8:=D5+=B4 2:=F5+=B4
+  b: 8:=C4 8:=C4+=E4 2:=C4+=F3
+// b11 conf=L

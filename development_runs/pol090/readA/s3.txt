@@ -1,0 +1,32 @@
+key 2-
+meter 3/4
+bar 15
+  a1: (2.:=A5
+  a2: (2:=F5 8:=En5 8:=A4)
+  b: 4:=A2 4:=G4+=C#4+=A3 4:=G4+=C4+=A3
+// b15 conf=M
+bar 16
+  a1: 8:=D5)
+  a2: (8:=G#4 8:=B4 8:=A4 8:=En4 8:=Gn4 8:=F4
+  b: 4:=D2 2:=D4+=A3+=F3[
+// b16 conf=L unresolved-sum: D5 flagged 8th, nothing else printed in that voice
+bar 17
+  a: 8:=En4 8:=G4 8:=F4) (8:=E4 8:=G4 8:=F4)
+  b: 8:=D4+=A3+=F3] 8r 4r 4r
+// b17 conf=M
+bar 18
+  a: 8r 8:=F4[ 2:=D5+=F5+=F4]
+  b: 4:=B2+=B1 4:=F3+=B3+=D4 4:=F3+=B3+=D4
+// b18 conf=M
+bar 19
+  a: 8r (8:=D4[ 4:=B4+=D5+=D4]) 4:=D4+=F#4+=B4+=D5
+  b: 4:=D3+=D2 4:=F#3+=B3+=D3 4:=F3+=B3+=D3
+// b19 conf=M
+bar 20
+  a: 8r (8:=F#4 8:=G4 8:=Bn4 8:=C5 8:=D5
+  b: 4:=E2 4:=E3+=B3+=C4 4:=E3+=B3+=C4
+// b20 conf=M
+bar 21
+  a: 8:=E5 8:=A5 8:=G5 8:=A6 8:=G6) 8:=C6
+  b: 4:=C2 4:=G3+=B3+=E4 4:=G3+=B3+=E4
+// b21 conf=M

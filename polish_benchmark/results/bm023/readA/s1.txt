@@ -1,0 +1,22 @@
+key 0
+meter 3/4
+bar 1
+  a: 8.:=C5+=C6L 16:=B4+=B5J 4.:=A4+=A5 8:=C5+=C6
+  b: 8:=A2+=A3L 8:=E3+=A3+=C4J 8:=E3+=A3+=C4L 8:=E3+=A3+=C4 8:=E3+=A3+=C4 8:=E3+=A3+=C4J
+// b1 conf=M bass first pair beam looked double (could be 8. 16); placed by alignment as 8 8
+bar 2
+  a: 8:=B4+=B5L (16:=B5 16:=E6J) (4.:=E5 8:=G#5)
+  b: 8:=E2+=E3L 8:=E3+=B3+=D4J 8:=E3+=B3+=D4L 8:=E3+=B3+=D4 8:=E3+=B3+=D4 8:=E3+=B3+=D4J
+// b2 conf=M chord top note D4 vs E4; accidental before G5 read as sharp
+bar 3
+  a: (16:=A5L 16:=G#5 16:=A5 16:=B5J) (16:=C6L 16:=B5 16:=C6 16:=D6J) (8:=E6L 8:=C6J)
+  b: 8:=A2L 8:=E3+=A3+=C4J 8:=E3+=A3+=C4L 8:=E3+=A3+=C4 8:=E3+=A3+=C4 8:=E3+=A3+=C4J
+// b3 conf=M third and fourth 16th pitches slightly uncertain
+bar 4
+  a: 8:=B5L (16:=B5 16:=E6J) (4.:=E5 8:=G#5)
+  b: 8:=E2+=E3L 8:=E3+=B3+=D4J 8:=E3+=B3+=D4L 8:=E3+=B3+=D4 8:=E3+=B3+=D4 8:=E3+=B3+=D4J
+// b4 conf=M
+bar 5
+  a: (16:=A5L 16:=G#5 16:=C6 16:=B5J) (4:=D5+=B5 8:=C5+=A5) 8r
+  b: 8:=B3+=D4L 8:=E3+=G#3+=D4J 8r 8:=E2+=E3L 8:=A2+=E3J 8r
+// b5 conf=M bass first chord B3+D4 (head in space under C4 ledger); accidentals read as sharps

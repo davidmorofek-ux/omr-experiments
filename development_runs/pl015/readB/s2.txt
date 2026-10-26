@@ -1,0 +1,22 @@
+key 5#
+meter 2/4
+bar 7
+  a: 16:=E5 16:=F5 16:=Gn5 16:=F5 8:=E5 8:=E5
+  b: 8:=E2 8:=B3+=E3 8:=Gn3+=E4 8:=B3+=E3
+// b7 conf=M bass eighth is a flagged note E2 not a rest
+bar 8
+  a: 2:=E5
+  b: 8:=E2 8:=B3+=E3 8:=Gn3+=E4 8:=B3+=E3
+// b8 conf=M
+bar 9
+  a: 16:=E5 16:=F5 16:=Gn5 16:=A#5 4:=B5
+  b: 8:=E2 8:=B3+=E3 8:=Gn3+=E4 8:=B3+=E3
+// b9 conf=M sign before A5 read as sharp
+bar 10
+  a: 16:=B5 16:=E6 16:=Cn6 16:=B5 16:=A5 16:=B5 16:=A5 16:=Gn5
+  b: 8:=E2 8:=B3+=E3 8:=Gn3+=E4 8:=B3+=E3
+// b10 conf=M upper ledger notes
+bar 11
+  a: 16:=F5 16:=An5 16:=Gn5 16:=F5 8:=E5 8:=E5
+  b: 8:=E2 8:=B3+=E3 8:=Gn3+=E4 8:=B3+=E3
+// b11 conf=M

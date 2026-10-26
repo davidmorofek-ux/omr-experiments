@@ -1,0 +1,18 @@
+key 3#
+meter 6/8
+bar 31
+  a: 8:=C6) 4r 16:=C5L 16:=G5J 16:=C6L 16:=G5 16:=C6 16:=G6J)
+  b: 8r (16:=C4L 16:=G4J 16:=C5L 16:=E#5J <dim.> 4.r
+// b31 conf=H cross-staff run, filled rests a (4r) and b (4.r)
+bar 32
+  a: 16:=C7L 16:=C6 16:=G6 16:=C7J 16:=C6L 16:=G6 16:=C7 16:=C6J 16:=G6L 16:=C7 16:=C6 16:=G6J
+  b: *clefF4 2.r
+// b32 filled rests, bass clef inline conf=M
+bar 33
+  a: <"riten."> 16:=C7L 16:=C6 16:=G6 16:=C7J 16:=C6L 16:=G6 16:=C7 16:=C6J 16:=G6L 16:=C7 16:=C6 16:=G6J
+  b: 2.r
+// b33 conf=M
+bar 34
+  a: 8:=C7 8r (4:=A-3' 4:=B-3')
+  b: 2.r
+// b34 conf=M

@@ -1,0 +1,26 @@
+key 5#
+meter 4/4
+bar 1
+  a: 2:=F5+=F4 2:=F5+=F4
+  b: 4:=Dn4+=Fn3 4:=B3 4:=C4+=E3 4:=A3
+// b1 conf=M bass D4 on ledger, naturals on D4 F3
+bar 2
+  a: 2:=F5+=F4 2:=F4
+  b: 4:=C4+=E3 4:=A3 4:=B#3+=D3 4:=An3
+// b2 conf=M B#3 sharp on B3 head
+bar 3
+  a: 2:=F4 2:=F4
+  b: 2:=B#3+=D3 2:=An3+=B3+=D3
+// b3 conf=M
+bar 4
+  a: 2:=F4 2:=F4+=G4
+  b: 2:=A3+=B3+=D3 2:=B#3+=G3+=D3
+// b4 conf=M
+bar 5
+  a: 2:=F4+=G4 2:=An4+=F4
+  b: 2:=B3+=G3+=D3 2:=B#3+=F3+=Dn3
+// b5 conf=M chord 2 treble may hold 3 heads
+bar 6
+  a: 2:=A4+=F4 2:=A#4+=E4;
+  b: 2:=B3+=F3+=D3 2:=C4+=F3+=C3;
+// b6 conf=M

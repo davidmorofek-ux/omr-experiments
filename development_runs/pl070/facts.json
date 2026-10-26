@@ -1,0 +1,210 @@
+{
+ "key": "5#",
+ "meter": "4/4",
+ "meter_printed": false,
+ "tuplets": "none",
+ "notes": "Piano grand staff, 4 sharps (F C G D). No time signature visible on this page; 4/4 inferred. S1 starts with a short first bar (pickup-like, grace notes). Dynamics/pedal only; no clef changes, repeats or multirests. Grace notes in S1, S2, S4. S2 ends with double bar. [orchestrator zoom: key 5#]",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 703,
+     "kind": "single"
+    },
+    {
+     "x": 1061,
+     "kind": "single"
+    },
+    {
+     "x": 1363,
+     "kind": "single"
+    },
+    {
+     "x": 1733,
+     "kind": "single"
+    },
+    {
+     "x": 2048,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 725,
+     "kind": "single"
+    },
+    {
+     "x": 1035,
+     "kind": "single"
+    },
+    {
+     "x": 1356,
+     "kind": "single"
+    },
+    {
+     "x": 1733,
+     "kind": "single"
+    },
+    {
+     "x": 2052,
+     "kind": "double"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bar at 1733 had no candidate, found by eye; right end approx"
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 667,
+     "kind": "single"
+    },
+    {
+     "x": 1008,
+     "kind": "single"
+    },
+    {
+     "x": 1379,
+     "kind": "single"
+    },
+    {
+     "x": 1714,
+     "kind": "single"
+    },
+    {
+     "x": 2050,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 661,
+     "kind": "single"
+    },
+    {
+     "x": 1076,
+     "kind": "single"
+    },
+    {
+     "x": 1404,
+     "kind": "single"
+    },
+    {
+     "x": 1731,
+     "kind": "single"
+    },
+    {
+     "x": 2056,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 674,
+     "kind": "single"
+    },
+    {
+     "x": 1018,
+     "kind": "single"
+    },
+    {
+     "x": 1357,
+     "kind": "single"
+    },
+    {
+     "x": 1708,
+     "kind": "single"
+    },
+    {
+     "x": 2056,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  }
+ ]
+}

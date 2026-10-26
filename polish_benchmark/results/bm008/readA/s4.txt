@@ -1,0 +1,15 @@
+key 2#
+meter 4/4
+bar 4
+  a: (16:=C5^L 16:=B4J)[ <"cresc.-molto"> (24:=B4]L 24:=B4 24:=B-4J 24:=A4L 24:=G#4 24:=Gn4J) 4:=F4[ (28:=F4]L 28:=F4 28:=Fn4 28:=E4 28:=E-4 28:=D4 28:=C4J)
+  b: 40r (40:=G2L 40:=G3 40:=D4 40:=G4J) 4r 16r (16:=D2L 16:=D3 16:=A3J) 4r
+// b4 conf=M second part of split bar (7/8 here); triplets have 2 beams; F4 stemmed without flag, aligned with a bass quarter
+bar 5
+  a: 4:=Cn4[ (20:=C4]L 20:=C4 20:=C4 20:=C4 20:=C4J) (32:=C4;L 32:=D4 32:=C4 32:=D4 <"accelerando."> 32:=E4 32:=D4 32:=C4 32:=B3 32:=B3 32:=D4 32:=C4 32:=B3J)
+  b: <f> 8r (16:=E1L 16:=E2 16:=Cn3 16:=A#3J) 4:=G4 4r
+// b5 conf=L unresolved-sum cadenza, both staves 7/8 as printed; Cn4 read as quarter (head possibly hollow), no dot, tied to next C4; bass quintuplet with 8th rest unclear
+bar 6
+  a: 1r
+  b1: <"a-tempo."> <p> 4:=B3 4:=A#3 2:=E3+=G3+=B3+=D4:
+  b2: 2r 2:=F2
+// b6 conf=L treble empty in print (1r added); half rest on bottom line implies F2 lower voice; chord heads in thirds uncertain

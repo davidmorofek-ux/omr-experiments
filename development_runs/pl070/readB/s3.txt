@@ -1,0 +1,22 @@
+key 5#
+meter 4/4
+bar 11
+  a: 4:=E5 4:=D5 4:=C5 4:=G4
+  b: 4:=B1+=F3+=E4 4:=B3 4:=F3+=E4 4:=B3
+// b11 conf=M low head
+bar 12
+  a: 1:=C5
+  b: 4:=F3+=E4 4:=B3 4:=B1+=F3+=E4 4:=B3
+// b12 conf=M
+bar 13
+  a: 4:=C5 4:=Gn4 2:=C5
+  b: 4:=B1+=F3+=E4 4:=B3 4:=F3+=E4 4:=B3
+// b13 conf=M
+bar 14
+  a: 4:=C5 4:=F4 4:=C5 4:=D5
+  b: 4:=F3+=E4 4:=B3 4:=F3+=E4 4:=B3
+// b14 conf=M
+bar 15
+  a: 4:=C5 4:=B4 4:=F5 4:=A5
+  b: 4:=F3+=D4 4:=B3 4:=F3+=D4 4:=B3
+// b15 conf=M

@@ -1,0 +1,27 @@
+key 4#
+meter 2/4
+bar 13
+  a: q16:=G4 8:=G5 4:=B4 8:=B#4
+  b: 16:=G3+=E3 16:=B3 16:=E4 16:=F4 16:=G4 16:=F4 16:=E4 16:=D4
+// b13 conf=M last treble accidental sharp on B4; bass ledger notes
+bar 14
+  a: 16:=C5 16:=A4 16:=E5 16:=F5 8:=G5 16:=A#4 16:=B4
+  b: 16:=C4 16:=D4 16:=C4 16:=F3 16:=B3 16:=Dn4 16:=B3 16:=E#3
+// b14 conf=M accidental types
+bar 15
+  a: 16:=C5 16:=F4 16:=D5 16:=E5 8:=F5 16:=G4 16:=An4
+  b: 16:=A#3 16:=C4 16:=A3 16:=En3 16:=An3 16:=Cn4 16:=A3 16:=D3
+// b15 conf=M naturals vs sharps in bass
+bar 16
+  a: 16:=B4 16:=E4 16:=D5 16:=E5 16:=A4 16:=E4 16:=D5 16:=E5
+  b: 16:=G3 16:=B3 16:=G3 16:=Dn3 16:=A3 16:=C4 16:=A3 16:=C3
+// b16 conf=M
+bar 17
+  a: 16:=G4 16:=Dn4 16:=C5 16:=Dn5 16:=F4 16:=C4 16:=B#4 16:=C5
+  b: 16:=G3 16:=B3 16:=G3 16:=B2 16:=F3 16:=A3 16:=F3 16:=A2
+// b17 conf=M accidentals
+bar 18
+  a1: 16r 16:=C4 16:=D4 16:=A4 8.:=G4 16:=G4
+  a2: 16r 8.:=C4 16:=G4 16:=C4 16:=D4 16:=G4
+  b: 16:=F3 16:=A3 16:=F3 16:=B2 16:=F3 16:=A3 16:=F3 16:=B2
+// b18 conf=M two voices

@@ -1,0 +1,280 @@
+{
+ "reference": "dataset kern (btrkeks/polish-scores)",
+ "notes": {
+  "notes_ref": 245,
+  "notes_pred": 236,
+  "pitch_correct": 0.9184,
+  "exact": 0.9061,
+  "pitch_errors": 8,
+  "accidental_errors": 3,
+  "duration_errors": 3,
+  "missing": 9,
+  "extra": 0,
+  "cross_staff": 0,
+  "bars_ref": 14,
+  "bars_pred": 14,
+  "bar_length_errors": 0
+ },
+ "text": {
+  "raw": {
+   "CER": 0.0768,
+   "SER": 0.0831,
+   "LER": 0.1592
+  },
+  "normalised": {
+   "CER": 0.0645,
+   "SER": 0.0627,
+   "LER": 0.0993
+  }
+ },
+ "marks": {
+  "slur": {
+   "ref": 81,
+   "pred": 83,
+   "correct": 80,
+   "precision": 0.964,
+   "recall": 0.988,
+   "f1": 0.976
+  },
+  "tie": {
+   "ref": 0,
+   "pred": 1,
+   "correct": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "beam": {
+   "ref": 93,
+   "pred": 92,
+   "correct": 92,
+   "precision": 1.0,
+   "recall": 0.989,
+   "f1": 0.995
+  },
+  "partial beam": {
+   "ref": 6,
+   "pred": 6,
+   "correct": 6,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "arpeggio": {
+   "ref": 4,
+   "pred": 4,
+   "correct": 4,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "grace": {
+   "ref": 29,
+   "pred": 29,
+   "correct": 29,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "error_kinds": {
+  "pitch": 8,
+  "duration": 3,
+  "accidental": 3,
+  "missing": 9
+ },
+ "per_bar": {
+  "3": {
+   "pitch": 6
+  },
+  "4": {
+   "duration": 3,
+   "accidental": 1,
+   "missing": 9,
+   "mark:beam": 1
+  },
+  "6": {
+   "pitch": 2,
+   "mark:tie": 1,
+   "mark:slur": 2
+  },
+  "8": {
+   "accidental": 1
+  },
+  "11": {
+   "mark:slur": 1
+  },
+  "13": {
+   "mark:slur": 1
+  },
+  "14": {
+   "accidental": 1
+  }
+ },
+ "examples": [
+  [
+   "3",
+   "1",
+   "pitch +1 steps",
+   "D6",
+   "E-6"
+  ],
+  [
+   "3",
+   "1",
+   "pitch +1 steps",
+   "E-6",
+   "F6"
+  ],
+  [
+   "3",
+   "1",
+   "pitch +1 steps",
+   "F6",
+   "G6"
+  ],
+  [
+   "3",
+   "1",
+   "pitch +1 steps",
+   "E-6",
+   "F6"
+  ],
+  [
+   "3",
+   "1",
+   "pitch +1 steps",
+   "D6",
+   "E-6"
+  ],
+  [
+   "3",
+   "1",
+   "pitch +1 steps",
+   "C6",
+   "D6"
+  ],
+  [
+   "4",
+   "0",
+   "duration",
+   "D4",
+   "1/2",
+   "2"
+  ],
+  [
+   "4",
+   "0",
+   "duration",
+   "F4",
+   "1/2",
+   "2"
+  ],
+  [
+   "4",
+   "0",
+   "duration",
+   "G4",
+   "1/2",
+   "2"
+  ],
+  [
+   "4",
+   "1",
+   "accidental",
+   "B5",
+   "B-5"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "D4",
+   "1/2"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "F4",
+   "1/2"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "G4",
+   "1/2"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "D4",
+   "1/2"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "F4",
+   "1/2"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "G4",
+   "1/2"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "D4",
+   "1/2"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "F4",
+   "1/2"
+  ],
+  [
+   "4",
+   "0",
+   "missing",
+   "G4",
+   "1/2"
+  ],
+  [
+   "6",
+   "0",
+   "pitch +1 steps",
+   "B3",
+   "C4"
+  ],
+  [
+   "6",
+   "0",
+   "pitch +1 steps",
+   "D4",
+   "E4"
+  ],
+  [
+   "8",
+   "0",
+   "accidental",
+   "F#3",
+   "F3"
+  ],
+  [
+   "14",
+   "1",
+   "accidental",
+   "C5",
+   "C#5"
+  ]
+ ]
+}

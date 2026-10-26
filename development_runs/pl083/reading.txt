@@ -1,0 +1,120 @@
+key 3#
+meter 6/8 hidden
+clef a G2
+clef b F4
+clef a G2 @30
+clef b G2 @31
+bar 1
+  a: 4:=B4+=E5+=B5 8r 8:=E4L 8:=G4 8:=B4J
+  b1: 4:=C2]+=C3 (4:=G3 4:=D4
+  b2: 4:=C2+=C3 2:=C3
+bar 2
+  a: (8:=A4L) 8:=E4 8:=A4 8:=E5 8:=A4 8:=A5J
+  b: 4:=C4+=F3) 4r (4:=Fn3+=Fn2
+bar 3
+  a: 4:=Fn5+=A5+=Fn6 <p> 8r (8:=A4L 8:=F5 8:=A5J
+  b1: 4:=D2+=D3) (4:=A3 4:=E4
+  b2: 4:=D2+=D3 2:=D3
+bar 4
+  a: 4:=B4+=Fn5+=B5) 8r (8:=B4L 8:=F5 8:=B5J
+  b: 4:=D4) (4:=Gn3 4:=Gn4
+bar 5
+  a: 4:=D5+=Fn5+=D6) <"dolce"> 8r (8:=Cn6L 8:=A5 8:=D6J
+  b: 4:=Cn4+=A4) (4:=C4 4:=Fn4
+bar 6
+  a: 8:=Cn6L 8:=A5 8:=Fn5 8:=Cn5 8:=A4 8:=D5J)
+  b: 4:=A4) 4r 4r
+bar 7
+  a: 4:=E5+=B-4+=E4 8r (8:=D5L 8:=B4 8:=E5J
+  b: 4:=Cn3+=Cn2 (4:=C3 4:=Gn3
+bar 8
+  a: 8:=D5L 8:=B-4 8:=Gn4 8:=D4 8:=E4 8:=B4J
+  b: 4:=B-3) 4r 4r
+bar 9
+  a: <"poco-riten."> 4:=A3+=Fn4+=A4) 8r (8:=E4L 8:=D4 8:=A4J
+  b: 4r (4:=Fn2 4:=D3
+bar 10
+  a: 4:=C#4) 8r (8:=B3L 8:=A3 8:=C4J
+  b: 4:=A3) (4:=Fn2 4:=Fn3)
+bar 11
+  a: <"a-tempo"> 4:=A3+=D4+=F#4) 8r 8:=D4L 8:=F4 8:=A4J
+  b1: 4:=Bn1 (4:=F#3 4:=C4
+  b2: 4r 2:=B2
+bar 12
+  a: (q16:=G4 4.:=F4) (8:=E4 4:=G4+=D5)
+  b: 4:=B3 4:=E3 4:=B3
+bar 13
+  a: 4:=C4+=G4+=C5 8r <cresc.> 8:=F4L 8:=C4 8:=G4J
+  b: 4:=A2) 4:=B3 4:=E3
+bar 14
+  a: (8:=F4L 8:=E4 8:=C5 8:=E5 8:=C5 8:=C6J
+  b: (4:=C4 4:=E3 4:=A2)
+bar 15
+  a: 4:=E5+=A5+=E6) 8r (8:=A4L 8:=C5 8:=E5J
+  b1: 4:=F2 (4:=A3 4:=E4
+  b2: 4r 2:=F3[
+bar 16
+  a: 8:=D5L) (8:=A4 8:=D5 8:=A5 8:=A5 8:=D6+=A6J
+  b1: 4:=D4) 4r (4:=F3+=F2
+  b2: 4:=A3+=F3] 4r 4r
+bar 17
+  a: 4:=G5+=D6+=G6) 8r <cresc.> (8:=G4L 8:=B4 8:=D5J
+  b1: 4:=E#3+=E#2) (4:=G3 4:=D4
+  b2: 4r 2:=E3
+bar 18
+  a: 8:=C5L) (8:=Gn4 8:=C5 8:=Gn5 8:=G5 8:=C6+=Gn6J
+  b1: 4:=C4) 4r (4:=E3+=E2
+  b2: 4:=Gn3+=En3] 4r 4r
+bar 19
+  a: 4:=F5+=C6+=F6) 8r (8:=F4L 8:=A#4 8:=C5J
+  b1: 4:=D3+=D2) 4:=F3 4:=C4
+  b2: 4r 2:=D3[
+bar 20
+  a: 8:=B4L) (8:=F4 <cresc.> 8:=B4 8:=F5 8:=F5 8:=B5+=F6J)
+  b: 4.:=B3+=F3+=D3] 4r (8:=D3+=D2
+bar 21
+  a: 4:=E#5+=B5+=E#6 8r (8:=E5L 8:=B5 8:=E6J
+  b1: 4:=C3+=C2) *clefG2 (4:=C4 4:=B4
+  b2: 4r 2:=C4[
+bar 22
+  a: 4:=G5+=D6+=A6) 8r <cresc.> (8:=En5L 8:=D5 8:=F5+=D6J
+  b1: 4:=A4) 4:=B#3 4:=A4
+  b2: 4:=C4] 2:=B#3[
+bar 23
+  a: 4:=C5+=E#5+=C6) <p> 8r (8:=C5L 8:=G4 8:=G5J
+  b: 4:=G4+=C4] *clefF4 (4:=C3 4:=E#4
+bar 24
+  a: 4:=B4+=C5+=B5) 8r (8:=G4L 8:=A4 8:=B#4+=A5J
+  b: 4:=F4) 4:=C3 4:=F4
+bar 25
+  a: 4:=G4+=C5+=G5) <dim.> 8r (8:=G4L 8:=C4 8:=C5J
+  b1: 4r (4:=C3 4:=B3
+  b2: 4:=E#4) 2:=C3[
+bar 26
+  a: 4:=En4+=F4+=En5) 8r 8:=E4L 8:=D4 8:=F4+=D5J
+  b1: 4:=A3 4:=B#2 4:=A3
+  b2: 4:=C3] 2:=B#2[
+bar 27
+  a: 4:=C5]+=E#4+=D#4+=C4[ 8r 8:=C4_L 8:=A3 8:=D#4J
+  b: 4:=G3]+=C3] (4:=C2 4:=F3
+bar 28
+  a: 4:=G4+=C4]+=G3 8r (8:=C5L 8:=A4 8:=D#5J
+  b: 4:=E#3) (4:=C3 4:=F4
+bar 29
+  a: 8:=G5+=C5+=G4) 4r *clefF4 (16:=C3L 16:=G3J 16:=C4L 16:=G3 16:=C4 16:=G4J *clefG2
+  b: 8:=E#4L) 16:=C2 16:=G2J <"veloce-e-cresc."> 16:=C3L 16:=E#3J 4.r
+bar 30
+  a: 8:=C5) 4r 16:=C4L 16:=G4J 16:=C5L 16:=G4 16:=C5 16:=G5J
+  b: 8r 16:=C3L 16:=G3J 16:=C4L 16:=E#4J 4.r *clefG2
+bar 31
+  a: 8:=C6 4r 16:=C5L 16:=G5J 16:=C6L 16:=G5 16:=C6 16:=G6J
+  b: 8r 16:=C4L 16:=G4J 16:=C5L 16:=E#5J <dim.> 4.r
+bar 32
+  a: 16:=C7L 16:=C6 16:=G6 16:=C7J 16:=C6L 16:=G6 16:=C7 16:=C6J 16:=G6L 16:=C7 16:=C6 16:=G6J
+  b: *clefF4 2.r
+bar 33
+  a: <"riten."> 16:=C7L 16:=C6 16:=G6 16:=C7J 16:=C6L 16:=G6 16:=C7 16:=C6J 16:=G6L 16:=C7 16:=C6 16:=G6J
+  b: 2.r
+bar 34
+  a: 8:=C7 8r (4:=A-3' 4:=B-3')
+  b: 2.r

@@ -1,0 +1,41 @@
+key 0
+meter 3/8
+bar 19
+  a1: 4:=F4 16:=E4 16:=B-4
+  a2: 8r 8:=A#3+=B-3 8:=A3+=C4
+  b: 8r 8:=G3 8:=G3
+// b19 conf=L chords and accidentals in a2 uncertain
+bar 20
+  a1: 8.:=B-4 16:=A4 16:=F4 16:=D4
+  a2: 8:=C#4+=G#3 8:=D4+=A3
+  b: 8:=F3 16:=F2 16r 8r
+// b20 conf=L a2 sums to 2/8 only, pitches uncertain
+bar 21
+  a: 4:=C4 16:=B3 16:=F4
+  b1: 8r 8:=G3 8:=G3
+  b2: 8r 8:=F#3+=D3 8:=F3+=D3
+// b21 conf=M
+bar 22
+  a: 8.:=F4 16:=E4 16:=C4 16:=A3
+  b1: 8:=G#3+=D#3 16:=A3+=E3 16r 8r
+  b2: 8:=C3 16:=C2 16r 8r
+// b22 conf=L sharps and chord notes uncertain
+bar 23
+  a: 8:=E4 8:=D#4+=A#3 8:=Dn4+=G3+=G4
+  b: 8r 8:=B2 8:=B-2
+// b23 conf=L
+bar 24
+  a: 8:=C#4+=G3 8:=Fn4+=Cn4+=Fn3 8:=E4+=C4+=E3
+  b: 8:=A2 8:=A-2 8:=G2
+// b24 conf=L
+bar 25
+  a1: 8.:=D4+=C4 16:=E4 16:=F4 16:=G4
+  a2: 8r 8r 8:=B3
+  b1: 8.:=D3 16:=E3 16:=F3 16:=G3
+  b2: 16:=F#2 16:=A2 8:=G2 8:=G1
+// b25 conf=L cross staff stems, voices uncertain
+bar 26
+  a: 8:=G4+=B3 8:=C4 8:=G3
+  b1: 8:=F3 8:=E3 8r
+  b2: 8:=C2 8:=C3 8r
+// b26 conf=L

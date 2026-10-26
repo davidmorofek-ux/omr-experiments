@@ -1,0 +1,28 @@
+key 4#
+meter 2/4
+bar 26
+  a: 8:=F4 8:=C4 8:=En4 16:=D4 16:=C4
+  b: 16:=B2 16:=A#2 16:=B2 16:=G2 8:=A2 8:=F2
+// b26 conf=M natural sign before E4 read as natural
+bar 27
+  a: 16:=D4 16:=B3 16:=D4 16:=G4 16:=F4 16:=C4 16:=D4 16:=E4
+  b: 8:=B2 4:=B3 8:=A#3
+// b27 conf=M
+bar 28
+  a: 16:=D4 16:=B3 16:=D4 16:=G4 16:=F4 16:=C4 16:=D4 16:=E4
+  b: 8:=B3 4:=B2 8:=A#2
+// b28 conf=M
+bar 29
+  a: 16:=D4 16:=B3 16:=D4 16:=C4 8r 16:=E4 16:=F4
+  b1: 4r 16:=B3 16:=A3 16:=G3 16:=F3
+  b2: 8:=B2 8:=C3 8:=D3 8:=B2
+// b29 conf=M zigzag sign above staff at bar start ignored
+bar 30
+  a: 8:=G4T 16:=F4 16:=E4 8:=A#4T 16:=G4 16:=F4
+  b1: 8:=E3 8:=B3 4r
+  b2: 8:=E3 8r 4:=E4
+// b30 conf=L two voices in bass guessed (shared E3 head, hidden rests)
+bar 31
+  a: 8:=B4 8:=F4 8:=An4 16:=G4 16:=F4
+  b: 16:=E4 16:=D4 16:=E4 16:=C4 8:=D4 8:=B3
+// b31 conf=M bass ledger notes

@@ -1,0 +1,27 @@
+key 5#
+meter 2/4
+bar 23
+  a: 8:=F4 16:=E4 16:=D4 16:=C4 16r 16:=C4 16:=B3
+  b: 8:=B1 8:=F3+=B2 8:=A3+=E3 8:=F3+=B2
+// b23 conf=M low bass note and grace-free rhythm read from beams
+bar 24
+  a: 2:=D4
+  b: 8:=B1 8:=F3+=B2 8:=B3+=D3 8:=F3+=B2
+// b24 conf=M
+bar 25
+  a: qq32:=D4 qq32:=F4 qq32:=B4 4:=D5 4:=D5
+  b: 8:=B1 8:=B3+=D3 8:=D4+=F3 8:=B3+=D3
+// b25 conf=M
+bar 26
+  a: qq32:=D4 qq32:=F##4 qq32:=B4 4:=D5 4:=D5
+  b: 8:=A1 8:=B3+=D3 8:=D4+=F##3 8:=B3+=D3
+// b26 conf=M double sharps read from x signs
+bar 27
+  a: qq32:=D4 qq32:=G4 qq32:=B4 16:=D5 16:=F5 16:=E5 16:=D5 16:=C5 16r 16:=C5 16:=B4
+  b: 8:=G1 8:=B3+=D3 8:=D4+=G3 8:=B3+=D3
+// b27 conf=M
+bar 28
+  a1: qq32:=D4 qq32:=F4 qq32:=A4 2:=D5+=A4
+  a2: 2:=F4
+  b: 8:=F1 8:=A3+=D3 8:=D4+=F3 8:=A3+=D3
+// b28 conf=L second voice F4 and grace pitches unclear

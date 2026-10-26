@@ -1,0 +1,18 @@
+key 5#
+meter 4/4
+bar 4
+  a1: 4r (4:=B4+=B3 4:=An4+=An3 4:=Gn4+=Gn3
+  a2: 8:=B4] 8r 2.:=E4
+  b: 16r (16:=E4L 16:=B3 16:=Gn3J 16:=C3L 16:=E3 16:=B2 16:=Gn2J 16:=C2L 16:=E3 16:=B2 16:=G2J 16:=C2L 16:=E3 16:=B2 16:=G2J)
+  // b4 conf=M hidden rest in a1 beat 1 inferred; lower G3 vs A3 in last chord uncertain
+bar 5
+  a1: 4:=F4+=F3) 4r 4r 16r <"legg."> (16:=F4L 16:=F5 16:=F5J
+  a2: 2r 2:=F4[+=B3[+=F3[
+  b1: (16:=Dn2L 16:=E#2 16:=F2 16:=G#2J 16:=An2L 16:=A#2 16:=B2 16:=C3J) 2r
+  b2: (4:=Dn2 8:=D2) 8r (16:=Dn3L 16:=D3 16:=F3 16:=B3J 8:=Dn4) 8r
+  // b5 conf=M bass voices and sharps on E2/G2 uncertain
+bar 6
+  a1: 8:=F6) 8r 4r (6:=F4+=F3~ 6:=G#4+=G#3~ 6:=A#4+=A#3~)
+  a2: 2:=F4]+=B3]+=F3] 2:=B3
+  b: 16r (16:=Dn4L 16:=B3 16:=F3J 16:=Dn3L 16:=D3 16:=B2 16:=F2J 16:=Dn2L 16:=B2 16:=Gn2 16:=F2J 16:=D2L 16:=B2 16:=G2 16:=F2J)
+  // b6 conf=M

@@ -1,0 +1,14 @@
+key 0
+meter 3/4
+bar 6
+  a: 8:=E4+=G4+=C5L 16:=E4+=G4+=C5 16:=E4+=G4+=C5J 8:=E4+=G4+=C5L 8:=E4+=C5J 8:=G4+=B4+=D5L 8:=G4+=B4+=D5J
+  b: <f> 8:=C3+=G3+=C4L 16:=C3+=G3+=C4 16:=C3+=G3+=C4J 8:=C3+=G3+=C4L 8:=C3+=G3+=C4J 8:=G3+=D4L 8:=G3+=D4J
+// b6 conf=M chord pitches
+bar 7
+  a: 8:=G4+=C5+=E5L 16:=G4+=C5+=E5 16:=G4+=C5+=E5J 8:=G4+=C5+=E5L 8:=G4+=C5+=E5J 8:=F4+=G4+=D5L 8:=F4+=G4+=D5J
+  b: 8:=C4+=E4L 16:=C4+=E4 16:=C4+=E4J 8:=C4+=E4L 8:=C4+=E4J 8:=G3+=B3L 8:=G3+=B3J
+// b7 conf=M verified F4+G4 second at zoom
+bar 8
+  a: 8:=E4+=G4+=C5L 16:=E4+=G4+=C5 16:=E4+=G4+=C5J 8:=E4+=G4+=C5L 8:=G4+=E5 8:=F#4+=D5 8:=F4+=C5J
+  b: 8:=C3+=G3+=C4L 16:=C3+=G3+=C4 16:=C3+=G3+=C4J 8:=C3+=G3+=C4L 8:=C3+=C4 8:=D3+=A3 8:=D3+=A3J
+// b8 conf=M

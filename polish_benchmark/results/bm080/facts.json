@@ -1,0 +1,170 @@
+{
+ "key": "5#",
+ "meter": "4/4",
+ "meter_printed": false,
+ "tuplets": "S1 bar 2 RH (printed 3, three chords in time of two quarters-ish); S2 bar 3 RH (printed 3). S4/S5 none seen.",
+ "notes": "Piano, pp start, 5 sharps F C G D A. S5 bar 3: clef change in RH to F4 mid-bar, then back to G2 not seen. Pedal marks. 8va lines in S1 bar 3 and S3 bar 1 RH. x values approximate (+-10).",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 934,
+     "kind": "single"
+    },
+    {
+     "x": 1567,
+     "kind": "single"
+    },
+    {
+     "x": 2187,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 919,
+     "kind": "single"
+    },
+    {
+     "x": 1574,
+     "kind": "single"
+    },
+    {
+     "x": 2183,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 953,
+     "kind": "single"
+    },
+    {
+     "x": 1589,
+     "kind": "single"
+    },
+    {
+     "x": 2178,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 905,
+     "kind": "single"
+    },
+    {
+     "x": 1547,
+     "kind": "single"
+    },
+    {
+     "x": 2170,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 860,
+     "kind": "single"
+    },
+    {
+     "x": 1472,
+     "kind": "single"
+    },
+    {
+     "x": 2170,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "RH clef changes to F4 in bar 3 before the last notes; bar 2 RH is a whole-bar rest"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "reference": "dataset kern (btrkeks/polish-scores)",
+ "notes": {
+  "notes_ref": 654,
+  "notes_pred": 652,
+  "pitch_correct": 0.9817,
+  "exact": 0.9817,
+  "pitch_errors": 4,
+  "accidental_errors": 6,
+  "duration_errors": 0,
+  "missing": 2,
+  "extra": 0,
+  "cross_staff": 0,
+  "bars_ref": 48,
+  "bars_pred": 48,
+  "bar_length_errors": 0
+ },
+ "text": {
+  "raw": {
+   "CER": 0.0339,
+   "SER": 0.0497,
+   "LER": 0.1595
+  },
+  "normalised": {
+   "CER": 0.019,
+   "SER": 0.0284,
+   "LER": 0.0816
+  }
+ },
+ "marks": {
+  "slur": {
+   "ref": 115,
+   "pred": 124,
+   "correct": 106,
+   "precision": 0.855,
+   "recall": 0.922,
+   "f1": 0.887
+  },
+  "tie": {
+   "ref": 35,
+   "pred": 34,
+   "correct": 32,
+   "precision": 0.941,
+   "recall": 0.914,
+   "f1": 0.928
+  },
+  "beam": {
+   "ref": 241,
+   "pred": 239,
+   "correct": 239,
+   "precision": 1.0,
+   "recall": 0.992,
+   "f1": 0.996
+  },
+  "partial beam": {
+   "ref": 5,
+   "pred": 5,
+   "correct": 5,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "grace": {
+   "ref": 1,
+   "pred": 1,
+   "correct": 1,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "error_kinds": {
+  "accidental": 6,
+  "pitch": 4,
+  "missing": 2
+ },
+ "per_bar": {
+  "1": {
+   "mark:slur": 1
+  },
+  "3": {
+   "mark:slur": 4
+  },
+  "4": {
+   "mark:beam": 2
+  },
+  "5": {
+   "accidental": 3,
+   "mark:slur": 2
+  },
+  "7": {
+   "mark:tie": 1,
+   "mark:slur": 1
+  },
+  "8": {
+   "pitch": 1,
+   "mark:slur": 3
+  },
+  "9": {
+   "mark:slur": 1
+  },
+  "10": {
+   "mark:slur": 1
+  },
+  "11": {
+   "mark:slur": 1
+  },
+  "12": {
+   "mark:slur": 1,
+   "mark:tie": 1
+  },
+  "13": {
+   "mark:tie": 1
+  },
+  "14": {
+   "mark:slur": 1
+  },
+  "15": {
+   "mark:slur": 2
+  },
+  "16": {
+   "mark:slur": 2
+  },
+  "19": {
+   "missing": 1
+  },
+  "20": {
+   "missing": 1
+  },
+  "21": {
+   "mark:slur": 1
+  },
+  "22": {
+   "mark:slur": 1
+  },
+  "31": {
+   "mark:tie": 1
+  },
+  "32": {
+   "mark:tie": 1
+  },
+  "33": {
+   "pitch": 2
+  },
+  "41": {
+   "accidental": 1,
+   "mark:slur": 2
+  },
+  "42": {
+   "accidental": 2,
+   "mark:slur": 2
+  },
+  "44": {
+   "pitch": 1
+  },
+  "48": {
+   "mark:slur": 1
+  }
+ },
+ "examples": [
+  [
+   "5",
+   "1",
+   "accidental",
+   "B#5",
+   "B5"
+  ],
+  [
+   "5",
+   "1",
+   "accidental",
+   "B#5",
+   "B5"
+  ],
+  [
+   "5",
+   "1",
+   "accidental",
+   "B#5",
+   "B5"
+  ],
+  [
+   "8",
+   "0",
+   "pitch -1 steps",
+   "B3",
+   "A3"
+  ],
+  [
+   "19",
+   "0",
+   "missing",
+   "C#5",
+   "1"
+  ],
+  [
+   "20",
+   "0",
+   "missing",
+   "B4",
+   "1"
+  ],
+  [
+   "33",
+   "0",
+   "pitch +1 steps",
+   "D4",
+   "E4"
+  ],
+  [
+   "33",
+   "0",
+   "pitch +1 steps",
+   "D4",
+   "E4"
+  ],
+  [
+   "41",
+   "0",
+   "accidental",
+   "C#4",
+   "C4"
+  ],
+  [
+   "42",
+   "0",
+   "accidental",
+   "E#3",
+   "E3"
+  ],
+  [
+   "42",
+   "0",
+   "accidental",
+   "E#3",
+   "E3"
+  ],
+  [
+   "44",
+   "0",
+   "pitch -1 steps",
+   "B3",
+   "A3"
+  ]
+ ]
+}

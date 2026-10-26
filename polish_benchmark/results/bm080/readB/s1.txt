@@ -1,0 +1,18 @@
+key 5#
+meter 4/4
+bar 1
+  a1: 2r 4r 16r 16:=F4 16:=F5 16:=F5
+  a2: 2r 2:=F4[+=B3[+=F3[
+  b1: 16:=Dn2[ 16:=E#2 16:=F2 16:=G2 16:=An2 16:=A#2 16:=B2 16:=C#3 16:=Dn3 16:=D3 16:=F3 16:=B3 8:=Dn4 8r
+  b2: 4r 8:=D2] 8r 2r
+// b1 conf=M last RH beat read as 16th rest + 3 sixteenths; LH voice 2 rests not printed
+bar 2
+  a1: 8:=G6 8r 4r 6:=F4+=Fn3 6:=G4+=G3 6:=A4+=A3
+  a2: 2:=F4]+=B3]+=F3] 2r
+  b: 16r 16:=Dn4 16:=B3 16:=F3 16:=Dn3 16:=D3 16:=B2 16:=F2 16:=Dn2 16:=B2 16:=Gn2 16:=F2 16:=D2 16:=B2 16:=G2 16:=F2
+// b2 conf=M G6 vs F6 unsure; natural on F3 of first triplet chord uncertain
+bar 3
+  a1: 4:=B3+=E4+=Gn4+=B4 4:=B6 4:=B5 4:=B4
+  a2: 4r 16:=E6 16:=Gn6 16:=E6 16:=B5 16:=E5 16:=Gn5 16:=E5 16:=B4 16:=E4 16:=Gn4 16:=E4 16:=B3
+  b: 16:=C2 16:=E3 16:=B2 16:=Gn2 8:=C2 8r 4:=C3+=Gn3+=B3+=E4 4r
+// b3 conf=M 8va covers only first beat group (E6 G6 E6 B5 and upper B6); Gn5 in 2nd group inferred from carried natural

@@ -1,0 +1,27 @@
+key 4#
+meter 2/4
+clef b G2 @35
+bar 32
+  a: 16:=G4L) <p> (16:=E4 16:=G4 16:=C5J 16:=B4L 16:=F4 16:=G4 16:=A4J
+  b: 8:=E4L (16:=B3 16:=C4J 8:=D4L') 8:=B3J'
+ // b32 conf=M
+bar 33
+  a: 16:=G4L') (16:=E4 16:=G4 16:=C5J 16:=B4L 16:=F4 16:=G4 16:=A4J
+  b: 8:=E4L (16:=B3 16:=C4J 8:=D4L') 8:=B3J'
+ // b33 conf=M
+bar 34
+  a: 16:=G4L') (16:=E4 16:=G4 16:=D5J 16:=C5L 16:=G4 16:=A#4 16:=B4J
+  b: 8:=E4L (16:=C4 16:=D4J 8:=E4L') 8:=C4J'
+ // b34 conf=M
+bar 35
+  a: 16:=A#4L') (16:=F4 16:=A4 16:=E5J 16:=D5L 16:=A4 16:=B4 16:=C5J
+  b: 8:=F4L' (16:=D4 16:=E4J 8:=F4L') 8:=D4J'
+ // b35 conf=M
+bar 36
+  a: <dim.> 16:=B4L') (16:=G4 16:=B4 16:=F5J 16:=E5L) (16:=G4 16:=B4 16:=F5J
+  b: 8:=G4L' (16:=E4 16:=F4J 8:=G4L') (16:=E4 16:=F4J
+ // b36 conf=M
+bar 37
+  a: 16:=E5L) (16:=G4 16:=B4 16:=F5J 16:=E5L 16:=D5 16:=C5 16:=B4J
+  b: 8:=G4L') (16:=E4 16:=F4J 8:=G4L) 8:=E#4J
+ // b37 conf=L sign before last bass note

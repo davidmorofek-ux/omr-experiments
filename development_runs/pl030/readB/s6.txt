@@ -1,0 +1,36 @@
+key 0
+meter 3/8
+bar 40
+  a: 16:=E-3+=C4+=E-4 16:=D3+=D4+=C4 4:=E3+=C4+=E4
+  b: 8.:=Gn2+=Gn1 16:=G2+=G1 16:=F#2+=F#1 16:=G2+=G1
+// b40 conf=M ledger-heavy chords
+bar 41
+  a: 16:=D3+=C4+=D4 8:=D4+=G#4+=D5 16:=C4+=Gn4+=C5 16:=D4+=F#4+=B4 16:=C4+=F4+=A4
+  b: 16:=F#2+=F#1 16:=Fn2+=Fn1 16:=E2+=E1 16:=E2+=E1 16:=D2+=D1 16:=D3+=D2
+// b41 conf=L accidental shapes and low chords
+bar 42
+  a: 8:=D5+=F#4+=C4 16:=G4+=B3 16r 8r
+  b: 16:=D3+=D2 8:=G1 16:=D2 16:=G2 16:=D3
+// b42 conf=M
+clef b G2 @43
+bar 43
+  a: 8.r 16:=G5 16:=F5 16:=E5
+  b1: 16:=G3 16:=G4 16:=F4 16:=E4 16:=D4 16:=C#4
+  b2: 4.:=G3
+// b43 conf=M
+bar 44
+  a: 8.:=B-5 16:=A5 16:=F5 16:=D5
+  b1: 16:=C4 16:=E4 16:=D4 16r 8r
+  b2: 8.:=F3 8.r
+// b44 conf=M
+clef b F4 @45
+bar 45
+  a: 8.r 16:=D5 16:=C5 16:=B4
+  b1: 16:=D3 16:=D4 16:=C4 16:=B3 16:=A3 16:=G#3
+  b2: 4.:=D3
+// b45 conf=M
+bar 46
+  a: 8.:=F5 16:=E5 16:=C5 16:=A4
+  b1: 16:=G3 16:=B3 16:=A3 16r 8r
+  b2: 8.:=C3 8.r
+// b46 conf=M

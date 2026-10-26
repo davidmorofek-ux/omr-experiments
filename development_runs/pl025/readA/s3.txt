@@ -1,0 +1,16 @@
+key 0
+meter 4/4
+bar 8
+  a: 4r 16r (16:=F#3L 16:=A#3 16:=C#4J 4.:=F#4+=F3) 8:=F4+=F3
+  b: <"una-corda"> 16:=En2L 16:=F#2 16:=A#2 16:=C#3J 4:=E3 16r (16:=E4L 16:=A#3 16:=F#3J 16:=E3L 16:=E3 16:=A2 16:=F2J)
+// b8 conf=H beat 1 treble filled
+bar 9
+  a1: 2r 16r (16:=F4L 16:=B4 16:=D#5J 16:=F#5L 16:=F5 16:=B5 16:=D6J
+  a2: 1:=F#4[+=F#3[
+  b: 16r (16:=D#2L 16:=F#2 16:=B2J 16:=D#3L 16:=D3 16:=F#3 16:=B3J 8:=D#4) 8r 4r
+// b9 conf=H
+bar 10
+  a1: 8:=F#6) 8r 4r <pp> (q8:=F#3 4.:=F#4) 8:=F4+=F3
+  a2: 2:=F#4]+=F#3] 2r
+  b: 16r (16:=En2L 16:=F#2 16:=G#2J) (16:=D3L 16:=D3 16:=F#3 16:=G#3J) 16r 16:=E#4L 16:=B3 16:=G#3J 16:=D3L 16:=E#3 16:=B2 16:=G2J
+// b10 conf=M a2 beats 3-4 filled

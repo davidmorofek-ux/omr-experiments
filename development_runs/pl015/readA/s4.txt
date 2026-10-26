@@ -1,0 +1,22 @@
+key 5#
+meter 2/4
+bar 18
+  a: 4:=D5'[ 4:=D5'_
+  b: 8r 8:=B3+=D3L 8:=D4+=F3 8:=B3+=D3J
+// b18 conf=M
+bar 19
+  a: 16:=D5]L (16:=F5 16:=E5 16:=D5J 16:=C5L) 16r (16:=C5 16:=B4J)
+  b: 8r 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+// b19 conf=M 16th rest
+bar 20
+  a: 2:=D5[
+  b: 8r 8:=B3+=D3L 8:=D4+=F3 8:=B3+=D3J
+// b20 conf=M
+bar 21
+  a: 16:=D5]L (16:=F5 16:=E5 16:=D5J qq32:=C5 qq32:=D5 16:=C5L 16:=B4 16:=A-4 16:=Gn4J)
+  b: 8r 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+// b21 conf=L graces, accidentals
+bar 22
+  a: (q16:=D4 4:=F4) (8:=B4L 16:=A-4 16:=G4J)
+  b: 8r 8:=B3+=D3L 8:=D4+=F3 8:=B3+=D3J
+// b22 conf=M

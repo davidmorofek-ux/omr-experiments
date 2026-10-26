@@ -1,0 +1,602 @@
+{
+ "reference": "dataset kern (btrkeks/polish-scores)",
+ "notes": {
+  "notes_ref": 483,
+  "notes_pred": 473,
+  "pitch_correct": 0.9172,
+  "exact": 0.9068,
+  "pitch_errors": 2,
+  "accidental_errors": 8,
+  "duration_errors": 5,
+  "missing": 30,
+  "extra": 20,
+  "cross_staff": 193,
+  "bars_ref": 30,
+  "bars_pred": 29,
+  "bar_length_errors": 5
+ },
+ "text": {
+  "raw": {
+   "CER": 0.0966,
+   "SER": 0.1261,
+   "LER": 0.3194
+  },
+  "normalised": {
+   "CER": 0.0613,
+   "SER": 0.0691,
+   "LER": 0.1605
+  }
+ },
+ "marks": {
+  "slur": {
+   "ref": 84,
+   "pred": 79,
+   "correct": 69,
+   "precision": 0.873,
+   "recall": 0.821,
+   "f1": 0.847
+  },
+  "tie": {
+   "ref": 28,
+   "pred": 18,
+   "correct": 18,
+   "precision": 1.0,
+   "recall": 0.643,
+   "f1": 0.783
+  },
+  "beam": {
+   "ref": 96,
+   "pred": 93,
+   "correct": 93,
+   "precision": 1.0,
+   "recall": 0.969,
+   "f1": 0.984
+  },
+  "partial beam": {
+   "ref": 6,
+   "pred": 5,
+   "correct": 5,
+   "precision": 1.0,
+   "recall": 0.833,
+   "f1": 0.909
+  },
+  "articulation": {
+   "ref": 21,
+   "pred": 13,
+   "correct": 13,
+   "precision": 1.0,
+   "recall": 0.619,
+   "f1": 0.765
+  }
+ },
+ "error_kinds": {
+  "accidental": 8,
+  "duration": 5,
+  "missing": 30,
+  "extra": 20,
+  "pitch": 2,
+  "bar": 5
+ },
+ "per_bar": {
+  "1": {
+   "mark:slur": 4
+  },
+  "2": {
+   "accidental": 2,
+   "mark:articulation": 8,
+   "mark:beam": 1
+  },
+  "3": {
+   "accidental": 3,
+   "mark:tie": 2
+  },
+  "5": {
+   "mark:slur": 2,
+   "mark:tie": 1
+  },
+  "6": {
+   "duration": 1,
+   "accidental": 1,
+   "mark:slur": 1,
+   "mark:beam": 1
+  },
+  "7": {
+   "mark:tie": 1,
+   "mark:slur": 2
+  },
+  "8": {
+   "accidental": 1,
+   "mark:slur": 1,
+   "mark:beam": 1
+  },
+  "10": {
+   "missing": 1,
+   "extra": 1
+  },
+  "11": {
+   "missing": 3,
+   "extra": 3
+  },
+  "12": {
+   "duration": 2,
+   "pitch": 2,
+   "missing": 6,
+   "extra": 6,
+   "bar": 1,
+   "mark:partial beam": 1
+  },
+  "13": {
+   "missing": 1,
+   "extra": 1,
+   "bar": 1
+  },
+  "20": {
+   "missing": 1,
+   "extra": 1
+  },
+  "21": {
+   "duration": 1,
+   "missing": 2,
+   "extra": 2,
+   "bar": 1,
+   "mark:slur": 2
+  },
+  "22": {
+   "duration": 1,
+   "bar": 1
+  },
+  "26": {
+   "mark:slur": 1
+  },
+  "27": {
+   "missing": 1,
+   "extra": 2,
+   "mark:slur": 4,
+   "mark:tie": 2
+  },
+  "28": {
+   "accidental": 1,
+   "missing": 1,
+   "extra": 3,
+   "mark:slur": 4,
+   "mark:tie": 2
+  },
+  "29": {
+   "missing": 1,
+   "extra": 1,
+   "mark:tie": 2,
+   "mark:slur": 4
+  },
+  "30": {
+   "missing": 13,
+   "bar": 1
+  }
+ },
+ "examples": [
+  [
+   "2",
+   "1",
+   "accidental",
+   "E4",
+   "E#4"
+  ],
+  [
+   "2",
+   "1",
+   "accidental",
+   "C4",
+   "C#4"
+  ],
+  [
+   "3",
+   "1",
+   "accidental",
+   "F4",
+   "F#4"
+  ],
+  [
+   "3",
+   "1",
+   "accidental",
+   "F4",
+   "F#4"
+  ],
+  [
+   "3",
+   "1",
+   "accidental",
+   "F4",
+   "F#4"
+  ],
+  [
+   "6",
+   "0",
+   "duration",
+   "F3",
+   "3/4",
+   "3/2"
+  ],
+  [
+   "6",
+   "0",
+   "accidental",
+   "C#4",
+   "C4"
+  ],
+  [
+   "8",
+   "0",
+   "accidental",
+   "G#3",
+   "G3"
+  ],
+  [
+   "10",
+   "0",
+   "missing",
+   "A3",
+   "1/2"
+  ],
+  [
+   "10",
+   "1",
+   "extra",
+   "A3",
+   "1/4"
+  ],
+  [
+   "11",
+   "0",
+   "missing",
+   "F4",
+   "1/4"
+  ],
+  [
+   "11",
+   "0",
+   "missing",
+   "F4",
+   "1/4"
+  ],
+  [
+   "11",
+   "0",
+   "missing",
+   "F4",
+   "1/4"
+  ],
+  [
+   "11",
+   "1",
+   "extra",
+   "F#4",
+   "1/4"
+  ],
+  [
+   "11",
+   "1",
+   "extra",
+   "F#4",
+   "1/4"
+  ],
+  [
+   "11",
+   "1",
+   "extra",
+   "F#4",
+   "1/4"
+  ],
+  [
+   "12",
+   "0",
+   "duration",
+   "G2",
+   "1/4",
+   "3/4"
+  ],
+  [
+   "12",
+   "0",
+   "duration",
+   "G3",
+   "1/4",
+   "3/4"
+  ],
+  [
+   "12",
+   "0",
+   "pitch -4 steps",
+   "G2",
+   "C2"
+  ],
+  [
+   "12",
+   "0",
+   "pitch -3 steps",
+   "C3",
+   "G2"
+  ],
+  [
+   "12",
+   "0",
+   "missing",
+   "F4",
+   "1/2"
+  ],
+  [
+   "12",
+   "0",
+   "missing",
+   "B4",
+   "1/2"
+  ],
+  [
+   "12",
+   "0",
+   "missing",
+   "G5",
+   "1/2"
+  ],
+  [
+   "12",
+   "0",
+   "missing",
+   "E2",
+   "1/2"
+  ],
+  [
+   "12",
+   "0",
+   "missing",
+   "E4",
+   "1/4"
+  ],
+  [
+   "12",
+   "0",
+   "missing",
+   "C5",
+   "1/4"
+  ],
+  [
+   "12",
+   "0",
+   "extra",
+   "C3",
+   "1/4"
+  ],
+  [
+   "12",
+   "1",
+   "extra",
+   "F4",
+   "3/4"
+  ],
+  [
+   "12",
+   "1",
+   "extra",
+   "B4",
+   "3/4"
+  ],
+  [
+   "12",
+   "1",
+   "extra",
+   "G5",
+   "3/4"
+  ],
+  [
+   "12",
+   "1",
+   "extra",
+   "E4",
+   "1/4"
+  ],
+  [
+   "12",
+   "1",
+   "extra",
+   "C5",
+   "1/4"
+  ],
+  [
+   "12",
+   "None",
+   "bar length",
+   "5/4",
+   "3/2"
+  ],
+  [
+   "13",
+   "0",
+   "missing",
+   "G4",
+   "1/4"
+  ],
+  [
+   "13",
+   "1",
+   "extra",
+   "G4",
+   "1/2"
+  ],
+  [
+   "13",
+   "None",
+   "bar length",
+   "1/4",
+   "1/2"
+  ],
+  [
+   "20",
+   "0",
+   "missing",
+   "D4",
+   "3/8"
+  ],
+  [
+   "20",
+   "1",
+   "extra",
+   "D#4",
+   "3/8"
+  ],
+  [
+   "21",
+   "0",
+   "duration",
+   "G2",
+   "1/4",
+   "1/2"
+  ],
+  [
+   "21",
+   "0",
+   "missing",
+   "B3",
+   "1/4"
+  ],
+  [
+   "21",
+   "0",
+   "missing",
+   "G4",
+   "1/4"
+  ],
+  [
+   "21",
+   "1",
+   "extra",
+   "B3",
+   "1/2"
+  ],
+  [
+   "21",
+   "1",
+   "extra",
+   "G4",
+   "1/2"
+  ],
+  [
+   "21",
+   "None",
+   "bar length",
+   "5/4",
+   "3/2"
+  ],
+  [
+   "22",
+   "0",
+   "duration",
+   "G3",
+   "1/4",
+   "1/2"
+  ],
+  [
+   "22",
+   "None",
+   "bar length",
+   "1/4",
+   "1/2"
+  ],
+  [
+   "27",
+   "0",
+   "missing",
+   "B5",
+   "1/8"
+  ],
+  [
+   "27",
+   "0",
+   "extra",
+   "B2",
+   "1/2"
+  ],
+  [
+   "27",
+   "1",
+   "extra",
+   "C6",
+   "1/8"
+  ],
+  [
+   "28",
+   "0",
+   "accidental",
+   "A4",
+   "A#4"
+  ],
+  [
+   "28",
+   "0",
+   "missing",
+   "A5",
+   "1/8"
+  ],
+  [
+   "28",
+   "0",
+   "extra",
+   "A#4",
+   "1/2"
+  ],
+  [
+   "28",
+   "0",
+   "extra",
+   "C#5",
+   "1/2"
+  ],
+  [
+   "28",
+   "1",
+   "extra",
+   "B5",
+   "1/8"
+  ],
+  [
+   "29",
+   "0",
+   "missing",
+   "E5",
+   "1/4"
+  ],
+  [
+   "29",
+   "1",
+   "extra",
+   "E#5",
+   "1/4"
+  ],
+  [
+   "30",
+   "0",
+   "missing",
+   "F4",
+   "1"
+  ],
+  [
+   "30",
+   "0",
+   "missing",
+   "B4",
+   "1"
+  ],
+  [
+   "30",
+   "0",
+   "missing",
+   "G5",
+   "1"
+  ],
+  [
+   "30",
+   "0",
+   "missing",
+   "C3",
+   "1/8"
+  ]
+ ]
+}

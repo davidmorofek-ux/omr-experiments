@@ -1,0 +1,27 @@
+key 0
+meter 2/4
+bar 13
+  a: 4:=B4 8:=A4 8:=A4
+  b: 8.r 32:=G#5 32:=A5 32:=B5 4:=A5
+  c: 8:=C3 8:=A3+=E4 8:=C3 8:=G3+=E-4
+// b13 conf=L unresolved-sum b (3 beams, dotted eighth rest); c chord pitches M
+bar 14
+  a: 4:=B4 8:=A4 8:=A4
+  b: 8.r 32:=G#5 32:=A5 32:=B5 4:=A5
+  c: 8:=D3 8:=G3+=D4 8:=E-3 8:=G3+=C#4
+// b14 conf=L unresolved-sum b
+bar 15
+  a: 8:=A4 16:=B4 16:=C5 8:=B4 8:=A4
+  b: 8.r 32:=C#5 32:=D5 32:=E5 4:=D5
+  c: 8:=D3 8:=G3+=Cn4 8:=D3 8:=F#3+=C4
+// b15 conf=L unresolved-sum b; accidental signs M
+bar 16
+  a: 4:=G4 8:=F#5; 8:=F5
+  b: 8.r 32:=F#5 32:=G5 32:=A5 4:=G5;
+  c: 8:=G2 8:=Fn4+=C4 8:=G3[ 8:=G3]+=B3+=D4+=F4;
+// b16 conf=L unresolved-sum b; c chords M
+bar 17
+  a: 4:=E5 8:=C5 8:=B4
+  b: 4r qq8:=E5 8:=E5+=G5 8r
+  c: 8:=C3 8:=G3+=E4 8:=C3 8:=G3+=E4
+// b17 conf=M

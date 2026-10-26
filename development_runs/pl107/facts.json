@@ -1,0 +1,323 @@
+{
+ "key": "4#",
+ "meter": "2/4",
+ "meter_printed": true,
+ "tuplets": "Printed 3 in S1 bass bar 3 (sixteenth triplet-like group of 6 under 3) and S2 bass bar 5 (group with 3). No other marked tuplets.",
+ "notes": "Piano, brace, 4 sharps F C G D (E major). Tempo Allegro moderato quarter=92 (heading, text reads 'd = 92'); un poco piu vivo at S4; leggiero, espress., diminuendo. Grace notes S1 bar 4,5, S2 bar 6. Clef change: S6 bass to G2 in bar 4 (back to F4 not seen, bass in S6 bars 4-6 is treble); S7 bass starts G2, F4 from bar 3. No repeats, no multirests. S1 starts with eighth pickup. Title mark IV.",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 628,
+     "kind": "single"
+    },
+    {
+     "x": 936,
+     "kind": "single"
+    },
+    {
+     "x": 1280,
+     "kind": "single"
+    },
+    {
+     "x": 1620,
+     "kind": "single"
+    },
+    {
+     "x": 1984,
+     "kind": "single"
+    },
+    {
+     "x": 2322,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "Opening bar 0 is a one-eighth pickup in both staves; bars after are 2/4. Long pre-bar span is clef/key/time sig."
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 704,
+     "kind": "single"
+    },
+    {
+     "x": 1029,
+     "kind": "single"
+    },
+    {
+     "x": 1341,
+     "kind": "single"
+    },
+    {
+     "x": 1660,
+     "kind": "single"
+    },
+    {
+     "x": 1972,
+     "kind": "single"
+    },
+    {
+     "x": 2322,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 674,
+     "kind": "single"
+    },
+    {
+     "x": 992,
+     "kind": "single"
+    },
+    {
+     "x": 1357,
+     "kind": "single"
+    },
+    {
+     "x": 1675,
+     "kind": "single"
+    },
+    {
+     "x": 2000,
+     "kind": "single"
+    },
+    {
+     "x": 2330,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 648,
+     "kind": "single"
+    },
+    {
+     "x": 914,
+     "kind": "single"
+    },
+    {
+     "x": 1161,
+     "kind": "single"
+    },
+    {
+     "x": 1456,
+     "kind": "single"
+    },
+    {
+     "x": 1743,
+     "kind": "single"
+    },
+    {
+     "x": 2050,
+     "kind": "single"
+    },
+    {
+     "x": 2328,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bars 2-5 treble whole-bar rests (separate bars, not a multirest)"
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 698,
+     "kind": "single"
+    },
+    {
+     "x": 1017,
+     "kind": "single"
+    },
+    {
+     "x": 1345,
+     "kind": "single"
+    },
+    {
+     "x": 1673,
+     "kind": "single"
+    },
+    {
+     "x": 1992,
+     "kind": "single"
+    },
+    {
+     "x": 2322,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 6,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 699,
+     "kind": "single"
+    },
+    {
+     "x": 1021,
+     "kind": "single"
+    },
+    {
+     "x": 1345,
+     "kind": "single"
+    },
+    {
+     "x": 1681,
+     "kind": "single"
+    },
+    {
+     "x": 1990,
+     "kind": "single"
+    },
+    {
+     "x": 2322,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bass staff changes G2 treble clef late in bar 4 (x~1300-1340), still treble in bar 5-6"
+  },
+  {
+   "system": 7,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 707,
+     "kind": "single"
+    },
+    {
+     "x": 1074,
+     "kind": "single"
+    },
+    {
+     "x": 1423,
+     "kind": "single"
+    },
+    {
+     "x": 1753,
+     "kind": "single"
+    },
+    {
+     "x": 2037,
+     "kind": "single"
+    },
+    {
+     "x": 2332,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bass staff starts G2 treble; changes to F4 bass in bar 3 (x~1100); clef of bars 4-6 bass unconfirmed; final bar single thin line"
+  }
+ ],
+ "title": "Polish-scores page 107 (development)"
+}

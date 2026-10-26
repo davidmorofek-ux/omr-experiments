@@ -1,0 +1,342 @@
+{
+ "key": "4#",
+ "meter": "2/4",
+ "meter_printed": false,
+ "tuplets": "none seen",
+ "notes": "Key 4 sharps (F C G D) on both staves, no change. Meter not printed, inferred 4/4 (16 sixteenths per bar, moderate confidence). Ottava 8va lines over treble in S1-S4. Clef changes in lower staff: S1 bar1 F4 to G2 after first note; S1 bar3 end F4 then G2 in bar4; S3 lower: bar3 starts F4 then G2 after first note, bar7 F4 then G2 after first note; S4 lower: F4 at end of last bar. Tempo words: leggiero, cantabile, espressivo molto, crescendo molto. Page number 26. Bar lines x are estimated from overview scaling (S3 and S6 checked with zoom). [orchestrator: meter 2/4, all readers found 8 sixteenths per bar]",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 634,
+     "kind": "single"
+    },
+    {
+     "x": 946,
+     "kind": "single"
+    },
+    {
+     "x": 1228,
+     "kind": "single"
+    },
+    {
+     "x": 1487,
+     "kind": "single"
+    },
+    {
+     "x": 1768,
+     "kind": "single"
+    },
+    {
+     "x": 2039,
+     "kind": "single"
+    },
+    {
+     "x": 2321,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bar at 1487 not in candidate list, seen in overview"
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 625,
+     "kind": "single"
+    },
+    {
+     "x": 920,
+     "kind": "single"
+    },
+    {
+     "x": 1222,
+     "kind": "single"
+    },
+    {
+     "x": 1513,
+     "kind": "single"
+    },
+    {
+     "x": 1774,
+     "kind": "single"
+    },
+    {
+     "x": 2015,
+     "kind": "single"
+    },
+    {
+     "x": 2323,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 580,
+     "kind": "single"
+    },
+    {
+     "x": 860,
+     "kind": "single"
+    },
+    {
+     "x": 1185,
+     "kind": "single"
+    },
+    {
+     "x": 1469,
+     "kind": "single"
+    },
+    {
+     "x": 1731,
+     "kind": "single"
+    },
+    {
+     "x": 2002,
+     "kind": "single"
+    },
+    {
+     "x": 2323,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bars at 860 and 2002 not in candidate list; bar 2 is a whole-bar rest"
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 612,
+     "kind": "single"
+    },
+    {
+     "x": 895,
+     "kind": "single"
+    },
+    {
+     "x": 1155,
+     "kind": "single"
+    },
+    {
+     "x": 1450,
+     "kind": "single"
+    },
+    {
+     "x": 1725,
+     "kind": "single"
+    },
+    {
+     "x": 1999,
+     "kind": "single"
+    },
+    {
+     "x": 2323,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "lower staff clef changes to F4 at the very end"
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 649,
+     "kind": "single"
+    },
+    {
+     "x": 1001,
+     "kind": "single"
+    },
+    {
+     "x": 1331,
+     "kind": "single"
+    },
+    {
+     "x": 1661,
+     "kind": "single"
+    },
+    {
+     "x": 1996,
+     "kind": "single"
+    },
+    {
+     "x": 2323,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 6,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 645,
+     "kind": "single"
+    },
+    {
+     "x": 937,
+     "kind": "single"
+    },
+    {
+     "x": 1227,
+     "kind": "single"
+    },
+    {
+     "x": 1503,
+     "kind": "single"
+    },
+    {
+     "x": 1767,
+     "kind": "single"
+    },
+    {
+     "x": 2035,
+     "kind": "single"
+    },
+    {
+     "x": 2325,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "checked by zoom; tick at 6 beyond right edge ignored"
+  },
+  {
+   "system": 7,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4#",
+   "barlines": [
+    {
+     "x": 594,
+     "kind": "single"
+    },
+    {
+     "x": 841,
+     "kind": "single"
+    },
+    {
+     "x": 1100,
+     "kind": "single"
+    },
+    {
+     "x": 1362,
+     "kind": "single"
+    },
+    {
+     "x": 1689,
+     "kind": "single"
+    },
+    {
+     "x": 1997,
+     "kind": "single"
+    },
+    {
+     "x": 2323,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "x estimated from overview only; bars at 1362 and 1997 were not in the candidate list but are visible"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+key 2-
+meter 3/4
+bar 32
+  a: 4.:=C-5+=C-6 8:=Cn5+=Cn6L 8:=D-5+=D-6 8:=Dn5+=Dn6J
+  b1: 4:=A-2 (4:=C-4 4:=F4)
+  b2: 4r 2:=A-3+=C-4
+// b32 conf=M two flats before bass chord (A-3, C-4); bass chord is stem-up black head plus stem-down half chord (two voices); b2 starts with inferred invisible rest
+bar 33
+  a: 4.:=F5+=F6 8:=E5+=E6L 8:=D5+=D6 8:=E5+=E6J
+  b1: 4:=G2 (4:=B3 4:=E4)
+  b2: 4r 2:=G3+=B3
+// b33 conf=M
+bar 34
+  a: 8r <"cresc.-e-molto-espress."> (4:=D5+=D6 8:=E5+=E6L) 8:=En5+=En6 8:=F#5+=F#6J
+  b1: 4:=C2+=C3 (4:=A3 4:=D4)
+  b2: 4r 2:=F#3+=A3
+// b34 conf=M sharp on F3 inferred from position
+bar 35
+  a: 4.:=A5+=A6 8:=G5+=G6L 8:=F#5+=F#6 8:=G5+=G6J
+  b1: 4:=B1+=B2 (4:=D4 4:=G4)
+  b2: 4r 2:=B3+=D4
+// b35 conf=M
+bar 36
+  a: 8:=A5+=A6 4:=C6+=C7 8:=B5+=B6L 8:=G5+=G6 8:=E5+=E6J
+  b1: 4:=C2+=C3 (4:=B3 4:=E4)
+  b2: 4r 2:=G3+=B3
+// b36 conf=M first chord is flagged eighth
+bar 37
+  a: 4.:=D5+=D6 8:=C5+=C6L 8:=A4+=A5 8:=B4+=B5J
+  b1: 4:=E2+=E3 (4:=B3 4:=C4)
+  b2: 4r 2:=E3+=G3
+// b37 conf=M

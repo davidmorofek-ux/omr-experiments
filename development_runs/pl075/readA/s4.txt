@@ -1,0 +1,10 @@
+key 2#
+meter 4/4
+bar 7
+  a: <"a-tempo."> 2.r 4:=F5
+  b: <p> 8:=B3L 8:=A#3 8.:=F2+=E3+=F3+=A3+=D4 16:=A3J 8.:=C4L 16:=B3J (32:=B1L 32:=B2 32:=D3 32:=F3 32:=B3 32:=D4J)
+// b7 conf=L unresolved-sum: final arpeggio printed as 6 unnumbered 32nds (B1 with ledgers, B2 low beam; D3-D4 upper beam), bar sums 15/16
+bar 8
+  a: <p> (8..:=B5L 32:=E5J) 28:=E5L 28:=E5 28:=E5 28:=E5 28:=E5 28:=E5 28:=E5J (8:=E5L 32:=E5 32:=F5 32:=E5 32:=F5J) (32:=A5L 32:=G5 32:=F5 32:=E5 64.:=D5 128:=C5 128:=C5 128:=D5 64:=C5 64:=B4 64:=C5 64:=D5 64:=E5J)
+  b: (32:=G2L 32:=E3 32:=B3 32:=G4J) 4r (32:=A2L 32:=E3 32:=C4 32:=G4J) 4r
+// b8 conf=L unresolved-sum: bass arpeggios printed as 4 32nds + quarter rest (3/4 total); treble 128th placement in last beat inferred from partial beams; possible stray head near E4 under A5 not encoded

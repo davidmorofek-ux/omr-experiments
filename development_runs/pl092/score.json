@@ -1,0 +1,189 @@
+{
+ "reference": "dataset kern (btrkeks/polish-scores)",
+ "notes": {
+  "notes_ref": 363,
+  "notes_pred": 365,
+  "pitch_correct": 0.9945,
+  "exact": 0.9945,
+  "pitch_errors": 2,
+  "accidental_errors": 0,
+  "duration_errors": 0,
+  "missing": 0,
+  "extra": 2,
+  "cross_staff": 0,
+  "bars_ref": 30,
+  "bars_pred": 30,
+  "bar_length_errors": 0
+ },
+ "text": {
+  "raw": {
+   "CER": 0.0536,
+   "SER": 0.0699,
+   "LER": 0.3106
+  },
+  "normalised": {
+   "CER": 0.0436,
+   "SER": 0.0481,
+   "LER": 0.1384
+  }
+ },
+ "marks": {
+  "slur": {
+   "ref": 64,
+   "pred": 62,
+   "correct": 62,
+   "precision": 1.0,
+   "recall": 0.969,
+   "f1": 0.984
+  },
+  "tie": {
+   "ref": 0,
+   "pred": 2,
+   "correct": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "beam": {
+   "ref": 87,
+   "pred": 58,
+   "correct": 58,
+   "precision": 1.0,
+   "recall": 0.667,
+   "f1": 0.8
+  },
+  "partial beam": {
+   "ref": 1,
+   "pred": 1,
+   "correct": 1,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "error_kinds": {
+  "pitch": 2,
+  "extra": 2
+ },
+ "per_bar": {
+  "1": {
+   "mark:beam": 1
+  },
+  "2": {
+   "mark:beam": 1
+  },
+  "3": {
+   "mark:beam": 1
+  },
+  "4": {
+   "mark:beam": 1
+  },
+  "5": {
+   "pitch": 1,
+   "mark:beam": 1
+  },
+  "6": {
+   "mark:beam": 1
+  },
+  "7": {
+   "mark:beam": 1
+  },
+  "8": {
+   "mark:beam": 1
+  },
+  "9": {
+   "mark:beam": 1
+  },
+  "10": {
+   "mark:beam": 1
+  },
+  "12": {
+   "pitch": 1,
+   "extra": 1,
+   "mark:beam": 2
+  },
+  "13": {
+   "mark:beam": 1
+  },
+  "14": {
+   "mark:beam": 1
+  },
+  "15": {
+   "mark:beam": 1
+  },
+  "16": {
+   "extra": 1,
+   "mark:beam": 2
+  },
+  "17": {
+   "mark:beam": 1
+  },
+  "18": {
+   "mark:beam": 1
+  },
+  "19": {
+   "mark:beam": 1
+  },
+  "20": {
+   "mark:beam": 1
+  },
+  "21": {
+   "mark:beam": 1
+  },
+  "22": {
+   "mark:beam": 1
+  },
+  "23": {
+   "mark:beam": 1
+  },
+  "24": {
+   "mark:beam": 1
+  },
+  "25": {
+   "mark:beam": 1
+  },
+  "26": {
+   "mark:beam": 1
+  },
+  "28": {
+   "mark:beam": 1
+  },
+  "29": {
+   "mark:beam": 1
+  },
+  "30": {
+   "mark:slur": 2,
+   "mark:tie": 2
+  }
+ },
+ "examples": [
+  [
+   "5",
+   "0",
+   "pitch +1 steps",
+   "D4",
+   "E4"
+  ],
+  [
+   "12",
+   "0",
+   "pitch -1 steps",
+   "E3",
+   "D3"
+  ],
+  [
+   "12",
+   "1",
+   "extra",
+   "A4",
+   "1"
+  ],
+  [
+   "16",
+   "1",
+   "extra",
+   "A4",
+   "1"
+  ]
+ ]
+}

@@ -1,0 +1,6247 @@
+{
+ "job": "bm069",
+ "title": "bm069",
+ "generated": "2026-10-24T17:54:47.037738+00:00",
+ "facts": {
+  "key": "0",
+  "meter": "3/8",
+  "notes": "No key signature printed (no sharps/flats after clefs); all accidentals are inline. No time signature printed, 4/4 inferred (doubt). Tempo: 'leggiero sempre e piu vivo' quarter=108 above S3; 'a tempo' S4 and S6; 'riten.' S4; 'dolce' S1; 'pp' S3, S6; 'un poco crescendo' S5. Repeats: repeat_start after clef at S3 and S5 (not a bar line); repeat_end at right end of S4 and S6. Clef changes in lower staff (bass to treble and back): S1 seg4 end (x~1634) back to bass at end of seg6 (x~2287); S4 treble in seg1 (x~413), bass again end of seg3 (x~1830); S5 treble in seg2 (x~536), bass at start of seg4 (x~1340); S6 treble in seg1 (x~431), bass again in seg3 (x~1900). Bar lines x converted from strip pixels (approx). [orchestrator: meter 3/8, all readers]",
+  "tuplets": "none seen"
+ },
+ "image": {
+  "width": null,
+  "spacing": 20.2
+ },
+ "stages": [
+  {
+   "id": "0",
+   "name": "Page prep",
+   "start": "2026-10-24T16:52:14.665075+00:00",
+   "status": "done",
+   "summary": "prep",
+   "findings": {},
+   "end": "2026-10-24T16:52:14.665075+00:00"
+  },
+  {
+   "id": "1",
+   "name": "Bar check",
+   "start": "2026-10-24T16:53:25.515919+00:00",
+   "status": "done",
+   "summary": "bar check; key confirmed by orchestrator zoom",
+   "findings": {},
+   "end": "2026-10-24T16:55:54.254216+00:00"
+  },
+  {
+   "id": "2",
+   "name": "Reading",
+   "start": "2026-10-24T16:55:58.399288+00:00",
+   "status": "done",
+   "summary": "reading",
+   "findings": {},
+   "end": "2026-10-24T17:34:35.018405+00:00"
+  },
+  {
+   "id": "3",
+   "name": "Diff and verify",
+   "start": "2026-10-24T17:34:35.168546+00:00",
+   "status": "done",
+   "summary": "verified",
+   "findings": {},
+   "end": "2026-10-24T17:42:52.486455+00:00"
+  },
+  {
+   "id": "4",
+   "name": "Marks",
+   "start": "2026-10-24T17:42:52.629616+00:00",
+   "status": "done",
+   "summary": "marks",
+   "findings": {},
+   "end": "2026-10-24T17:48:24.674208+00:00"
+  },
+  {
+   "id": "5",
+   "name": "Merge and encode",
+   "start": "2026-10-24T17:48:25.182032+00:00",
+   "status": "done",
+   "summary": "merged",
+   "findings": {},
+   "end": "2026-10-24T17:48:25.182032+00:00"
+  },
+  {
+   "id": "6",
+   "name": "Render layout",
+   "start": "2026-10-24T17:50:00.699530+00:00",
+   "status": "done",
+   "summary": "rendered",
+   "findings": {},
+   "end": "2026-10-24T17:50:00.699530+00:00"
+  }
+ ],
+ "systems": [
+  {
+   "n": 1,
+   "staves": 2,
+   "bars": [
+    1,
+    6
+   ],
+   "clefs": [
+    "G2",
+    "F4"
+   ],
+   "barlines": 6
+  },
+  {
+   "n": 2,
+   "staves": 2,
+   "bars": [
+    7,
+    12
+   ],
+   "clefs": [
+    "G2",
+    "F4"
+   ],
+   "barlines": 6
+  },
+  {
+   "n": 3,
+   "staves": 2,
+   "bars": [
+    13,
+    17
+   ],
+   "clefs": [
+    "G2",
+    "F4"
+   ],
+   "barlines": 5
+  },
+  {
+   "n": 4,
+   "staves": 2,
+   "bars": [
+    18,
+    21
+   ],
+   "clefs": [
+    "G2",
+    "F4"
+   ],
+   "barlines": 4
+  },
+  {
+   "n": 5,
+   "staves": 2,
+   "bars": [
+    22,
+    26
+   ],
+   "clefs": [
+    "G2",
+    "F4"
+   ],
+   "barlines": 5
+  },
+  {
+   "n": 6,
+   "staves": 2,
+   "bars": [
+    27,
+    29
+   ],
+   "clefs": [
+    "G2",
+    "F4"
+   ],
+   "barlines": 3
+  }
+ ],
+ "agents": [
+  {
+   "id": "a362e0be982dee49b",
+   "description": "Bar check bm069",
+   "stage": 1,
+   "role": "bar check",
+   "system": null,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T16:53:39.295000+00:00",
+   "end": "2026-10-24T16:54:21.021000+00:00",
+   "seconds": 42,
+   "turns": 3,
+   "tool_uses": 5,
+   "zooms": 0,
+   "image_views": 2,
+   "tokens": {
+    "i": 6,
+    "o": 4724,
+    "cr": 15548,
+    "cw": 16424
+   },
+   "cost": 0.137,
+   "file": "facts.json",
+   "report": "",
+   "bars": [],
+   "bars_written": 0,
+   "conf": {
+    "H": 0,
+    "M": 0,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a60291509e6810a26",
+   "description": "Read bm069 s1A",
+   "stage": 2,
+   "role": "reader A",
+   "system": 1,
+   "reader": "A",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.014000+00:00",
+   "end": "2026-10-24T17:17:36.437000+00:00",
+   "seconds": 180,
+   "turns": 7,
+   "tool_uses": 13,
+   "zooms": 1,
+   "image_views": 8,
+   "tokens": {
+    "i": 14,
+    "o": 19792,
+    "cr": 158361,
+    "cw": 51162
+   },
+   "cost": 0.536,
+   "file": "readA/s1.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 1,
+     "events": 15,
+     "notes": 18,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "pickup of 6 sixteenths; chords and A3 stem-down 8th uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "events": 14,
+     "notes": 22,
+     "rests": 1,
+     "chords": 5,
+     "grace": 0,
+     "conf": "L",
+     "note": "chord pitches and accidentals uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "events": 14,
+     "notes": 28,
+     "rests": 1,
+     "chords": 11,
+     "grace": 0,
+     "conf": "L",
+     "note": "upper chords uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "events": 9,
+     "notes": 11,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "clef b G2 @5",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "events": 11,
+     "notes": 10,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "L",
+     "note": "bar 6",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "events": 10,
+     "notes": 8,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass clef at end of bar",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 6,
+   "conf": {
+    "H": 0,
+    "M": 1,
+    "L": 5
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "ad52010f3c23cbdec",
+   "description": "Read bm069 s1B",
+   "stage": 2,
+   "role": "reader B",
+   "system": 1,
+   "reader": "B",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.023000+00:00",
+   "end": "2026-10-24T17:20:59.945000+00:00",
+   "seconds": 384,
+   "turns": 13,
+   "tool_uses": 26,
+   "zooms": 3,
+   "image_views": 17,
+   "tokens": {
+    "i": 26,
+    "o": 44557,
+    "cr": 490121,
+    "cw": 99873
+   },
+   "cost": 1.19,
+   "file": "readB/s1.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 1,
+     "events": 14,
+     "notes": 18,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "6/16 bar; a2 rests after A3 not printed; chord pitches doubtful",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 0.75,
+       "ok": false
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "events": 13,
+     "notes": 22,
+     "rests": 0,
+     "chords": 5,
+     "grace": 0,
+     "conf": "L",
+     "note": "6/16 bar; stray ledger lines under chords 4-6 unexplained; accidentals doubtful",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 0.5,
+       "ok": false
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "events": 13,
+     "notes": 28,
+     "rests": 0,
+     "chords": 11,
+     "grace": 0,
+     "conf": "L",
+     "note": "accidentals on chords 1-2 doubtful; a1 rests not printed",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 0.5,
+       "ok": false
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "events": 9,
+     "notes": 11,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "treble clef sign at end of bar (bass staff, G2 from bar 5)",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "events": 11,
+     "notes": 10,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "b2 hidden rest not printed",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 0.75,
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "events": 10,
+     "notes": 8,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass clef sign printed at end of bar 6 (x~1000): bass from next bar",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 0.75,
+       "ok": false
+      }
+     ]
+    }
+   ],
+   "bars_written": 6,
+   "conf": {
+    "H": 0,
+    "M": 3,
+    "L": 3
+   },
+   "sum_problems": 5
+  },
+  {
+   "id": "a1b8b0be7b614b241",
+   "description": "Read bm069 s2A",
+   "stage": 2,
+   "role": "reader A",
+   "system": 2,
+   "reader": "A",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.035000+00:00",
+   "end": "2026-10-24T17:17:41.820000+00:00",
+   "seconds": 186,
+   "turns": 9,
+   "tool_uses": 16,
+   "zooms": 2,
+   "image_views": 11,
+   "tokens": {
+    "i": 18,
+    "o": 18761,
+    "cr": 268381,
+    "cw": 58268
+   },
+   "cost": 0.58,
+   "file": "readA/s2.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 7,
+     "events": 11,
+     "notes": 10,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "dotted rest then 3 sixteenths; bar is 6/16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "events": 11,
+     "notes": 8,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "b1 final rest added to fill voice",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "events": 15,
+     "notes": 18,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "chord pitches pos4-6 uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "events": 14,
+     "notes": 22,
+     "rests": 1,
+     "chords": 5,
+     "grace": 0,
+     "conf": "L",
+     "note": "dense chords",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "events": 12,
+     "notes": 29,
+     "rests": 0,
+     "chords": 11,
+     "grace": 0,
+     "conf": "L",
+     "note": "chords and accidentals uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "events": 8,
+     "notes": 10,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "bass: short beam stub sits on first chord, but C2 aligns with treble C5 (3/16), so read 8. 16 16 16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 6,
+   "conf": {
+    "H": 0,
+    "M": 2,
+    "L": 4
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "aa526bc69d3f20389",
+   "description": "Read bm069 s2B",
+   "stage": 2,
+   "role": "reader B",
+   "system": 2,
+   "reader": "B",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.044000+00:00",
+   "end": "2026-10-24T17:17:36.891000+00:00",
+   "seconds": 181,
+   "turns": 7,
+   "tool_uses": 14,
+   "zooms": 1,
+   "image_views": 10,
+   "tokens": {
+    "i": 14,
+    "o": 20403,
+    "cr": 164081,
+    "cw": 57162
+   },
+   "cost": 0.57,
+   "file": "readB/s2.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 7,
+     "events": 12,
+     "notes": 10,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "meter 6/16 printed, not 4/4",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "events": 11,
+     "notes": 8,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 9",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "events": 15,
+     "notes": 18,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "dense chords, accidentals and chord notes uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "events": 15,
+     "notes": 22,
+     "rests": 2,
+     "chords": 5,
+     "grace": 0,
+     "conf": "L",
+     "note": "bar 11",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "events": 12,
+     "notes": 29,
+     "rests": 0,
+     "chords": 11,
+     "grace": 0,
+     "conf": "L",
+     "note": "chords and lower ledger notes uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "events": 8,
+     "notes": 10,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 6,
+   "conf": {
+    "H": 0,
+    "M": 3,
+    "L": 3
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "aadb284f350aa6fa5",
+   "description": "Read bm069 s3A",
+   "stage": 2,
+   "role": "reader A",
+   "system": 3,
+   "reader": "A",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.054000+00:00",
+   "end": "2026-10-24T17:15:34.254000+00:00",
+   "seconds": 58,
+   "turns": 6,
+   "tool_uses": 9,
+   "zooms": 1,
+   "image_views": 5,
+   "tokens": {
+    "i": 12,
+    "o": 6063,
+    "cr": 94706,
+    "cw": 26088
+   },
+   "cost": 0.217,
+   "file": "readA/s3.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 13,
+     "events": 2,
+     "notes": 1,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "L",
+     "note": "pickup, upper 8th vs bass 16th rest as printed; meter 3/8 inferred from bars 14-17 (12 32nds, 6 16ths)",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 0.5,
+       "ok": false
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 0.25,
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 15",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 17",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 1
+   },
+   "sum_problems": 1
+  },
+  {
+   "id": "a4d944e40fe5e67f9",
+   "description": "Read bm069 s3B",
+   "stage": 2,
+   "role": "reader B",
+   "system": 3,
+   "reader": "B",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.063000+00:00",
+   "end": "2026-10-24T17:16:02.194000+00:00",
+   "seconds": 86,
+   "turns": 7,
+   "tool_uses": 11,
+   "zooms": 1,
+   "image_views": 7,
+   "tokens": {
+    "i": 14,
+    "o": 9346,
+    "cr": 140002,
+    "cw": 36586
+   },
+   "cost": 0.319,
+   "file": "readB/s3.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 13,
+     "events": 2,
+     "notes": 1,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "L",
+     "note": "pickup: 8th G4 vs 16th rest in bass, unresolved-sum",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 0.5,
+       "ok": false
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 0.25,
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar sums 3/8 (12x32nd, 6x16th), not 4/4",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 17",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 1
+   },
+   "sum_problems": 1
+  },
+  {
+   "id": "a7cb6133e0677f3ab",
+   "description": "Read bm069 s4A",
+   "stage": 2,
+   "role": "reader A",
+   "system": 4,
+   "reader": "A",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.073000+00:00",
+   "end": "2026-10-24T17:18:26.964000+00:00",
+   "seconds": 231,
+   "turns": 9,
+   "tool_uses": 21,
+   "zooms": 1,
+   "image_views": 14,
+   "tokens": {
+    "i": 18,
+    "o": 26606,
+    "cr": 252552,
+    "cw": 69996
+   },
+   "cost": 0.737,
+   "file": "readA/s4.txt",
+   "report": "Tiles are split in parts; view all seven.",
+   "bars": [
+    {
+     "n": 18,
+     "events": 14,
+     "notes": 15,
+     "rests": 1,
+     "chords": 1,
+     "grace": 0,
+     "conf": "M",
+     "note": "meter 3/8 (bar sums 3/8 not 4/4); chord E-6 G5 E-5 zoomed; sign before G4 read as sharp",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "events": 14,
+     "notes": 14,
+     "rests": 2,
+     "chords": 1,
+     "grace": 0,
+     "conf": "M",
+     "note": "lower staff treble clef",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "events": 22,
+     "notes": 22,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "zoomed: A4 head is upper-voice 32nd only (two dots for F#4 D#4); lower voice G4+A4 tied 8 then 32",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "events": 11,
+     "notes": 13,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass clef from start of bar",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a846707970f9ccfb8",
+   "description": "Read bm069 s4B",
+   "stage": 2,
+   "role": "reader B",
+   "system": 4,
+   "reader": "B",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.083000+00:00",
+   "end": "2026-10-24T17:17:52.881000+00:00",
+   "seconds": 197,
+   "turns": 6,
+   "tool_uses": 15,
+   "zooms": 1,
+   "image_views": 11,
+   "tokens": {
+    "i": 12,
+    "o": 22244,
+    "cr": 107861,
+    "cw": 62218
+   },
+   "cost": 0.599,
+   "file": "readB/s4.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 18,
+     "events": 14,
+     "notes": 15,
+     "rests": 1,
+     "chords": 1,
+     "grace": 0,
+     "conf": "M",
+     "note": "C4 head natural, bass A2 then treble clef change; 32nd note values from 3 beams",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "events": 14,
+     "notes": 14,
+     "rests": 2,
+     "chords": 1,
+     "grace": 0,
+     "conf": "M",
+     "note": "treble clef still in force",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "events": 22,
+     "notes": 23,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "two voices in a; shared head A4; bass clef sign at end of bar (written as clef b F4 @21)",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "events": 11,
+     "notes": 13,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a4900beff70cae692",
+   "description": "Read bm069 s5A",
+   "stage": 2,
+   "role": "reader A",
+   "system": 5,
+   "reader": "A",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.093000+00:00",
+   "end": "2026-10-24T17:19:13.931000+00:00",
+   "seconds": 278,
+   "turns": 9,
+   "tool_uses": 19,
+   "zooms": 1,
+   "image_views": 13,
+   "tokens": {
+    "i": 18,
+    "o": 31481,
+    "cr": 323528,
+    "cw": 79027
+   },
+   "cost": 0.866,
+   "file": "readA/s5.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 22,
+     "events": 2,
+     "notes": 1,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "tail of bar split across systems (repeat start after clef)",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 0.5,
+       "ok": false
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 0.5,
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "events": 17,
+     "notes": 21,
+     "rests": 5,
+     "chords": 9,
+     "grace": 0,
+     "conf": "H",
+     "note": "bar 24",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "events": 21,
+     "notes": 19,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "staff b still treble; A5 shared by both voices",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "events": 17,
+     "notes": 21,
+     "rests": 5,
+     "chords": 9,
+     "grace": 0,
+     "conf": "H",
+     "note": "bar 26",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "events": 21,
+     "notes": 19,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 2,
+    "M": 3,
+    "L": 0
+   },
+   "sum_problems": 1
+  },
+  {
+   "id": "ae89b1296bff7e923",
+   "description": "Read bm069 s5B",
+   "stage": 2,
+   "role": "reader B",
+   "system": 5,
+   "reader": "B",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.105000+00:00",
+   "end": "2026-10-24T17:20:41.668000+00:00",
+   "seconds": 366,
+   "turns": 9,
+   "tool_uses": 22,
+   "zooms": 2,
+   "image_views": 16,
+   "tokens": {
+    "i": 18,
+    "o": 41752,
+    "cr": 278379,
+    "cw": 91693
+   },
+   "cost": 1.054,
+   "file": "readB/s5.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 22,
+     "events": 2,
+     "notes": 1,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "second part of split bar",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 0.25,
+       "ok": false
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 0.25,
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "events": 17,
+     "notes": 21,
+     "rests": 5,
+     "chords": 9,
+     "grace": 0,
+     "conf": "M",
+     "note": "bars sum to 12/32 (3/8), not 4/4",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "events": 21,
+     "notes": 19,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "staff b still treble",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "events": 17,
+     "notes": 21,
+     "rests": 5,
+     "chords": 9,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 26",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "events": 21,
+     "notes": 19,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 5,
+    "L": 0
+   },
+   "sum_problems": 1
+  },
+  {
+   "id": "a8b5565ec1087ad21",
+   "description": "Read bm069 s6A",
+   "stage": 2,
+   "role": "reader A",
+   "system": 6,
+   "reader": "A",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.115000+00:00",
+   "end": "2026-10-24T17:18:57.224000+00:00",
+   "seconds": 261,
+   "turns": 7,
+   "tool_uses": 15,
+   "zooms": 1,
+   "image_views": 10,
+   "tokens": {
+    "i": 14,
+    "o": 29672,
+    "cr": 182997,
+    "cw": 71119
+   },
+   "cost": 0.767,
+   "file": "readA/s6.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 27,
+     "events": 18,
+     "notes": 17,
+     "rests": 3,
+     "chords": 1,
+     "grace": 0,
+     "conf": "L",
+     "note": "bar sums 12/32 (3/8) not 4/4; chord pitches uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "events": 18,
+     "notes": 19,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "sums 3/8, chord pitches uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "events": 21,
+     "notes": 25,
+     "rests": 3,
+     "chords": 5,
+     "grace": 0,
+     "conf": "M",
+     "note": "two voices in a; chord middle blobs are staff lines",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 30,
+     "events": 11,
+     "notes": 13,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass clef, heads above middle-C ledger read as D4",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 2,
+    "L": 2
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a1786ea2a12779af7",
+   "description": "Read bm069 s6B",
+   "stage": 2,
+   "role": "reader B",
+   "system": 6,
+   "reader": "B",
+   "model": "sonnet",
+   "start": "2026-10-24T17:14:36.124000+00:00",
+   "end": "2026-10-24T17:22:43.891000+00:00",
+   "seconds": 488,
+   "turns": 18,
+   "tool_uses": 34,
+   "zooms": 1,
+   "image_views": 24,
+   "tokens": {
+    "i": 36,
+    "o": 56404,
+    "cr": 1082477,
+    "cw": 123199
+   },
+   "cost": 1.633,
+   "file": "readB/s6.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 27,
+     "events": 18,
+     "notes": 16,
+     "rests": 4,
+     "chords": 1,
+     "grace": 0,
+     "conf": "M",
+     "note": "two voices in b, bar is 3/8 as printed (12 x 32nd), page fact says 4/4",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "events": 18,
+     "notes": 17,
+     "rests": 4,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "chord accidentals (naturals a, sharps b) read from glyphs",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "events": 21,
+     "notes": 25,
+     "rests": 3,
+     "chords": 5,
+     "grace": 0,
+     "conf": "L",
+     "note": "second voice in a and chord accidentals unclear",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 30,
+     "events": 11,
+     "notes": 13,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "L",
+     "note": "printed bar line inside the last segment (bar 30), final flags look double (16th?) but sum needs 8th",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 2,
+    "L": 2
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a021455243b8023d5",
+   "description": "Verify bm069 s1",
+   "stage": 3,
+   "role": "verifier",
+   "system": 1,
+   "reader": null,
+   "model": "opus",
+   "start": "2026-10-24T17:35:49.428000+00:00",
+   "end": "2026-10-24T17:39:07.969000+00:00",
+   "seconds": 199,
+   "turns": 10,
+   "tool_uses": 19,
+   "zooms": 2,
+   "image_views": 13,
+   "tokens": {
+    "i": 20,
+    "o": 16761,
+    "cr": 339754,
+    "cw": 62871
+   },
+   "cost": 0.982,
+   "file": "readA/s1.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 1,
+     "events": 15,
+     "notes": 18,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "pickup of 6 sixteenths; chords and A3 stem-down 8th uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "events": 14,
+     "notes": 22,
+     "rests": 1,
+     "chords": 5,
+     "grace": 0,
+     "conf": "L",
+     "note": "chord pitches and accidentals uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "events": 14,
+     "notes": 28,
+     "rests": 1,
+     "chords": 11,
+     "grace": 0,
+     "conf": "L",
+     "note": "upper chords uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "events": 9,
+     "notes": 11,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "clef b G2 @5",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "events": 11,
+     "notes": 10,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "L",
+     "note": "bar 6",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "events": 10,
+     "notes": 8,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass clef at end of bar",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 6,
+   "conf": {
+    "H": 0,
+    "M": 1,
+    "L": 5
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a1e1af2cb8a349076",
+   "description": "Verify bm069 s2",
+   "stage": 3,
+   "role": "verifier",
+   "system": 2,
+   "reader": null,
+   "model": "opus",
+   "start": "2026-10-24T17:35:49.438000+00:00",
+   "end": "2026-10-24T17:37:53.778000+00:00",
+   "seconds": 124,
+   "turns": 9,
+   "tool_uses": 18,
+   "zooms": 2,
+   "image_views": 11,
+   "tokens": {
+    "i": 18,
+    "o": 10170,
+    "cr": 253058,
+    "cw": 48518
+   },
+   "cost": 0.684,
+   "file": "readA/s2.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 7,
+     "events": 11,
+     "notes": 10,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "dotted rest then 3 sixteenths; bar is 6/16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "events": 11,
+     "notes": 8,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "b1 final rest added to fill voice",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "events": 15,
+     "notes": 18,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "chord pitches pos4-6 uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "events": 14,
+     "notes": 22,
+     "rests": 1,
+     "chords": 5,
+     "grace": 0,
+     "conf": "L",
+     "note": "dense chords",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "events": 12,
+     "notes": 29,
+     "rests": 0,
+     "chords": 11,
+     "grace": 0,
+     "conf": "L",
+     "note": "chords and accidentals uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "events": 8,
+     "notes": 10,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "bass: short beam stub sits on first chord, but C2 aligns with treble C5 (3/16), so read 8. 16 16 16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 6,
+   "conf": {
+    "H": 0,
+    "M": 2,
+    "L": 4
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "ac02b590ecf713041",
+   "description": "Verify bm069 s3",
+   "stage": 3,
+   "role": "verifier",
+   "system": 3,
+   "reader": null,
+   "model": "opus",
+   "start": "2026-10-24T17:35:49.447000+00:00",
+   "end": "2026-10-24T17:36:12.703000+00:00",
+   "seconds": 23,
+   "turns": 4,
+   "tool_uses": 9,
+   "zooms": 0,
+   "image_views": 5,
+   "tokens": {
+    "i": 8,
+    "o": 1480,
+    "cr": 40383,
+    "cw": 19240
+   },
+   "cost": 0.177,
+   "file": "readA/s3.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 13,
+     "events": 2,
+     "notes": 1,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "L",
+     "note": "pickup, upper 8th vs bass 16th rest as printed; meter 3/8 inferred from bars 14-17 (12 32nds, 6 16ths)",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 0.5,
+       "ok": false
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 0.25,
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 15",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 17",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 1
+   },
+   "sum_problems": 1
+  },
+  {
+   "id": "ae96f73ae7d9843e1",
+   "description": "Verify bm069 s4",
+   "stage": 3,
+   "role": "verifier",
+   "system": 4,
+   "reader": null,
+   "model": "opus",
+   "start": "2026-10-24T17:35:49.458000+00:00",
+   "end": "2026-10-24T17:36:54.064000+00:00",
+   "seconds": 65,
+   "turns": 8,
+   "tool_uses": 13,
+   "zooms": 1,
+   "image_views": 8,
+   "tokens": {
+    "i": 16,
+    "o": 4756,
+    "cr": 159432,
+    "cw": 32510
+   },
+   "cost": 0.402,
+   "file": "readA/s4.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 18,
+     "events": 14,
+     "notes": 15,
+     "rests": 1,
+     "chords": 1,
+     "grace": 0,
+     "conf": "M",
+     "note": "meter 3/8 (bar sums 3/8 not 4/4); chord E-6 G5 E-5 zoomed; sign before G4 read as sharp",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "events": 14,
+     "notes": 14,
+     "rests": 2,
+     "chords": 1,
+     "grace": 0,
+     "conf": "M",
+     "note": "lower staff treble clef",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "events": 22,
+     "notes": 22,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "zoomed: A4 head is upper-voice 32nd only (two dots for F#4 D#4); lower voice G4+A4 tied 8 then 32",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "events": 11,
+     "notes": 13,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass clef from start of bar",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a32a58249f0cd21e4",
+   "description": "Verify bm069 s5",
+   "stage": 3,
+   "role": "verifier",
+   "system": 5,
+   "reader": null,
+   "model": "opus",
+   "start": "2026-10-24T17:39:48.920000+00:00",
+   "end": "2026-10-24T17:41:02.271000+00:00",
+   "seconds": 73,
+   "turns": 7,
+   "tool_uses": 14,
+   "zooms": 1,
+   "image_views": 9,
+   "tokens": {
+    "i": 14,
+    "o": 5477,
+    "cr": 147527,
+    "cw": 36743
+   },
+   "cost": 0.44,
+   "file": "readA/s5.txt",
+   "report": "Rendering matches the scan.",
+   "bars": [
+    {
+     "n": 22,
+     "events": 2,
+     "notes": 1,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "tail of bar split across systems (repeat start after clef)",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 0.5,
+       "ok": false
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 0.5,
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "events": 17,
+     "notes": 21,
+     "rests": 5,
+     "chords": 9,
+     "grace": 0,
+     "conf": "H",
+     "note": "bar 24",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "events": 21,
+     "notes": 19,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "staff b still treble; A5 shared by both voices",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "events": 17,
+     "notes": 21,
+     "rests": 5,
+     "chords": 9,
+     "grace": 0,
+     "conf": "H",
+     "note": "bar 26",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "events": 21,
+     "notes": 19,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 2,
+    "M": 3,
+    "L": 0
+   },
+   "sum_problems": 1
+  },
+  {
+   "id": "a982bff7f57fa976b",
+   "description": "Verify bm069 s6",
+   "stage": 3,
+   "role": "verifier",
+   "system": 6,
+   "reader": null,
+   "model": "opus",
+   "start": "2026-10-24T17:39:48.934000+00:00",
+   "end": "2026-10-24T17:42:24.729000+00:00",
+   "seconds": 156,
+   "turns": 7,
+   "tool_uses": 13,
+   "zooms": 1,
+   "image_views": 8,
+   "tokens": {
+    "i": 14,
+    "o": 12847,
+    "cr": 152130,
+    "cw": 43573
+   },
+   "cost": 0.67,
+   "file": "readA/s6.txt",
+   "report": "Rendering matches the scan.",
+   "bars": [
+    {
+     "n": 27,
+     "events": 18,
+     "notes": 17,
+     "rests": 3,
+     "chords": 1,
+     "grace": 0,
+     "conf": "L",
+     "note": "bar sums 12/32 (3/8) not 4/4; chord pitches uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "events": 18,
+     "notes": 19,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "sums 3/8, chord pitches uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "events": 21,
+     "notes": 25,
+     "rests": 3,
+     "chords": 5,
+     "grace": 0,
+     "conf": "M",
+     "note": "two voices in a; chord middle blobs are staff lines",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 30,
+     "events": 11,
+     "notes": 13,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass clef, heads above middle-C ledger read as D4",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 2,
+    "L": 2
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a6778c45d8ff91999",
+   "description": "Marks bm069 s1",
+   "stage": 4,
+   "role": "marks",
+   "system": 1,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T17:45:07.859000+00:00",
+   "end": "2026-10-24T17:47:13.873000+00:00",
+   "seconds": 126,
+   "turns": 5,
+   "tool_uses": 11,
+   "zooms": 0,
+   "image_views": 7,
+   "tokens": {
+    "i": 10,
+    "o": 13916,
+    "cr": 85165,
+    "cw": 38980
+   },
+   "cost": 0.38,
+   "file": "readA/s1.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 1,
+     "events": 15,
+     "notes": 18,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "pickup of 6 sixteenths; chords and A3 stem-down 8th uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "events": 14,
+     "notes": 22,
+     "rests": 1,
+     "chords": 5,
+     "grace": 0,
+     "conf": "L",
+     "note": "chord pitches and accidentals uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "events": 14,
+     "notes": 28,
+     "rests": 1,
+     "chords": 11,
+     "grace": 0,
+     "conf": "L",
+     "note": "upper chords uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "events": 9,
+     "notes": 11,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "clef b G2 @5",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "events": 11,
+     "notes": 10,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "L",
+     "note": "bar 6",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "events": 10,
+     "notes": 8,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass clef at end of bar",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 6,
+   "conf": {
+    "H": 0,
+    "M": 1,
+    "L": 5
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a569e57d7140b2075",
+   "description": "Marks bm069 s2",
+   "stage": 4,
+   "role": "marks",
+   "system": 2,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T17:45:07.869000+00:00",
+   "end": "2026-10-24T17:46:40.672000+00:00",
+   "seconds": 93,
+   "turns": 7,
+   "tool_uses": 15,
+   "zooms": 0,
+   "image_views": 8,
+   "tokens": {
+    "i": 14,
+    "o": 8739,
+    "cr": 148520,
+    "cw": 37759
+   },
+   "cost": 0.317,
+   "file": "readA/s2.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 7,
+     "events": 11,
+     "notes": 10,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "dotted rest then 3 sixteenths; bar is 6/16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "events": 11,
+     "notes": 8,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "b1 final rest added to fill voice",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "events": 15,
+     "notes": 18,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "chord pitches pos4-6 uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "events": 14,
+     "notes": 22,
+     "rests": 1,
+     "chords": 5,
+     "grace": 0,
+     "conf": "L",
+     "note": "dense chords",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "events": 12,
+     "notes": 29,
+     "rests": 0,
+     "chords": 11,
+     "grace": 0,
+     "conf": "L",
+     "note": "chords and accidentals uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "events": 8,
+     "notes": 10,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "bass: short beam stub sits on first chord, but C2 aligns with treble C5 (3/16), so read 8. 16 16 16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 6,
+   "conf": {
+    "H": 0,
+    "M": 2,
+    "L": 4
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a95f454d41ee70fea",
+   "description": "Marks bm069 s3",
+   "stage": 4,
+   "role": "marks",
+   "system": 3,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T17:45:07.881000+00:00",
+   "end": "2026-10-24T17:46:04.845000+00:00",
+   "seconds": 57,
+   "turns": 6,
+   "tool_uses": 11,
+   "zooms": 0,
+   "image_views": 6,
+   "tokens": {
+    "i": 12,
+    "o": 5283,
+    "cr": 95812,
+    "cw": 26869
+   },
+   "cost": 0.209,
+   "file": "readA/s3.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 13,
+     "events": 2,
+     "notes": 1,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "L",
+     "note": "pickup, upper 8th vs bass 16th rest as printed; meter 3/8 inferred from bars 14-17 (12 32nds, 6 16ths)",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 0.5,
+       "ok": false
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 0.25,
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 15",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 17",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "events": 18,
+     "notes": 18,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 1
+   },
+   "sum_problems": 1
+  },
+  {
+   "id": "a181525a57ae04e3b",
+   "description": "Marks bm069 s4",
+   "stage": 4,
+   "role": "marks",
+   "system": 4,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T17:45:07.892000+00:00",
+   "end": "2026-10-24T17:46:09.852000+00:00",
+   "seconds": 62,
+   "turns": 6,
+   "tool_uses": 10,
+   "zooms": 0,
+   "image_views": 6,
+   "tokens": {
+    "i": 14,
+    "o": 6082,
+    "cr": 98821,
+    "cw": 27333
+   },
+   "cost": 0.223,
+   "file": "readA/s4.txt",
+   "report": "Beams, slurs, ties and marks are added to `/home/claude/omr/jobs/bm069/readA/s4.txt`. check and pitchcheck pass. I counted 13 beam groups, 10 slurs, 2 ties (the G5 pair and the G4+A4 chord pair) and 3 words (`riten.`, `espress.`, `a tempo`). I left out the hairpins. Unsure: the arc closing on C4 at the start of bar 18 is written as `)` but does not show in the render.",
+   "bars": [
+    {
+     "n": 18,
+     "events": 14,
+     "notes": 15,
+     "rests": 1,
+     "chords": 1,
+     "grace": 0,
+     "conf": "M",
+     "note": "meter 3/8 (bar sums 3/8 not 4/4); chord E-6 G5 E-5 zoomed; sign before G4 read as sharp",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "events": 14,
+     "notes": 14,
+     "rests": 2,
+     "chords": 1,
+     "grace": 0,
+     "conf": "M",
+     "note": "lower staff treble clef",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "events": 22,
+     "notes": 22,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "zoomed: A4 head is upper-voice 32nd only (two dots for F#4 D#4); lower voice G4+A4 tied 8 then 32",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "events": 11,
+     "notes": 13,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass clef from start of bar",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "ab6298a4f86c9571b",
+   "description": "Marks bm069 s5",
+   "stage": 4,
+   "role": "marks",
+   "system": 5,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T17:45:07.903000+00:00",
+   "end": "2026-10-24T17:47:23.288000+00:00",
+   "seconds": 135,
+   "turns": 12,
+   "tool_uses": 21,
+   "zooms": 0,
+   "image_views": 11,
+   "tokens": {
+    "i": 26,
+    "o": 13959,
+    "cr": 376066,
+    "cw": 50314
+   },
+   "cost": 0.511,
+   "file": "readA/s5.txt",
+   "report": "Marks are in `/home/claude/omr/jobs/bm069/readA/s5.txt`; pitchcheck reports unchanged, and check.py flags only the bar 22 partial-bar sums.\n\n- **Beams:** 28 groups.\n- **Slurs:** about 21 (staff a, 12; staff b, 9); the bar 26 b1 slur is left open for the next system.\n- **Ties:** 2.\n- **Words:** 1 (`<\"un-poco\">`). I also added `<cresc.>` in bar 24, but the render does not show it.\n- **Staccato:** I added 5 staccato dots.\n- **Unsure:** the render draws a spurious long slur from bar 23 to bar 25 in staff a. I could not remove it.",
+   "bars": [
+    {
+     "n": 22,
+     "events": 2,
+     "notes": 1,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "tail of bar split across systems (repeat start after clef)",
+     "sum_ok": false,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 0.5,
+       "ok": false
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 0.5,
+       "ok": false
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "events": 17,
+     "notes": 21,
+     "rests": 5,
+     "chords": 9,
+     "grace": 0,
+     "conf": "H",
+     "note": "bar 24",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "events": 21,
+     "notes": 19,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "staff b still treble; A5 shared by both voices",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "events": 17,
+     "notes": 21,
+     "rests": 5,
+     "chords": 9,
+     "grace": 0,
+     "conf": "H",
+     "note": "bar 26",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "events": 21,
+     "notes": 19,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 2,
+    "M": 3,
+    "L": 0
+   },
+   "sum_problems": 1
+  },
+  {
+   "id": "a8b08dafb43b03a84",
+   "description": "Marks bm069 s6",
+   "stage": 4,
+   "role": "marks",
+   "system": 6,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T17:45:07.914000+00:00",
+   "end": "2026-10-24T17:46:28.392000+00:00",
+   "seconds": 80,
+   "turns": 6,
+   "tool_uses": 10,
+   "zooms": 0,
+   "image_views": 6,
+   "tokens": {
+    "i": 14,
+    "o": 8477,
+    "cr": 108183,
+    "cw": 31070
+   },
+   "cost": 0.276,
+   "file": "readA/s6.txt",
+   "report": "Added 21 beam groups, 15 slurs, 0 ties and 4 words/dynamics (`<pp>`, `<\"riten.\">`, `<\"espress.\">`, `<\"a-tempo\">`). Pitchcheck reports unchanged.\n\n- **Unsure:**\n  - The slur pairing in bar 29 (the two slurs over the chords and the 32nd notes), and the b-staff slur chain there.\n  - The bar 27 cross-bar slur from staff b doesn't show in the render.\n  - The last bar (30) isn't drawn in the render, so it is unchecked.\n\nThe edited file is `/home/claude/omr/jobs/bm069/readA/s6.txt`.",
+   "bars": [
+    {
+     "n": 27,
+     "events": 18,
+     "notes": 17,
+     "rests": 3,
+     "chords": 1,
+     "grace": 0,
+     "conf": "L",
+     "note": "bar sums 12/32 (3/8) not 4/4; chord pitches uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "events": 18,
+     "notes": 19,
+     "rests": 3,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "sums 3/8, chord pitches uncertain",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 29,
+     "events": 21,
+     "notes": 25,
+     "rests": 3,
+     "chords": 5,
+     "grace": 0,
+     "conf": "M",
+     "note": "two voices in a; chord middle blobs are staff lines",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 30,
+     "events": 11,
+     "notes": 13,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass clef, heads above middle-C ledger read as D4",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 1.5,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 2,
+    "L": 2
+   },
+   "sum_problems": 0
+  }
+ ],
+ "agreement": {
+  "1": {
+   "system": 1,
+   "pairs": {
+    "AB": 0.952
+   }
+  },
+  "2": {
+   "system": 1,
+   "pairs": {
+    "AB": 0.87
+   }
+  },
+  "3": {
+   "system": 1,
+   "pairs": {
+    "AB": 0.897
+   }
+  },
+  "4": {
+   "system": 1,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "5": {
+   "system": 1,
+   "pairs": {
+    "AB": 0.909
+   }
+  },
+  "6": {
+   "system": 1,
+   "pairs": {
+    "AB": 0.9
+   }
+  },
+  "7": {
+   "system": 2,
+   "pairs": {
+    "AB": 0.833
+   }
+  },
+  "8": {
+   "system": 2,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "9": {
+   "system": 2,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "10": {
+   "system": 2,
+   "pairs": {
+    "AB": 0.917
+   }
+  },
+  "11": {
+   "system": 2,
+   "pairs": {
+    "AB": 0.862
+   }
+  },
+  "12": {
+   "system": 2,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "13": {
+   "system": 3,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "14": {
+   "system": 3,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "15": {
+   "system": 3,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "16": {
+   "system": 3,
+   "pairs": {
+    "AB": 0.944
+   }
+  },
+  "17": {
+   "system": 3,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "18": {
+   "system": 4,
+   "pairs": {
+    "AB": 0.875
+   }
+  },
+  "19": {
+   "system": 4,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "20": {
+   "system": 4,
+   "pairs": {
+    "AB": 0.962
+   }
+  },
+  "21": {
+   "system": 4,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "22": {
+   "system": 5,
+   "pairs": {
+    "AB": 0.0
+   }
+  },
+  "23": {
+   "system": 5,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "24": {
+   "system": 5,
+   "pairs": {
+    "AB": 0.905
+   }
+  },
+  "25": {
+   "system": 5,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "26": {
+   "system": 5,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "27": {
+   "system": 6,
+   "pairs": {
+    "AB": 0.95
+   }
+  },
+  "28": {
+   "system": 6,
+   "pairs": {
+    "AB": 0.864
+   }
+  },
+  "29": {
+   "system": 6,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "30": {
+   "system": 6,
+   "pairs": {
+    "AB": 1.0
+   }
+  }
+ },
+ "final": {
+  "source": "readA",
+  "bars": [
+   {
+    "n": 1,
+    "events": 15,
+    "notes": 18,
+    "rests": 3,
+    "chords": 3,
+    "grace": 0,
+    "conf": "L",
+    "note": "pickup of 6 sixteenths; chords and A3 stem-down 8th uncertain",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 1
+   },
+   {
+    "n": 2,
+    "events": 14,
+    "notes": 22,
+    "rests": 1,
+    "chords": 5,
+    "grace": 0,
+    "conf": "L",
+    "note": "chord pitches and accidentals uncertain",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 1
+   },
+   {
+    "n": 3,
+    "events": 14,
+    "notes": 28,
+    "rests": 1,
+    "chords": 11,
+    "grace": 0,
+    "conf": "L",
+    "note": "upper chords uncertain",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 1
+   },
+   {
+    "n": 4,
+    "events": 9,
+    "notes": 11,
+    "rests": 2,
+    "chords": 3,
+    "grace": 0,
+    "conf": "L",
+    "note": "clef b G2 @5",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 1
+   },
+   {
+    "n": 5,
+    "events": 11,
+    "notes": 10,
+    "rests": 1,
+    "chords": 0,
+    "grace": 0,
+    "conf": "L",
+    "note": "bar 6",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 1
+   },
+   {
+    "n": 6,
+    "events": 10,
+    "notes": 8,
+    "rests": 2,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "bass clef at end of bar",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 1
+   },
+   {
+    "n": 7,
+    "events": 11,
+    "notes": 10,
+    "rests": 1,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "dotted rest then 3 sixteenths; bar is 6/16",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 2
+   },
+   {
+    "n": 8,
+    "events": 11,
+    "notes": 8,
+    "rests": 3,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "b1 final rest added to fill voice",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 2
+   },
+   {
+    "n": 9,
+    "events": 15,
+    "notes": 18,
+    "rests": 3,
+    "chords": 3,
+    "grace": 0,
+    "conf": "L",
+    "note": "chord pitches pos4-6 uncertain",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 2
+   },
+   {
+    "n": 10,
+    "events": 14,
+    "notes": 22,
+    "rests": 1,
+    "chords": 5,
+    "grace": 0,
+    "conf": "L",
+    "note": "dense chords",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 2
+   },
+   {
+    "n": 11,
+    "events": 12,
+    "notes": 29,
+    "rests": 0,
+    "chords": 11,
+    "grace": 0,
+    "conf": "L",
+    "note": "chords and accidentals uncertain",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 2
+   },
+   {
+    "n": 12,
+    "events": 8,
+    "notes": 10,
+    "rests": 2,
+    "chords": 3,
+    "grace": 0,
+    "conf": "L",
+    "note": "bass: short beam stub sits on first chord, but C2 aligns with treble C5 (3/16), so read 8. 16 16 16",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 2
+   },
+   {
+    "n": 13,
+    "events": 2,
+    "notes": 1,
+    "rests": 1,
+    "chords": 0,
+    "grace": 0,
+    "conf": "L",
+    "note": "pickup, upper 8th vs bass 16th rest as printed; meter 3/8 inferred from bars 14-17 (12 32nds, 6 16ths)",
+    "sum_ok": false,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 0.5,
+      "ok": false
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 0.25,
+      "ok": false
+     }
+    ],
+    "system": 3
+   },
+   {
+    "n": 14,
+    "events": 18,
+    "notes": 18,
+    "rests": 0,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "bar 15",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 3
+   },
+   {
+    "n": 15,
+    "events": 18,
+    "notes": 18,
+    "rests": 0,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "bar 16",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 3
+   },
+   {
+    "n": 16,
+    "events": 18,
+    "notes": 18,
+    "rests": 0,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "bar 17",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 3
+   },
+   {
+    "n": 17,
+    "events": 18,
+    "notes": 18,
+    "rests": 0,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 3
+   },
+   {
+    "n": 18,
+    "events": 14,
+    "notes": 15,
+    "rests": 1,
+    "chords": 1,
+    "grace": 0,
+    "conf": "M",
+    "note": "meter 3/8 (bar sums 3/8 not 4/4); chord E-6 G5 E-5 zoomed; sign before G4 read as sharp",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 4
+   },
+   {
+    "n": 19,
+    "events": 14,
+    "notes": 14,
+    "rests": 2,
+    "chords": 1,
+    "grace": 0,
+    "conf": "M",
+    "note": "lower staff treble clef",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 4
+   },
+   {
+    "n": 20,
+    "events": 22,
+    "notes": 22,
+    "rests": 3,
+    "chords": 3,
+    "grace": 0,
+    "conf": "M",
+    "note": "zoomed: A4 head is upper-voice 32nd only (two dots for F#4 D#4); lower voice G4+A4 tied 8 then 32",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 4
+   },
+   {
+    "n": 21,
+    "events": 11,
+    "notes": 13,
+    "rests": 1,
+    "chords": 2,
+    "grace": 0,
+    "conf": "M",
+    "note": "bass clef from start of bar",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 4
+   },
+   {
+    "n": 22,
+    "events": 2,
+    "notes": 1,
+    "rests": 1,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "tail of bar split across systems (repeat start after clef)",
+    "sum_ok": false,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 0.5,
+      "ok": false
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 0.5,
+      "ok": false
+     }
+    ],
+    "system": 5
+   },
+   {
+    "n": 23,
+    "events": 17,
+    "notes": 21,
+    "rests": 5,
+    "chords": 9,
+    "grace": 0,
+    "conf": "H",
+    "note": "bar 24",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 5
+   },
+   {
+    "n": 24,
+    "events": 21,
+    "notes": 19,
+    "rests": 2,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "staff b still treble; A5 shared by both voices",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 5
+   },
+   {
+    "n": 25,
+    "events": 17,
+    "notes": 21,
+    "rests": 5,
+    "chords": 9,
+    "grace": 0,
+    "conf": "H",
+    "note": "bar 26",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 5
+   },
+   {
+    "n": 26,
+    "events": 21,
+    "notes": 19,
+    "rests": 2,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 5
+   },
+   {
+    "n": 27,
+    "events": 18,
+    "notes": 17,
+    "rests": 3,
+    "chords": 1,
+    "grace": 0,
+    "conf": "L",
+    "note": "bar sums 12/32 (3/8) not 4/4; chord pitches uncertain",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 6
+   },
+   {
+    "n": 28,
+    "events": 18,
+    "notes": 19,
+    "rests": 3,
+    "chords": 3,
+    "grace": 0,
+    "conf": "L",
+    "note": "sums 3/8, chord pitches uncertain",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 6
+   },
+   {
+    "n": 29,
+    "events": 21,
+    "notes": 25,
+    "rests": 3,
+    "chords": 5,
+    "grace": 0,
+    "conf": "M",
+    "note": "two voices in a; chord middle blobs are staff lines",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 6
+   },
+   {
+    "n": 30,
+    "events": 11,
+    "notes": 13,
+    "rests": 1,
+    "chords": 2,
+    "grace": 0,
+    "conf": "M",
+    "note": "bass clef, heads above middle-C ledger read as D4",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 1.5,
+      "ok": true
+     }
+    ],
+    "system": 6
+   }
+  ]
+ },
+ "totals": {
+  "agents": 25,
+  "seconds": 4131,
+  "cost": 14.48,
+  "output_tokens": 439752,
+  "zooms": 23
+ },
+ "score": {
+  "reference": "dataset kern (btrkeks/polish-scores)",
+  "notes": {
+   "notes_ref": 483,
+   "notes_pred": 473,
+   "pitch_correct": 0.9172,
+   "exact": 0.9068,
+   "pitch_errors": 2,
+   "accidental_errors": 8,
+   "duration_errors": 5,
+   "missing": 30,
+   "extra": 20,
+   "cross_staff": 193,
+   "bars_ref": 30,
+   "bars_pred": 29,
+   "bar_length_errors": 5
+  },
+  "text": {
+   "raw": {
+    "CER": 0.0966,
+    "SER": 0.1261,
+    "LER": 0.3194
+   },
+   "normalised": {
+    "CER": 0.0613,
+    "SER": 0.0691,
+    "LER": 0.1605
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 84,
+    "pred": 79,
+    "correct": 69,
+    "precision": 0.873,
+    "recall": 0.821,
+    "f1": 0.847
+   },
+   "tie": {
+    "ref": 28,
+    "pred": 18,
+    "correct": 18,
+    "precision": 1.0,
+    "recall": 0.643,
+    "f1": 0.783
+   },
+   "beam": {
+    "ref": 96,
+    "pred": 93,
+    "correct": 93,
+    "precision": 1.0,
+    "recall": 0.969,
+    "f1": 0.984
+   },
+   "partial beam": {
+    "ref": 6,
+    "pred": 5,
+    "correct": 5,
+    "precision": 1.0,
+    "recall": 0.833,
+    "f1": 0.909
+   },
+   "articulation": {
+    "ref": 21,
+    "pred": 13,
+    "correct": 13,
+    "precision": 1.0,
+    "recall": 0.619,
+    "f1": 0.765
+   }
+  },
+  "error_kinds": {
+   "accidental": 8,
+   "duration": 5,
+   "missing": 30,
+   "extra": 20,
+   "pitch": 2,
+   "bar": 5
+  },
+  "per_bar": {
+   "1": {
+    "mark:slur": 4
+   },
+   "2": {
+    "accidental": 2,
+    "mark:articulation": 8,
+    "mark:beam": 1
+   },
+   "3": {
+    "accidental": 3,
+    "mark:tie": 2
+   },
+   "5": {
+    "mark:slur": 2,
+    "mark:tie": 1
+   },
+   "6": {
+    "duration": 1,
+    "accidental": 1,
+    "mark:slur": 1,
+    "mark:beam": 1
+   },
+   "7": {
+    "mark:tie": 1,
+    "mark:slur": 2
+   },
+   "8": {
+    "accidental": 1,
+    "mark:slur": 1,
+    "mark:beam": 1
+   },
+   "10": {
+    "missing": 1,
+    "extra": 1
+   },
+   "11": {
+    "missing": 3,
+    "extra": 3
+   },
+   "12": {
+    "duration": 2,
+    "pitch": 2,
+    "missing": 6,
+    "extra": 6,
+    "bar": 1,
+    "mark:partial beam": 1
+   },
+   "13": {
+    "missing": 1,
+    "extra": 1,
+    "bar": 1
+   },
+   "20": {
+    "missing": 1,
+    "extra": 1
+   },
+   "21": {
+    "duration": 1,
+    "missing": 2,
+    "extra": 2,
+    "bar": 1,
+    "mark:slur": 2
+   },
+   "22": {
+    "duration": 1,
+    "bar": 1
+   },
+   "26": {
+    "mark:slur": 1
+   },
+   "27": {
+    "missing": 1,
+    "extra": 2,
+    "mark:slur": 4,
+    "mark:tie": 2
+   },
+   "28": {
+    "accidental": 1,
+    "missing": 1,
+    "extra": 3,
+    "mark:slur": 4,
+    "mark:tie": 2
+   },
+   "29": {
+    "missing": 1,
+    "extra": 1,
+    "mark:tie": 2,
+    "mark:slur": 4
+   },
+   "30": {
+    "missing": 13,
+    "bar": 1
+   }
+  },
+  "examples": [
+   [
+    "2",
+    "1",
+    "accidental",
+    "E4",
+    "E#4"
+   ],
+   [
+    "2",
+    "1",
+    "accidental",
+    "C4",
+    "C#4"
+   ],
+   [
+    "3",
+    "1",
+    "accidental",
+    "F4",
+    "F#4"
+   ],
+   [
+    "3",
+    "1",
+    "accidental",
+    "F4",
+    "F#4"
+   ],
+   [
+    "3",
+    "1",
+    "accidental",
+    "F4",
+    "F#4"
+   ],
+   [
+    "6",
+    "0",
+    "duration",
+    "F3",
+    "3/4",
+    "3/2"
+   ],
+   [
+    "6",
+    "0",
+    "accidental",
+    "C#4",
+    "C4"
+   ],
+   [
+    "8",
+    "0",
+    "accidental",
+    "G#3",
+    "G3"
+   ],
+   [
+    "10",
+    "0",
+    "missing",
+    "A3",
+    "1/2"
+   ],
+   [
+    "10",
+    "1",
+    "extra",
+    "A3",
+    "1/4"
+   ],
+   [
+    "11",
+    "0",
+    "missing",
+    "F4",
+    "1/4"
+   ],
+   [
+    "11",
+    "0",
+    "missing",
+    "F4",
+    "1/4"
+   ],
+   [
+    "11",
+    "0",
+    "missing",
+    "F4",
+    "1/4"
+   ],
+   [
+    "11",
+    "1",
+    "extra",
+    "F#4",
+    "1/4"
+   ],
+   [
+    "11",
+    "1",
+    "extra",
+    "F#4",
+    "1/4"
+   ],
+   [
+    "11",
+    "1",
+    "extra",
+    "F#4",
+    "1/4"
+   ],
+   [
+    "12",
+    "0",
+    "duration",
+    "G2",
+    "1/4",
+    "3/4"
+   ],
+   [
+    "12",
+    "0",
+    "duration",
+    "G3",
+    "1/4",
+    "3/4"
+   ],
+   [
+    "12",
+    "0",
+    "pitch -4 steps",
+    "G2",
+    "C2"
+   ],
+   [
+    "12",
+    "0",
+    "pitch -3 steps",
+    "C3",
+    "G2"
+   ],
+   [
+    "12",
+    "0",
+    "missing",
+    "F4",
+    "1/2"
+   ],
+   [
+    "12",
+    "0",
+    "missing",
+    "B4",
+    "1/2"
+   ],
+   [
+    "12",
+    "0",
+    "missing",
+    "G5",
+    "1/2"
+   ],
+   [
+    "12",
+    "0",
+    "missing",
+    "E2",
+    "1/2"
+   ],
+   [
+    "12",
+    "0",
+    "missing",
+    "E4",
+    "1/4"
+   ],
+   [
+    "12",
+    "0",
+    "missing",
+    "C5",
+    "1/4"
+   ],
+   [
+    "12",
+    "0",
+    "extra",
+    "C3",
+    "1/4"
+   ],
+   [
+    "12",
+    "1",
+    "extra",
+    "F4",
+    "3/4"
+   ],
+   [
+    "12",
+    "1",
+    "extra",
+    "B4",
+    "3/4"
+   ],
+   [
+    "12",
+    "1",
+    "extra",
+    "G5",
+    "3/4"
+   ],
+   [
+    "12",
+    "1",
+    "extra",
+    "E4",
+    "1/4"
+   ],
+   [
+    "12",
+    "1",
+    "extra",
+    "C5",
+    "1/4"
+   ],
+   [
+    "12",
+    "None",
+    "bar length",
+    "5/4",
+    "3/2"
+   ],
+   [
+    "13",
+    "0",
+    "missing",
+    "G4",
+    "1/4"
+   ],
+   [
+    "13",
+    "1",
+    "extra",
+    "G4",
+    "1/2"
+   ],
+   [
+    "13",
+    "None",
+    "bar length",
+    "1/4",
+    "1/2"
+   ],
+   [
+    "20",
+    "0",
+    "missing",
+    "D4",
+    "3/8"
+   ],
+   [
+    "20",
+    "1",
+    "extra",
+    "D#4",
+    "3/8"
+   ],
+   [
+    "21",
+    "0",
+    "duration",
+    "G2",
+    "1/4",
+    "1/2"
+   ],
+   [
+    "21",
+    "0",
+    "missing",
+    "B3",
+    "1/4"
+   ],
+   [
+    "21",
+    "0",
+    "missing",
+    "G4",
+    "1/4"
+   ],
+   [
+    "21",
+    "1",
+    "extra",
+    "B3",
+    "1/2"
+   ],
+   [
+    "21",
+    "1",
+    "extra",
+    "G4",
+    "1/2"
+   ],
+   [
+    "21",
+    "None",
+    "bar length",
+    "5/4",
+    "3/2"
+   ],
+   [
+    "22",
+    "0",
+    "duration",
+    "G3",
+    "1/4",
+    "1/2"
+   ],
+   [
+    "22",
+    "None",
+    "bar length",
+    "1/4",
+    "1/2"
+   ],
+   [
+    "27",
+    "0",
+    "missing",
+    "B5",
+    "1/8"
+   ],
+   [
+    "27",
+    "0",
+    "extra",
+    "B2",
+    "1/2"
+   ],
+   [
+    "27",
+    "1",
+    "extra",
+    "C6",
+    "1/8"
+   ],
+   [
+    "28",
+    "0",
+    "accidental",
+    "A4",
+    "A#4"
+   ],
+   [
+    "28",
+    "0",
+    "missing",
+    "A5",
+    "1/8"
+   ],
+   [
+    "28",
+    "0",
+    "extra",
+    "A#4",
+    "1/2"
+   ],
+   [
+    "28",
+    "0",
+    "extra",
+    "C#5",
+    "1/2"
+   ],
+   [
+    "28",
+    "1",
+    "extra",
+    "B5",
+    "1/8"
+   ],
+   [
+    "29",
+    "0",
+    "missing",
+    "E5",
+    "1/4"
+   ],
+   [
+    "29",
+    "1",
+    "extra",
+    "E#5",
+    "1/4"
+   ],
+   [
+    "30",
+    "0",
+    "missing",
+    "F4",
+    "1"
+   ],
+   [
+    "30",
+    "0",
+    "missing",
+    "B4",
+    "1"
+   ],
+   [
+    "30",
+    "0",
+    "missing",
+    "G5",
+    "1"
+   ],
+   [
+    "30",
+    "0",
+    "missing",
+    "C3",
+    "1/8"
+   ]
+  ]
+ }
+}

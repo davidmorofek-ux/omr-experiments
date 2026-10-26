@@ -1,0 +1,27 @@
+key 0
+meter 2/4
+bar 13
+  a: <"rallent.-sempre"> 4:=B4^ 8:=A4 8:=A4
+  b: 8.r 32:=G#5L 32:=A5 32:=B5J 4:=A5
+  c: <"rallent.-sempre"> 8:=C3L' 8:=A3+=E4'J 8:=C3L' 8:=G3+=E-4'J
+// b13 conf=L unresolved-sum b
+bar 14
+  a: 4:=B4^ 8:=A4 8:=A4
+  b: 8.r 32:=G#5L 32:=A5 32:=B5J 4:=A5
+  c: 8:=D3L' 8:=G3+=D4'J 8:=E-3L' 8:=G3+=C#4'J
+// b14 conf=L unresolved-sum b
+bar 15
+  a: (8:=A4L 16:=B4 16:=C5J) 8:=B4 8:=A4
+  b: 8.r 32:=C#5L 32:=D5 32:=E5J 4:=D5
+  c: 8:=D3L' 8:=G3+=Cn4'J 8:=D3L' 8:=F#3+=C4'J
+// b15 conf=L unresolved-sum b (printed 8.r + 3x32 + 4)
+bar 16
+  a: 4:=G4 8:=Fn5; 8:=F5
+  b: 8.r 32:=Fn5L 32:=G5 32:=A5J 4:=G5;
+  c: 8:=G2L' 8:=C4+=Fn4'J (8:=G3L[ 8:=G3]+=B3+=F4;J)
+// b16 conf=L unresolved-sum b
+bar 17
+  a: <"a-tempo"> 4:=E5 8:=C5 8:=B4
+  b: 4r q8:=E5 8:=G5+=E5 8r
+  c: <"a-tempo"> 8:=C3L' 8:=G3+=E4'J 8:=C3L' 8:=G3+=E4'J
+// b17 conf=M chord upper heads uncertain

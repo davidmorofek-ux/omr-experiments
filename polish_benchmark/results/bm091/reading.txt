@@ -1,0 +1,50 @@
+key 3-
+meter 3/4
+clef a G2
+clef b F4
+clef b G2 @4
+clef b F4 @6
+clef b G2 @9
+clef a F4 @12
+bar 1
+  a: qq32:=E4 qq32:=G4 qq32:=C5 (8.:=E5^L 16:=D5J) 2:=C5
+  b: <f> <"con-espressione"> qq32:=C2 qq32:=E2 qq32:=G2 8:=C3L 8:=C4+=E4J' 8:=C4+=E4L' 8:=C4+=E4' 8:=C4+=E4' 8:=C4+=E4J'
+bar 2
+  a: qq32:=G4 qq32:=C5 qq32:=E5 (8.:=G5^L 16:=F5J) 2:=E5
+  b: qq32:=C2 qq32:=E2 qq32:=G2 8:=C3L 8:=C4+=E4J' 8:=C4+=E4L' 8:=C4+=E4' 8:=C4+=E4' 8:=C4+=E4J'
+bar 3
+  a: qq32:=C5 qq32:=E5 qq32:=G5 4:=C5+=C6 4:=E5+=E6 16r (32:=E6L 32:=F6 32:=G6 32:=F6 32:=E6 32:=D6J)
+  b: qq32:=C2 qq32:=E2 qq32:=G2 8:=C3L 8:=C4+=E4J' 8:=C4+=E4L' 8:=C4+=E4' 8:=C4+=E4' 8:=C4+=E4J'
+bar 4
+  a: qq32:=B-5 qq32:=C6 qq32:=D6 (8.:=C6L 16:=Bn5J) 2:=B5
+  b: 8:=D4L 8:=D4+=F4+=G4J 2:=D4+=F4+=G4
+bar 5
+  a: (4:=A5 4:=G5) 4r
+  b: (4:=Bn3+=D4+=F4+=A4: 4:=C4+=E4+=G4) 4r
+bar 6
+  a: <p> q8:=G4 (8.:=G5L 16:=Fn5J 4:=E-5) 4r
+  b: (4:=G3+=C4[+=En4 4:=A3+=C4]) 4r
+bar 7
+  a: (16:=E5L 16:=D5 16:=F5 16:=E5J 16:=D5L 16:=F5 16:=A5 16:=G5J q8:=G5 16:=F5L 16:=E5 q8:=E5 16:=D5 16:=C5J)
+  b: 2:=F3+=A3+=D4 4r
+bar 8
+  a: <f> 4:=Bn4+=D5+=G5' 4:=Bn3+=D4+=G4' 4r
+  b: q8:=Fn3 4:=G3 4:=G2' 4r
+bar 9
+  a: 4.:=G4 (16:=C5L 16:=Bn4J) (16:=D5L 16:=C5 16:=E5 16:=D5J)
+  b: <fp> (8:=E4+=C4L 8:=G3J) (8:=E4+=C4L 8:=G3 8:=E4+=C4 8:=G3J)
+bar 10
+  a: (16:=F5L 16:=E5 16:=G5 16:=F5J) (16:=A5L 16:=G5 16:=F5 16:=E5J) (16:=D5L 16:=C5 16:=Bn4 16:=C5J)
+  b: (8:=E4+=C4L 8:=G3J) (8:=E4+=C4L 8:=G3 8:=E4+=C4 8:=G3J)
+bar 11
+  a: qq32:=G5 qq32:=A5 qq32:=B5 (8.:=A5L 16:=G5J) 4:=G5 *clefF4 8r 8:=G3
+  b: (8:=Bn3+=D4+=F4L 8:=G4J) (8:=B3+=D4+=F4L 8:=G4 8:=B3+=D4+=F4 8:=G4J)
+bar 12
+  a: (8.:=A-3L^ 16:=G3J) 2:=G3
+  b: <pp> (8:=F4+=D4+=Bn3L 8:=G4J) (8:=F4+=D4+=B3L 8:=G4 8:=F4+=D4+=B3 8:=G4J)
+bar 13
+  a: (qq32:=Bn2 qq32:=C3 qq32:=D3 4:=C3) *clefG2 16r (16:=G4L 16:=G#4 16:=An4J) (16:=B-4L 16:=Bn4 16:=C5 16:=C#5J)
+  b: <f> (8:=E4+=C4L 8:=G3J) <p> (8:=E4+=C4L 8:=G3 8:=E4+=C4 8:=G3J)
+bar 14
+  a: (16:=D5L 16:=E-5 16:=En5 16:=F5J 16:=F#5L 16:=G5 16:=A-5 16:=G5J 16:=Fn5L 16:=E-5 16:=D5 16:=C#5J)
+  b: (8:=E4+=C4L 8:=G4J) (8:=E4+=C4L 8:=G4 8:=E4+=C4 8:=G4J)

@@ -1,0 +1,1597 @@
+{
+ "summary": {
+  "notes_ref": 418,
+  "notes_pred": 418,
+  "pitch_correct": 0.9617,
+  "exact": 0.9617,
+  "accidental_errors": 0,
+  "pitch_errors": 10,
+  "duration_errors": 0,
+  "missing": 6,
+  "extra": 6,
+  "cross_staff": 201,
+  "bars_ref": 33,
+  "bars_pred": 33,
+  "bar_length_errors": 0
+ },
+ "rates": {
+  "raw": {
+   "CER": 0.4451,
+   "SER": 0.75,
+   "LER": 1.0047
+  },
+  "normalised": {
+   "CER": 0.4232,
+   "SER": 0.6634,
+   "LER": 1.0
+  },
+  "normalised_no_voice_ops": {
+   "CER": 0.4209,
+   "SER": 0.6613,
+   "LER": 1.0
+  }
+ },
+ "details": [
+  [
+   1,
+   0,
+   "pitch -1 steps",
+   "C2",
+   "B-1"
+  ],
+  [
+   1,
+   2,
+   "cross-staff (representation)",
+   "F4",
+   "in staff 2 not 1"
+  ],
+  [
+   1,
+   2,
+   "cross-staff (representation)",
+   "F4",
+   "in staff 2 not 1"
+  ],
+  [
+   1,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   1,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   1,
+   0,
+   "extra",
+   "C4",
+   "1"
+  ],
+  [
+   1,
+   0,
+   "extra",
+   "C4",
+   "1"
+  ],
+  [
+   2,
+   2,
+   "cross-staff (representation)",
+   "D4",
+   "in staff 2 not 1"
+  ],
+  [
+   2,
+   2,
+   "cross-staff (representation)",
+   "D4",
+   "in staff 2 not 1"
+  ],
+  [
+   2,
+   2,
+   "cross-staff (representation)",
+   "B-4",
+   "in staff 2 not 1"
+  ],
+  [
+   2,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   3,
+   2,
+   "cross-staff (representation)",
+   "F#4",
+   "in staff 2 not 1"
+  ],
+  [
+   3,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   3,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   3,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   3,
+   2,
+   "cross-staff (representation)",
+   "F#4",
+   "in staff 2 not 1"
+  ],
+  [
+   4,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   4,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   4,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   4,
+   2,
+   "cross-staff (representation)",
+   "A5",
+   "in staff 2 not 1"
+  ],
+  [
+   4,
+   2,
+   "cross-staff (representation)",
+   "G5",
+   "in staff 2 not 1"
+  ],
+  [
+   4,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   5,
+   2,
+   "cross-staff (representation)",
+   "A4",
+   "in staff 2 not 1"
+  ],
+  [
+   5,
+   2,
+   "cross-staff (representation)",
+   "A4",
+   "in staff 2 not 1"
+  ],
+  [
+   5,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   5,
+   2,
+   "cross-staff (representation)",
+   "A5",
+   "in staff 2 not 1"
+  ],
+  [
+   6,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   6,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   6,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   6,
+   2,
+   "cross-staff (representation)",
+   "G5",
+   "in staff 2 not 1"
+  ],
+  [
+   7,
+   2,
+   "cross-staff (representation)",
+   "B4",
+   "in staff 2 not 1"
+  ],
+  [
+   7,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   7,
+   2,
+   "cross-staff (representation)",
+   "G5",
+   "in staff 2 not 1"
+  ],
+  [
+   7,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   7,
+   2,
+   "cross-staff (representation)",
+   "C#5",
+   "in staff 2 not 1"
+  ],
+  [
+   8,
+   0,
+   "pitch +7 steps",
+   "B-1",
+   "B-2"
+  ],
+  [
+   8,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   8,
+   2,
+   "cross-staff (representation)",
+   "G5",
+   "in staff 2 not 1"
+  ],
+  [
+   8,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   8,
+   2,
+   "cross-staff (representation)",
+   "D6",
+   "in staff 2 not 1"
+  ],
+  [
+   8,
+   2,
+   "cross-staff (representation)",
+   "B-5",
+   "in staff 2 not 1"
+  ],
+  [
+   8,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   9,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   9,
+   2,
+   "cross-staff (representation)",
+   "B-5",
+   "in staff 2 not 1"
+  ],
+  [
+   9,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   9,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   9,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   9,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   10,
+   2,
+   "cross-staff (representation)",
+   "B-5",
+   "in staff 2 not 1"
+  ],
+  [
+   10,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   10,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   10,
+   2,
+   "cross-staff (representation)",
+   "B-4",
+   "in staff 2 not 1"
+  ],
+  [
+   10,
+   1,
+   "missing",
+   "F5",
+   "0"
+  ],
+  [
+   10,
+   2,
+   "extra",
+   "B-5",
+   "0"
+  ],
+  [
+   11,
+   2,
+   "cross-staff (representation)",
+   "A4",
+   "in staff 2 not 1"
+  ],
+  [
+   11,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   11,
+   2,
+   "cross-staff (representation)",
+   "A4",
+   "in staff 2 not 1"
+  ],
+  [
+   11,
+   2,
+   "cross-staff (representation)",
+   "F#4",
+   "in staff 2 not 1"
+  ],
+  [
+   11,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   11,
+   2,
+   "cross-staff (representation)",
+   "A4",
+   "in staff 2 not 1"
+  ],
+  [
+   11,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   12,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   12,
+   2,
+   "cross-staff (representation)",
+   "F4",
+   "in staff 2 not 1"
+  ],
+  [
+   12,
+   2,
+   "cross-staff (representation)",
+   "A4",
+   "in staff 2 not 1"
+  ],
+  [
+   12,
+   2,
+   "cross-staff (representation)",
+   "B-4",
+   "in staff 2 not 1"
+  ],
+  [
+   12,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   12,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   12,
+   2,
+   "cross-staff (representation)",
+   "B-5",
+   "in staff 2 not 1"
+  ],
+  [
+   13,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   13,
+   2,
+   "cross-staff (representation)",
+   "B-5",
+   "in staff 2 not 1"
+  ],
+  [
+   13,
+   2,
+   "cross-staff (representation)",
+   "D6",
+   "in staff 2 not 1"
+  ],
+  [
+   13,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   13,
+   2,
+   "cross-staff (representation)",
+   "D6",
+   "in staff 2 not 1"
+  ],
+  [
+   13,
+   2,
+   "cross-staff (representation)",
+   "G5",
+   "in staff 2 not 1"
+  ],
+  [
+   13,
+   1,
+   "missing",
+   "A5",
+   "1/2"
+  ],
+  [
+   13,
+   2,
+   "extra",
+   "B-5",
+   "1/2"
+  ],
+  [
+   14,
+   0,
+   "pitch -1 steps",
+   "D4",
+   "C4"
+  ],
+  [
+   14,
+   0,
+   "pitch -1 steps",
+   "F4",
+   "E-4"
+  ],
+  [
+   14,
+   0,
+   "pitch -1 steps",
+   "D4",
+   "C4"
+  ],
+  [
+   14,
+   0,
+   "pitch -1 steps",
+   "F4",
+   "E-4"
+  ],
+  [
+   14,
+   2,
+   "cross-staff (representation)",
+   "A5",
+   "in staff 2 not 1"
+  ],
+  [
+   14,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   14,
+   2,
+   "cross-staff (representation)",
+   "E5",
+   "in staff 2 not 1"
+  ],
+  [
+   14,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   14,
+   2,
+   "cross-staff (representation)",
+   "C#5",
+   "in staff 2 not 1"
+  ],
+  [
+   14,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   14,
+   2,
+   "cross-staff (representation)",
+   "E5",
+   "in staff 2 not 1"
+  ],
+  [
+   14,
+   0,
+   "extra",
+   "G4",
+   "1"
+  ],
+  [
+   14,
+   0,
+   "extra",
+   "G4",
+   "1"
+  ],
+  [
+   15,
+   2,
+   "cross-staff (representation)",
+   "A5",
+   "in staff 2 not 1"
+  ],
+  [
+   15,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   15,
+   2,
+   "cross-staff (representation)",
+   "E5",
+   "in staff 2 not 1"
+  ],
+  [
+   15,
+   2,
+   "cross-staff (representation)",
+   "A4",
+   "in staff 2 not 1"
+  ],
+  [
+   16,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   16,
+   2,
+   "cross-staff (representation)",
+   "G#4",
+   "in staff 2 not 1"
+  ],
+  [
+   16,
+   2,
+   "cross-staff (representation)",
+   "B-4",
+   "in staff 2 not 1"
+  ],
+  [
+   16,
+   2,
+   "cross-staff (representation)",
+   "A4",
+   "in staff 2 not 1"
+  ],
+  [
+   16,
+   2,
+   "cross-staff (representation)",
+   "E4",
+   "in staff 2 not 1"
+  ],
+  [
+   16,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   16,
+   2,
+   "cross-staff (representation)",
+   "F4",
+   "in staff 2 not 1"
+  ],
+  [
+   17,
+   2,
+   "cross-staff (representation)",
+   "E4",
+   "in staff 2 not 1"
+  ],
+  [
+   17,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   17,
+   2,
+   "cross-staff (representation)",
+   "F4",
+   "in staff 2 not 1"
+  ],
+  [
+   17,
+   2,
+   "cross-staff (representation)",
+   "E4",
+   "in staff 2 not 1"
+  ],
+  [
+   17,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   17,
+   2,
+   "cross-staff (representation)",
+   "F4",
+   "in staff 2 not 1"
+  ],
+  [
+   18,
+   0,
+   "pitch -2 steps",
+   "A3",
+   "F3"
+  ],
+  [
+   18,
+   0,
+   "pitch -4 steps",
+   "F4",
+   "B-3"
+  ],
+  [
+   18,
+   0,
+   "pitch -2 steps",
+   "A3",
+   "F3"
+  ],
+  [
+   18,
+   0,
+   "pitch -4 steps",
+   "F4",
+   "B-3"
+  ],
+  [
+   18,
+   2,
+   "cross-staff (representation)",
+   "F4",
+   "in staff 2 not 1"
+  ],
+  [
+   18,
+   2,
+   "cross-staff (representation)",
+   "F4",
+   "in staff 2 not 1"
+  ],
+  [
+   18,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   18,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   19,
+   2,
+   "cross-staff (representation)",
+   "D4",
+   "in staff 2 not 1"
+  ],
+  [
+   19,
+   2,
+   "cross-staff (representation)",
+   "D4",
+   "in staff 2 not 1"
+  ],
+  [
+   19,
+   2,
+   "cross-staff (representation)",
+   "B-4",
+   "in staff 2 not 1"
+  ],
+  [
+   19,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   19,
+   2,
+   "cross-staff (representation)",
+   "D4",
+   "in staff 2 not 1"
+  ],
+  [
+   19,
+   2,
+   "cross-staff (representation)",
+   "F#4",
+   "in staff 2 not 1"
+  ],
+  [
+   19,
+   2,
+   "cross-staff (representation)",
+   "B-4",
+   "in staff 2 not 1"
+  ],
+  [
+   19,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   20,
+   2,
+   "cross-staff (representation)",
+   "F#4",
+   "in staff 2 not 1"
+  ],
+  [
+   20,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   20,
+   2,
+   "cross-staff (representation)",
+   "B4",
+   "in staff 2 not 1"
+  ],
+  [
+   20,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   20,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   21,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   21,
+   2,
+   "cross-staff (representation)",
+   "A5",
+   "in staff 2 not 1"
+  ],
+  [
+   21,
+   2,
+   "cross-staff (representation)",
+   "G5",
+   "in staff 2 not 1"
+  ],
+  [
+   21,
+   2,
+   "cross-staff (representation)",
+   "A6",
+   "in staff 2 not 1"
+  ],
+  [
+   21,
+   2,
+   "cross-staff (representation)",
+   "G6",
+   "in staff 2 not 1"
+  ],
+  [
+   21,
+   2,
+   "cross-staff (representation)",
+   "C6",
+   "in staff 2 not 1"
+  ],
+  [
+   22,
+   2,
+   "cross-staff (representation)",
+   "A4",
+   "in staff 2 not 1"
+  ],
+  [
+   22,
+   2,
+   "cross-staff (representation)",
+   "A4",
+   "in staff 2 not 1"
+  ],
+  [
+   22,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   22,
+   2,
+   "cross-staff (representation)",
+   "A5",
+   "in staff 2 not 1"
+  ],
+  [
+   23,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   23,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   23,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   23,
+   2,
+   "cross-staff (representation)",
+   "G5",
+   "in staff 2 not 1"
+  ],
+  [
+   23,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   23,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   23,
+   2,
+   "cross-staff (representation)",
+   "G5",
+   "in staff 2 not 1"
+  ],
+  [
+   24,
+   2,
+   "cross-staff (representation)",
+   "F4",
+   "in staff 2 not 1"
+  ],
+  [
+   24,
+   2,
+   "cross-staff (representation)",
+   "B4",
+   "in staff 2 not 1"
+  ],
+  [
+   24,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   24,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   24,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   25,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   25,
+   2,
+   "cross-staff (representation)",
+   "G5",
+   "in staff 2 not 1"
+  ],
+  [
+   25,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   25,
+   2,
+   "cross-staff (representation)",
+   "G6",
+   "in staff 2 not 1"
+  ],
+  [
+   25,
+   2,
+   "cross-staff (representation)",
+   "F6",
+   "in staff 2 not 1"
+  ],
+  [
+   25,
+   2,
+   "cross-staff (representation)",
+   "B-5",
+   "in staff 2 not 1"
+  ],
+  [
+   26,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   26,
+   2,
+   "cross-staff (representation)",
+   "C6",
+   "in staff 2 not 1"
+  ],
+  [
+   26,
+   2,
+   "cross-staff (representation)",
+   "D-5",
+   "in staff 2 not 1"
+  ],
+  [
+   26,
+   2,
+   "cross-staff (representation)",
+   "D-6",
+   "in staff 2 not 1"
+  ],
+  [
+   26,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   26,
+   2,
+   "cross-staff (representation)",
+   "E-6",
+   "in staff 2 not 1"
+  ],
+  [
+   26,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   26,
+   2,
+   "cross-staff (representation)",
+   "F6",
+   "in staff 2 not 1"
+  ],
+  [
+   26,
+   0,
+   "missing",
+   "C-3",
+   "1"
+  ],
+  [
+   27,
+   2,
+   "cross-staff (representation)",
+   "A-5",
+   "in staff 2 not 1"
+  ],
+  [
+   27,
+   2,
+   "cross-staff (representation)",
+   "A-6",
+   "in staff 2 not 1"
+  ],
+  [
+   27,
+   2,
+   "cross-staff (representation)",
+   "G-5",
+   "in staff 2 not 1"
+  ],
+  [
+   27,
+   2,
+   "cross-staff (representation)",
+   "G-6",
+   "in staff 2 not 1"
+  ],
+  [
+   27,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   27,
+   2,
+   "cross-staff (representation)",
+   "F6",
+   "in staff 2 not 1"
+  ],
+  [
+   27,
+   2,
+   "cross-staff (representation)",
+   "F-5",
+   "in staff 2 not 1"
+  ],
+  [
+   27,
+   2,
+   "cross-staff (representation)",
+   "F-6",
+   "in staff 2 not 1"
+  ],
+  [
+   27,
+   0,
+   "missing",
+   "B-2",
+   "1"
+  ],
+  [
+   28,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   28,
+   2,
+   "cross-staff (representation)",
+   "E-6",
+   "in staff 2 not 1"
+  ],
+  [
+   28,
+   2,
+   "cross-staff (representation)",
+   "E--5",
+   "in staff 2 not 1"
+  ],
+  [
+   28,
+   2,
+   "cross-staff (representation)",
+   "E--6",
+   "in staff 2 not 1"
+  ],
+  [
+   28,
+   2,
+   "cross-staff (representation)",
+   "D-5",
+   "in staff 2 not 1"
+  ],
+  [
+   28,
+   2,
+   "cross-staff (representation)",
+   "D-6",
+   "in staff 2 not 1"
+  ],
+  [
+   28,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   28,
+   2,
+   "cross-staff (representation)",
+   "C-6",
+   "in staff 2 not 1"
+  ],
+  [
+   28,
+   0,
+   "missing",
+   "A-2",
+   "1"
+  ],
+  [
+   29,
+   2,
+   "cross-staff (representation)",
+   "C-5",
+   "in staff 2 not 1"
+  ],
+  [
+   29,
+   2,
+   "cross-staff (representation)",
+   "C-6",
+   "in staff 2 not 1"
+  ],
+  [
+   29,
+   2,
+   "cross-staff (representation)",
+   "B-4",
+   "in staff 2 not 1"
+  ],
+  [
+   29,
+   2,
+   "cross-staff (representation)",
+   "B-5",
+   "in staff 2 not 1"
+  ],
+  [
+   29,
+   2,
+   "cross-staff (representation)",
+   "A-4",
+   "in staff 2 not 1"
+  ],
+  [
+   29,
+   2,
+   "cross-staff (representation)",
+   "A-5",
+   "in staff 2 not 1"
+  ],
+  [
+   29,
+   2,
+   "cross-staff (representation)",
+   "G-4",
+   "in staff 2 not 1"
+  ],
+  [
+   29,
+   2,
+   "cross-staff (representation)",
+   "G-5",
+   "in staff 2 not 1"
+  ],
+  [
+   29,
+   0,
+   "missing",
+   "G-2",
+   "1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "F4",
+   "in staff 2 not 1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "G-4",
+   "in staff 2 not 1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "G-5",
+   "in staff 2 not 1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "A-4",
+   "in staff 2 not 1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "A-5",
+   "in staff 2 not 1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "G-4",
+   "in staff 2 not 1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "G-5",
+   "in staff 2 not 1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "B-4",
+   "in staff 2 not 1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "B-5",
+   "in staff 2 not 1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "G-4",
+   "in staff 2 not 1"
+  ],
+  [
+   30,
+   2,
+   "cross-staff (representation)",
+   "G-5",
+   "in staff 2 not 1"
+  ],
+  [
+   31,
+   2,
+   "cross-staff (representation)",
+   "F4",
+   "in staff 2 not 1"
+  ],
+  [
+   31,
+   2,
+   "cross-staff (representation)",
+   "F5",
+   "in staff 2 not 1"
+  ],
+  [
+   31,
+   2,
+   "cross-staff (representation)",
+   "B-4",
+   "in staff 2 not 1"
+  ],
+  [
+   31,
+   2,
+   "cross-staff (representation)",
+   "C5",
+   "in staff 2 not 1"
+  ],
+  [
+   31,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   32,
+   2,
+   "cross-staff (representation)",
+   "E-5",
+   "in staff 2 not 1"
+  ],
+  [
+   32,
+   2,
+   "cross-staff (representation)",
+   "A5",
+   "in staff 2 not 1"
+  ],
+  [
+   32,
+   2,
+   "cross-staff (representation)",
+   "A6",
+   "in staff 2 not 1"
+  ],
+  [
+   32,
+   2,
+   "cross-staff (representation)",
+   "G5",
+   "in staff 2 not 1"
+  ],
+  [
+   32,
+   2,
+   "cross-staff (representation)",
+   "G6",
+   "in staff 2 not 1"
+  ],
+  [
+   32,
+   2,
+   "cross-staff (representation)",
+   "E-6",
+   "in staff 2 not 1"
+  ],
+  [
+   32,
+   2,
+   "cross-staff (representation)",
+   "G4",
+   "in staff 2 not 1"
+  ],
+  [
+   32,
+   2,
+   "cross-staff (representation)",
+   "G5",
+   "in staff 2 not 1"
+  ],
+  [
+   32,
+   2,
+   "cross-staff (representation)",
+   "A4",
+   "in staff 2 not 1"
+  ],
+  [
+   32,
+   2,
+   "cross-staff (representation)",
+   "A5",
+   "in staff 2 not 1"
+  ],
+  [
+   33,
+   2,
+   "cross-staff (representation)",
+   "B-4",
+   "in staff 2 not 1"
+  ],
+  [
+   33,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ],
+  [
+   33,
+   2,
+   "cross-staff (representation)",
+   "B-5",
+   "in staff 2 not 1"
+  ],
+  [
+   33,
+   2,
+   "cross-staff (representation)",
+   "D4",
+   "in staff 2 not 1"
+  ],
+  [
+   33,
+   2,
+   "cross-staff (representation)",
+   "D5",
+   "in staff 2 not 1"
+  ]
+ ]
+}

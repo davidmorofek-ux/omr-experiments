@@ -1,0 +1,26 @@
+key 3#
+meter 3/4
+bar 14
+  a1: (4:=E5] 4:=D#5) (4:=D5
+  a2: 12:=E5L 12:=F4 12:=B4J 12:=D#5L (12:=F4 12:=B4J) 12:=D5L 12:=A4 12:=B4J
+  b1: 2:=B3) 4:=F4[
+  b2: 2.r
+// b14 conf=M first triplet heads shared with stem-up quarters
+bar 15
+  a1: 2.:=Dn5[
+  a2: 12:=Dn5L 12:=A4 12:=B4J 12r <dim.> (12:=A4L 12:=B4J) 12r (12:=A4L 12:=B4J)
+  b1: 4:=F4] (4:=F4 4:=Fn4
+  b2: 2.r
+// b15 conf=M
+bar 16
+  a1: 4:=D5] 4:=C5 4:=B#4
+  a2: 12:=D5L 12:=G4 12:=B4J 12:=C5L 12:=E4 12:=G4J 12:=B#4L 12:=E4 12:=G4J
+  b1: 2:=E4 4:=D4
+  b2: 2.r
+// b16 conf=M accidental before 3rd group first head read as sharp on B4 (could be natural)
+bar 17
+  a1: 4:=C5+=A4) 4r 4r
+  a2: 12:=C5+=A4L (12:=A3 12:=C4J) 12r (12:=G3L 12:=D4J) 12r (12:=A3L 12:=D4J)
+  b1: 4:=C4) 2r
+  b2: 4r <p> (4:=E2+=E1 4:=F2+=F1
+// b17 conf=M rest glyphs tall (zigzag above hooked 8th rest), read as 8th rests

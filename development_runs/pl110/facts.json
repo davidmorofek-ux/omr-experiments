@@ -1,0 +1,247 @@
+{
+ "key": "6-",
+ "meter": "3/4",
+ "meter_printed": false,
+ "tuplets": "Printed 3: S1 lower staff bars 4 and 5 (beamed groups of three); S5 upper staff bar 2 (two triplet groups, one after the eighth rest, one beamed group of four-ish under a 3).",
+ "notes": "Key 5 flats (Bb Eb Ab Db Gb) on both staves of S1-S6. Meter not printed, inferred 3/4 (S1 bar 2: eighth rest plus 5 eighth chords). Clef changes, lower staff: S4 treble clef inside bar 3 at x~1175 (no printed return to bass, bar 4 assumed bass); S5 starts treble, bass clef at x~560 (end of bar 1, before the bar line), treble clef again at x~1495 (end of bar 3); S6 starts treble, bass clef at x~1790 in bar 5. S6 ends with a double bar followed by a new key signature (4 naturals then 1 flat, cancelling and changing key). Dynamics f, p, poco a poco cresc., dimin., cresc. sempre e stringendo, riten. 8va lines in S6. Pedal marks.",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 606,
+     "kind": "single"
+    },
+    {
+     "x": 998,
+     "kind": "single"
+    },
+    {
+     "x": 1323,
+     "kind": "single"
+    },
+    {
+     "x": 1649,
+     "kind": "single"
+    },
+    {
+     "x": 1977,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bar at 998 not in script candidates but visible"
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 675,
+     "kind": "single"
+    },
+    {
+     "x": 1042,
+     "kind": "single"
+    },
+    {
+     "x": 1394,
+     "kind": "single"
+    },
+    {
+     "x": 1649,
+     "kind": "single"
+    },
+    {
+     "x": 1977,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 565,
+     "kind": "single"
+    },
+    {
+     "x": 930,
+     "kind": "single"
+    },
+    {
+     "x": 1262,
+     "kind": "single"
+    },
+    {
+     "x": 1634,
+     "kind": "single"
+    },
+    {
+     "x": 1981,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 631,
+     "kind": "single"
+    },
+    {
+     "x": 980,
+     "kind": "single"
+    },
+    {
+     "x": 1331,
+     "kind": "single"
+    },
+    {
+     "x": 1663,
+     "kind": "single"
+    },
+    {
+     "x": 1984,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "lower staff treble clef in bar 3; return to bass unmarked"
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 601,
+     "kind": "single"
+    },
+    {
+     "x": 1018,
+     "kind": "single"
+    },
+    {
+     "x": 1518,
+     "kind": "single"
+    },
+    {
+     "x": 1986,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "lower staff starts treble, bass at x~560, treble at x~1495"
+  },
+  {
+   "system": 6,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 687,
+     "kind": "single"
+    },
+    {
+     "x": 1098,
+     "kind": "single"
+    },
+    {
+     "x": 1504,
+     "kind": "single"
+    },
+    {
+     "x": 1696,
+     "kind": "single"
+    },
+    {
+     "x": 1853,
+     "kind": "double"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "lower staff bass clef at x~1790 in bar 5; key signature change after final double bar"
+  }
+ ],
+ "title": "Polish-scores page 110 (development)"
+}

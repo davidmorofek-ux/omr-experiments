@@ -1,0 +1,22 @@
+key 5#
+meter 4/4
+bar 1
+  a: qq16:=Dn5 qq16:=E5 4:=D5 8:=C5 8:=B4 2:=G5
+  b: 4:=F3+=B3+=E#4 4:=Dn4 4:=F3+=B3+=E4 4:=D4
+// b1 conf=M grace natural on D, chord middle note B3 vs A3 uncertain
+bar 2
+  a: 4:=G5 8:=G5 8:=A5 8:=B5 8:=A5 8:=C6 8:=G5
+  b: 4:=F3+=B3+=E#4 4:=Dn4 4:=F3+=A3+=En4 4:=C4
+// b2 conf=M middle chord notes
+bar 3
+  a: 1:=F5
+  b: 4:=F3+=D4 4:=B3 4:=F3+=D4 4:=B3
+// b3 conf=H
+bar 4
+  a: 4:=F5 8:=D5 8:=F5 8:=E5 8:=G4 8:=F4 8:=C5
+  b: 4:=F3+=D4 4:=B3 4:=F3+=E4 4:=B3
+// b4 conf=M
+bar 5
+  a: 1:=B4
+  b: 4:=F3+=D4 4:=B3 4:=F3+=D4 4:=B3
+// b5 conf=H

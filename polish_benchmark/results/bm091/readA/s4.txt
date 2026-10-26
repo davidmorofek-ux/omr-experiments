@@ -1,0 +1,14 @@
+key 3-
+meter 3/4
+bar 12
+  a: (8.:=A-3L^ 16:=G3J) 2:=G3
+  b: <pp> (8:=F4+=D4+=Bn3L 8:=G4J) (8:=F4+=D4+=B3L 8:=G4 8:=F4+=D4+=B3 8:=G4J)
+// b12 conf=M three-head chords F4 D4 B3
+bar 13
+  a: (qq32:=Bn2 qq32:=C3 qq32:=D3 4:=C3) *clefG2 16r (16:=G4L 16:=G#4 16:=An4J) (16:=B-4L 16:=Bn4 16:=C5 16:=C#5J)
+  b: <f> (8:=E4+=C4L 8:=G3J) <p> (8:=E4+=C4L 8:=G3 8:=E4+=C4 8:=G3J)
+// b13 conf=L both treble groups show 2 beams, rest read as 16th; low notes G3
+bar 14
+  a: (16:=D5L 16:=E-5 16:=En5 16:=F5J 16:=F#5L 16:=G5 16:=A-5 16:=G5J 16:=Fn5L 16:=E-5 16:=D5 16:=C#5J)
+  b: (8:=E4+=C4L 8:=G4J) (8:=E4+=C4L 8:=G4 8:=E4+=C4 8:=G4J)
+// b14 conf=M

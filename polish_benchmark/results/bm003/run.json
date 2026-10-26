@@ -1,0 +1,5107 @@
+{
+ "job": "bm003",
+ "title": "bm003",
+ "generated": "2026-10-24T17:54:46.994494+00:00",
+ "facts": {
+  "key": "3#",
+  "meter": "3/4",
+  "notes": "Piano, brace. Key F#,C#,G#. Lento e molto espressivo, ben legato, cresc. poco a poco, dimin. Meter printed in S1 only. No clef changes, repeats or multirests. S1 bar 4 and S4 bar 4 end at the right end line.",
+  "tuplets": "none"
+ },
+ "image": {
+  "width": null,
+  "spacing": 20.0
+ },
+ "stages": [
+  {
+   "id": "0",
+   "name": "Page prep",
+   "start": "2026-10-24T16:52:14.667217+00:00",
+   "status": "done",
+   "summary": "prep",
+   "findings": {},
+   "end": "2026-10-24T16:52:14.667217+00:00"
+  },
+  {
+   "id": "1",
+   "name": "Bar check",
+   "start": "2026-10-24T16:53:23.731133+00:00",
+   "status": "done",
+   "summary": "bar check; key confirmed by orchestrator zoom",
+   "findings": {},
+   "end": "2026-10-24T16:55:32.367675+00:00"
+  },
+  {
+   "id": "2",
+   "name": "Reading",
+   "start": "2026-10-24T16:55:36.380182+00:00",
+   "status": "done",
+   "summary": "reading",
+   "findings": {},
+   "end": "2026-10-24T17:30:00.672801+00:00"
+  },
+  {
+   "id": "3",
+   "name": "Diff and verify",
+   "start": "2026-10-24T17:30:00.803184+00:00",
+   "status": "done",
+   "summary": "verified",
+   "findings": {},
+   "end": "2026-10-24T17:39:32.920397+00:00"
+  },
+  {
+   "id": "4",
+   "name": "Marks",
+   "start": "2026-10-24T17:39:33.062127+00:00",
+   "status": "done",
+   "summary": "marks",
+   "findings": {},
+   "end": "2026-10-24T17:48:20.877059+00:00"
+  },
+  {
+   "id": "5",
+   "name": "Merge and encode",
+   "start": "2026-10-24T17:48:21.427805+00:00",
+   "status": "done",
+   "summary": "merged",
+   "findings": {},
+   "end": "2026-10-24T17:48:21.427805+00:00"
+  },
+  {
+   "id": "6",
+   "name": "Render layout",
+   "start": "2026-10-24T17:49:57.863154+00:00",
+   "status": "done",
+   "summary": "rendered",
+   "findings": {},
+   "end": "2026-10-24T17:49:57.863154+00:00"
+  }
+ ],
+ "systems": [
+  {
+   "n": 1,
+   "staves": 2,
+   "bars": [
+    1,
+    4
+   ],
+   "clefs": [
+    "G2",
+    "F4"
+   ],
+   "barlines": 4
+  },
+  {
+   "n": 2,
+   "staves": 2,
+   "bars": [
+    5,
+    9
+   ],
+   "clefs": [
+    "G2",
+    "F4"
+   ],
+   "barlines": 5
+  },
+  {
+   "n": 3,
+   "staves": 2,
+   "bars": [
+    10,
+    13
+   ],
+   "clefs": [
+    "G2",
+    "F4"
+   ],
+   "barlines": 4
+  },
+  {
+   "n": 4,
+   "staves": 2,
+   "bars": [
+    14,
+    17
+   ],
+   "clefs": [
+    "G2",
+    "F4"
+   ],
+   "barlines": 4
+  },
+  {
+   "n": 5,
+   "staves": 2,
+   "bars": [
+    18,
+    22
+   ],
+   "clefs": [
+    "G2",
+    "F4"
+   ],
+   "barlines": 5
+  }
+ ],
+ "agents": [
+  {
+   "id": "a2596de42bcc2e2b8",
+   "description": "Bar check bm003",
+   "stage": 1,
+   "role": "bar check",
+   "system": null,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T16:53:39.198000+00:00",
+   "end": "2026-10-24T16:54:09.651000+00:00",
+   "seconds": 30,
+   "turns": 6,
+   "tool_uses": 9,
+   "zooms": 1,
+   "image_views": 5,
+   "tokens": {
+    "i": 12,
+    "o": 2532,
+    "cr": 67262,
+    "cw": 20349
+   },
+   "cost": 0.135,
+   "file": "facts.json",
+   "report": "",
+   "bars": [],
+   "bars_written": 0,
+   "conf": {
+    "H": 0,
+    "M": 0,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a27bc5ff6b9e78e0b",
+   "description": "Read bm003 s1A",
+   "stage": 2,
+   "role": "reader A",
+   "system": 1,
+   "reader": "A",
+   "model": "sonnet",
+   "start": "2026-10-24T16:56:35.733000+00:00",
+   "end": "2026-10-24T16:57:45.184000+00:00",
+   "seconds": 69,
+   "turns": 6,
+   "tool_uses": 9,
+   "zooms": 1,
+   "image_views": 5,
+   "tokens": {
+    "i": 12,
+    "o": 7290,
+    "cr": 98075,
+    "cw": 29100
+   },
+   "cost": 0.248,
+   "file": "readA/s1.txt",
+   "report": "Whole-bar rest in 3/4 should be `1r` per check semantics; use 2.r.",
+   "bars": [
+    {
+     "n": 1,
+     "events": 13,
+     "notes": 11,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "H",
+     "note": "bar 2",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "events": 13,
+     "notes": 13,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 3",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 4",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "events": 14,
+     "notes": 10,
+     "rests": 4,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 1,
+    "M": 3,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a4dd680b3ecc4d6ed",
+   "description": "Read bm003 s1B",
+   "stage": 2,
+   "role": "reader B",
+   "system": 1,
+   "reader": "B",
+   "model": "sonnet",
+   "start": "2026-10-24T16:56:35.749000+00:00",
+   "end": "2026-10-24T16:57:30.493000+00:00",
+   "seconds": 55,
+   "turns": 4,
+   "tool_uses": 7,
+   "zooms": 0,
+   "image_views": 4,
+   "tokens": {
+    "i": 8,
+    "o": 5839,
+    "cr": 41798,
+    "cw": 23663
+   },
+   "cost": 0.189,
+   "file": "readB/s1.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 1,
+     "events": 13,
+     "notes": 11,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "shared F4 heads, triplet beams",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "events": 13,
+     "notes": 13,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 3",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 4",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "events": 14,
+     "notes": 10,
+     "rests": 4,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "abe7acd5ecdcf755e",
+   "description": "Read bm003 s2A",
+   "stage": 2,
+   "role": "reader A",
+   "system": 2,
+   "reader": "A",
+   "model": "sonnet",
+   "start": "2026-10-24T16:56:35.764000+00:00",
+   "end": "2026-10-24T16:58:34.082000+00:00",
+   "seconds": 118,
+   "turns": 7,
+   "tool_uses": 11,
+   "zooms": 2,
+   "image_views": 6,
+   "tokens": {
+    "i": 14,
+    "o": 12751,
+    "cr": 121882,
+    "cw": 34837
+   },
+   "cost": 0.359,
+   "file": "readA/s2.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 5,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "unhesitating on rhythm (unnumbered triplet eighths); ledger pitches G3 A3 C4 checked",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "events": 13,
+     "notes": 13,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 7",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "events": 18,
+     "notes": 13,
+     "rests": 5,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 8",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "events": 16,
+     "notes": 10,
+     "rests": 6,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "whole-bar rest in a1; sign before E3 read as sharp",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 5,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a21bee04cc209b5b2",
+   "description": "Read bm003 s2B",
+   "stage": 2,
+   "role": "reader B",
+   "system": 2,
+   "reader": "B",
+   "model": "sonnet",
+   "start": "2026-10-24T16:56:35.776000+00:00",
+   "end": "2026-10-24T16:58:16.506000+00:00",
+   "seconds": 101,
+   "turns": 5,
+   "tool_uses": 10,
+   "zooms": 1,
+   "image_views": 7,
+   "tokens": {
+    "i": 10,
+    "o": 10981,
+    "cr": 73330,
+    "cw": 34721
+   },
+   "cost": 0.317,
+   "file": "readB/s2.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 5,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "triplet groups unprinted",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "events": 13,
+     "notes": 13,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 7",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "events": 18,
+     "notes": 13,
+     "rests": 5,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 8",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "events": 16,
+     "notes": 10,
+     "rests": 6,
+     "chords": 0,
+     "grace": 0,
+     "conf": "L",
+     "note": "bar 9",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "L",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 3,
+    "L": 2
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a5e088fc9fc48d581",
+   "description": "Read bm003 s3A",
+   "stage": 2,
+   "role": "reader A",
+   "system": 3,
+   "reader": "A",
+   "model": "sonnet",
+   "start": "2026-10-24T16:56:35.788000+00:00",
+   "end": "2026-10-24T16:59:14.171000+00:00",
+   "seconds": 158,
+   "turns": 8,
+   "tool_uses": 16,
+   "zooms": 1,
+   "image_views": 11,
+   "tokens": {
+    "i": 16,
+    "o": 17512,
+    "cr": 223313,
+    "cw": 54105
+   },
+   "cost": 0.533,
+   "file": "readA/s3.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 10,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "B#2 sign read as sharp; a2 shares first heads with a1",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "events": 18,
+     "notes": 17,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "signs (naturals/sharps) and D#4 chord head",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "events": 16,
+     "notes": 14,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass upper heads on ledger lines",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "events": 16,
+     "notes": 15,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a5f03fd37fee35d6d",
+   "description": "Read bm003 s3B",
+   "stage": 2,
+   "role": "reader B",
+   "system": 3,
+   "reader": "B",
+   "model": "sonnet",
+   "start": "2026-10-24T16:56:35.801000+00:00",
+   "end": "2026-10-24T16:58:41.656000+00:00",
+   "seconds": 126,
+   "turns": 8,
+   "tool_uses": 12,
+   "zooms": 1,
+   "image_views": 6,
+   "tokens": {
+    "i": 16,
+    "o": 13654,
+    "cr": 152571,
+    "cw": 35939
+   },
+   "cost": 0.385,
+   "file": "readB/s3.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 10,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "triplet groups unmarked in print; a1 stem-up top notes plus a2 beamed figures share first heads; whole-bar rest mid bar",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "events": 18,
+     "notes": 17,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "sign before 2nd treble head read as sharp (E#4), D4 on ledger",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "events": 16,
+     "notes": 14,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 13",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "events": 16,
+     "notes": 15,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a8fe3a9731b61c1e2",
+   "description": "Read bm003 s4A",
+   "stage": 2,
+   "role": "reader A",
+   "system": 4,
+   "reader": "A",
+   "model": "sonnet",
+   "start": "2026-10-24T16:56:35.813000+00:00",
+   "end": "2026-10-24T16:58:21.939000+00:00",
+   "seconds": 106,
+   "turns": 6,
+   "tool_uses": 13,
+   "zooms": 1,
+   "image_views": 9,
+   "tokens": {
+    "i": 12,
+    "o": 11421,
+    "cr": 114363,
+    "cw": 45673
+   },
+   "cost": 0.377,
+   "file": "readA/s4.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 14,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "first triplet heads shared with stem-up quarters",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "events": 14,
+     "notes": 11,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "accidental before 3rd group first head read as sharp on B4 (could be natural)",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "events": 17,
+     "notes": 15,
+     "rests": 6,
+     "chords": 4,
+     "grace": 0,
+     "conf": "M",
+     "note": "rest glyphs tall (zigzag above hooked 8th rest), read as 8th rests",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a812447596b82b15e",
+   "description": "Read bm003 s4B",
+   "stage": 2,
+   "role": "reader B",
+   "system": 4,
+   "reader": "B",
+   "model": "sonnet",
+   "start": "2026-10-24T16:56:35.826000+00:00",
+   "end": "2026-10-24T16:58:55.637000+00:00",
+   "seconds": 140,
+   "turns": 8,
+   "tool_uses": 13,
+   "zooms": 2,
+   "image_views": 8,
+   "tokens": {
+    "i": 16,
+    "o": 15398,
+    "cr": 202356,
+    "cw": 45937
+   },
+   "cost": 0.464,
+   "file": "readB/s4.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 14,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "shared heads, F4 on ledger",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "events": 14,
+     "notes": 11,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "B#4 sharp read",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "events": 17,
+     "notes": 15,
+     "rests": 6,
+     "chords": 4,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a1e0b07ca902bbf5a",
+   "description": "Read bm003 s5A",
+   "stage": 2,
+   "role": "reader A",
+   "system": 5,
+   "reader": "A",
+   "model": "sonnet",
+   "start": "2026-10-24T16:56:35.840000+00:00",
+   "end": "2026-10-24T16:58:15.051000+00:00",
+   "seconds": 99,
+   "turns": 7,
+   "tool_uses": 12,
+   "zooms": 1,
+   "image_views": 8,
+   "tokens": {
+    "i": 14,
+    "o": 10483,
+    "cr": 141022,
+    "cw": 42708
+   },
+   "cost": 0.36,
+   "file": "readA/s5.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 18,
+     "events": 15,
+     "notes": 16,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "two voices triplet eighths, ledger pitches",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "events": 15,
+     "notes": 16,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "accidental before D4 read as sharp",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "events": 15,
+     "notes": 14,
+     "rests": 3,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 21",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "events": 15,
+     "notes": 16,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 22",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "events": 15,
+     "notes": 16,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 5,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "adc907b4eba910ff5",
+   "description": "Read bm003 s5B",
+   "stage": 2,
+   "role": "reader B",
+   "system": 5,
+   "reader": "B",
+   "model": "sonnet",
+   "start": "2026-10-24T16:56:35.856000+00:00",
+   "end": "2026-10-24T16:58:06.429000+00:00",
+   "seconds": 91,
+   "turns": 7,
+   "tool_uses": 11,
+   "zooms": 1,
+   "image_views": 7,
+   "tokens": {
+    "i": 14,
+    "o": 9420,
+    "cr": 134948,
+    "cw": 37796
+   },
+   "cost": 0.324,
+   "file": "readB/s5.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 18,
+     "events": 15,
+     "notes": 16,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "triplet interpretation, pitches unverified",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "events": 15,
+     "notes": 16,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "L",
+     "note": "bar 20",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "events": 15,
+     "notes": 14,
+     "rests": 3,
+     "chords": 2,
+     "grace": 0,
+     "conf": "L",
+     "note": "bar 21",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "events": 15,
+     "notes": 16,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "L",
+     "note": "bar 22",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "events": 15,
+     "notes": 16,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "L",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 0,
+    "L": 5
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "abebfe525818a7925",
+   "description": "Verify bm003 s1",
+   "stage": 3,
+   "role": "verifier",
+   "system": 1,
+   "reader": null,
+   "model": "opus",
+   "start": "2026-10-24T17:31:22.362000+00:00",
+   "end": "2026-10-24T17:32:05.307000+00:00",
+   "seconds": 43,
+   "turns": 8,
+   "tool_uses": 13,
+   "zooms": 1,
+   "image_views": 8,
+   "tokens": {
+    "i": 16,
+    "o": 2443,
+    "cr": 155716,
+    "cw": 35234
+   },
+   "cost": 0.359,
+   "file": "readA/s1.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 1,
+     "events": 13,
+     "notes": 11,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "H",
+     "note": "bar 2",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "events": 13,
+     "notes": 13,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 3",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 4",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "events": 14,
+     "notes": 10,
+     "rests": 4,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 1,
+    "M": 3,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a13216c641bf98c97",
+   "description": "Verify bm003 s2",
+   "stage": 3,
+   "role": "verifier",
+   "system": 2,
+   "reader": null,
+   "model": "opus",
+   "start": "2026-10-24T17:31:22.373000+00:00",
+   "end": "2026-10-24T17:31:50.100000+00:00",
+   "seconds": 28,
+   "turns": 4,
+   "tool_uses": 10,
+   "zooms": 0,
+   "image_views": 6,
+   "tokens": {
+    "i": 8,
+    "o": 1953,
+    "cr": 39432,
+    "cw": 25296
+   },
+   "cost": 0.227,
+   "file": "readA/s2.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 5,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "unhesitating on rhythm (unnumbered triplet eighths); ledger pitches G3 A3 C4 checked",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "events": 13,
+     "notes": 13,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 7",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "events": 18,
+     "notes": 13,
+     "rests": 5,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 8",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "events": 16,
+     "notes": 10,
+     "rests": 6,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "whole-bar rest in a1; sign before E3 read as sharp",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 5,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "aa3235f149602f9b1",
+   "description": "Verify bm003 s3",
+   "stage": 3,
+   "role": "verifier",
+   "system": 3,
+   "reader": null,
+   "model": "opus",
+   "start": "2026-10-24T17:31:22.387000+00:00",
+   "end": "2026-10-24T17:31:51.233000+00:00",
+   "seconds": 29,
+   "turns": 4,
+   "tool_uses": 9,
+   "zooms": 0,
+   "image_views": 5,
+   "tokens": {
+    "i": 8,
+    "o": 2031,
+    "cr": 37304,
+    "cw": 23350
+   },
+   "cost": 0.215,
+   "file": "readA/s3.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 10,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "B#2 sign read as sharp; a2 shares first heads with a1",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "events": 18,
+     "notes": 17,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "signs (naturals/sharps) and D#4 chord head",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "events": 16,
+     "notes": 14,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass upper heads on ledger lines",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "events": 16,
+     "notes": 15,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "ac417e7172482f0ed",
+   "description": "Verify bm003 s4",
+   "stage": 3,
+   "role": "verifier",
+   "system": 4,
+   "reader": null,
+   "model": "opus",
+   "start": "2026-10-24T17:31:22.404000+00:00",
+   "end": "2026-10-24T17:31:57.037000+00:00",
+   "seconds": 35,
+   "turns": 5,
+   "tool_uses": 10,
+   "zooms": 0,
+   "image_views": 6,
+   "tokens": {
+    "i": 10,
+    "o": 2212,
+    "cr": 64458,
+    "cw": 27708
+   },
+   "cost": 0.261,
+   "file": "readA/s4.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 14,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "first triplet heads shared with stem-up quarters",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "events": 14,
+     "notes": 11,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "accidental before 3rd group first head read as sharp on B4 (could be natural)",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "events": 17,
+     "notes": 15,
+     "rests": 6,
+     "chords": 4,
+     "grace": 0,
+     "conf": "M",
+     "note": "rest glyphs tall (zigzag above hooked 8th rest), read as 8th rests",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a92c0a14ab9edcaef",
+   "description": "Verify bm003 s5",
+   "stage": 3,
+   "role": "verifier",
+   "system": 5,
+   "reader": null,
+   "model": "opus",
+   "start": "2026-10-24T17:31:22.415000+00:00",
+   "end": "2026-10-24T17:32:08.912000+00:00",
+   "seconds": 46,
+   "turns": 8,
+   "tool_uses": 14,
+   "zooms": 2,
+   "image_views": 8,
+   "tokens": {
+    "i": 16,
+    "o": 3033,
+    "cr": 170469,
+    "cw": 36592
+   },
+   "cost": 0.39,
+   "file": "readA/s5.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 18,
+     "events": 15,
+     "notes": 16,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "two voices triplet eighths, ledger pitches",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "events": 15,
+     "notes": 16,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "accidental before D4 read as sharp",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "events": 15,
+     "notes": 14,
+     "rests": 3,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 21",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "events": 15,
+     "notes": 16,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 22",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "events": 15,
+     "notes": 16,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 5,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a787ea51797104af3",
+   "description": "Marks bm003 s1",
+   "stage": 4,
+   "role": "marks",
+   "system": 1,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T17:39:49.083000+00:00",
+   "end": "2026-10-24T17:40:42.515000+00:00",
+   "seconds": 53,
+   "turns": 6,
+   "tool_uses": 10,
+   "zooms": 0,
+   "image_views": 6,
+   "tokens": {
+    "i": 14,
+    "o": 5061,
+    "cr": 98949,
+    "cw": 31068
+   },
+   "cost": 0.222,
+   "file": "readA/s1.txt",
+   "report": "Added 11 beam groups in a2 and none in the other voices. Also added 6 slurs and 2 ties. The `check.py` and `pitchcheck.py` runs passed, and I compared the new render to the scan once.\n\n- **Slurs:** 5 are closed. One in staff b opens on E3 in bar 3 and runs off the right edge, but the renderer doesn't draw it.\n- **Ties:** A2 in bars 1-2 and A2 in bars 3-4.\n- **Words:** `<p>` and `<\"ben-legato\">`. I put `<p>` on staff b because it sits closer to it. `<\"ben-legato\">` is unsure: it is printed above the system, and I attached it to staff a.\n- **Bar 3 a2:** the A3 to C4 slur renders oddly, though it is encoded correctly.\n\nThe edited file is `/home/claude/omr/jobs/bm003/readA/s1.txt`.",
+   "bars": [
+    {
+     "n": 1,
+     "events": 13,
+     "notes": 11,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "H",
+     "note": "bar 2",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "events": 13,
+     "notes": 13,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 3",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 4",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "events": 14,
+     "notes": 10,
+     "rests": 4,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 1,
+    "M": 3,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a53b232ab31dfc08f",
+   "description": "Marks bm003 s2",
+   "stage": 4,
+   "role": "marks",
+   "system": 2,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T17:39:49.093000+00:00",
+   "end": "2026-10-24T17:40:45.773000+00:00",
+   "seconds": 57,
+   "turns": 6,
+   "tool_uses": 11,
+   "zooms": 0,
+   "image_views": 7,
+   "tokens": {
+    "i": 14,
+    "o": 5546,
+    "cr": 102698,
+    "cw": 32710
+   },
+   "cost": 0.237,
+   "file": "readA/s2.txt",
+   "report": "Beams, slurs and ties are added to `/home/claude/omr/jobs/bm003/readA/s2.txt`. check.py and pitchcheck.py pass (pitches unchanged). The long staff-a slur over bars 5-7 does not show in the render.\n\n- **Counts:** 22 beam groups, 14 slurs, 3 ties (bars 5-7 A2), 0 dynamics or words.\n- **Unsure:** The Fn3 to E3 slur in bar 5 (staff b, upper voice) may really arrive from the previous system. The C5 slur in bar 9 (staff a, upper voice) is left open for the next system.",
+   "bars": [
+    {
+     "n": 5,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "unhesitating on rhythm (unnumbered triplet eighths); ledger pitches G3 A3 C4 checked",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "events": 13,
+     "notes": 13,
+     "rests": 0,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 7",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "events": 18,
+     "notes": 13,
+     "rests": 5,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 8",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "events": 16,
+     "notes": 10,
+     "rests": 6,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "whole-bar rest in a1; sign before E3 read as sharp",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "events": 16,
+     "notes": 13,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 5,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a45409478b32ac647",
+   "description": "Marks bm003 s3",
+   "stage": 4,
+   "role": "marks",
+   "system": 3,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T17:39:49.101000+00:00",
+   "end": "2026-10-24T17:41:10.091000+00:00",
+   "seconds": 81,
+   "turns": 7,
+   "tool_uses": 15,
+   "zooms": 0,
+   "image_views": 8,
+   "tokens": {
+    "i": 14,
+    "o": 7184,
+    "cr": 140075,
+    "cw": 38731
+   },
+   "cost": 0.295,
+   "file": "readA/s3.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 10,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "B#2 sign read as sharp; a2 shares first heads with a1",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "events": 18,
+     "notes": 17,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "signs (naturals/sharps) and D#4 chord head",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "events": 16,
+     "notes": 14,
+     "rests": 2,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bass upper heads on ledger lines",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "events": 16,
+     "notes": 15,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "a9c14878161edd48b",
+   "description": "Marks bm003 s4",
+   "stage": 4,
+   "role": "marks",
+   "system": 4,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T17:39:49.111000+00:00",
+   "end": "2026-10-24T17:41:17.993000+00:00",
+   "seconds": 89,
+   "turns": 6,
+   "tool_uses": 12,
+   "zooms": 0,
+   "image_views": 6,
+   "tokens": {
+    "i": 12,
+    "o": 8596,
+    "cr": 103666,
+    "cw": 34751
+   },
+   "cost": 0.29,
+   "file": "readA/s4.txt",
+   "report": "",
+   "bars": [
+    {
+     "n": 14,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "first triplet heads shared with stem-up quarters",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "events": 14,
+     "notes": 11,
+     "rests": 3,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 16",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "events": 15,
+     "notes": 14,
+     "rests": 1,
+     "chords": 0,
+     "grace": 0,
+     "conf": "M",
+     "note": "accidental before 3rd group first head read as sharp on B4 (could be natural)",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "events": 17,
+     "notes": 15,
+     "rests": 6,
+     "chords": 4,
+     "grace": 0,
+     "conf": "M",
+     "note": "rest glyphs tall (zigzag above hooked 8th rest), read as 8th rests",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 4,
+   "conf": {
+    "H": 0,
+    "M": 4,
+    "L": 0
+   },
+   "sum_problems": 0
+  },
+  {
+   "id": "adce9a7ca50932b7c",
+   "description": "Marks bm003 s5",
+   "stage": 4,
+   "role": "marks",
+   "system": 5,
+   "reader": null,
+   "model": "sonnet",
+   "start": "2026-10-24T17:39:49.119000+00:00",
+   "end": "2026-10-24T17:40:44.816000+00:00",
+   "seconds": 56,
+   "turns": 6,
+   "tool_uses": 12,
+   "zooms": 0,
+   "image_views": 7,
+   "tokens": {
+    "i": 14,
+    "o": 5114,
+    "cr": 107400,
+    "cw": 34428
+   },
+   "cost": 0.238,
+   "file": "readA/s5.txt",
+   "report": "Marks are added to `/home/claude/omr/jobs/bm003/readA/s5.txt`. check and pitchcheck pass (pitches unchanged, 75 events), and the system is rendered.\n\n- **Beams:** 15 groups in the a2 voice; none in the other voices.\n- **Slurs:** 9 written. The a1 long slurs at bars 18 to 20 and from bar 21 into the next system are not drawn in the render.\n- **Ties:** 0.\n- **Dynamics/words:** 0 added; I read the hairpins as hairpins, not text.\n- **Unsure:** the staff b slurs render with a doubled arc, above and below.",
+   "bars": [
+    {
+     "n": 18,
+     "events": 15,
+     "notes": 16,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "two voices triplet eighths, ledger pitches",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "events": 15,
+     "notes": 16,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "accidental before D4 read as sharp",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "events": 15,
+     "notes": 14,
+     "rests": 3,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 21",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "events": 15,
+     "notes": 16,
+     "rests": 2,
+     "chords": 3,
+     "grace": 0,
+     "conf": "M",
+     "note": "bar 22",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "events": 15,
+     "notes": 16,
+     "rests": 1,
+     "chords": 2,
+     "grace": 0,
+     "conf": "M",
+     "note": "",
+     "sum_ok": true,
+     "partial": false,
+     "voices": [
+      {
+       "staff": "a",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "a",
+       "voice": 2,
+       "quarters": 3.0,
+       "ok": true
+      },
+      {
+       "staff": "b",
+       "voice": 1,
+       "quarters": 3.0,
+       "ok": true
+      }
+     ]
+    }
+   ],
+   "bars_written": 5,
+   "conf": {
+    "H": 0,
+    "M": 5,
+    "L": 0
+   },
+   "sum_problems": 0
+  }
+ ],
+ "agreement": {
+  "1": {
+   "system": 1,
+   "pairs": {
+    "AB": 0.846
+   }
+  },
+  "2": {
+   "system": 1,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "3": {
+   "system": 1,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "4": {
+   "system": 1,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "5": {
+   "system": 2,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "6": {
+   "system": 2,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "7": {
+   "system": 2,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "8": {
+   "system": 2,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "9": {
+   "system": 2,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "10": {
+   "system": 3,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "11": {
+   "system": 3,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "12": {
+   "system": 3,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "13": {
+   "system": 3,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "14": {
+   "system": 4,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "15": {
+   "system": 4,
+   "pairs": {
+    "AB": 0.929
+   }
+  },
+  "16": {
+   "system": 4,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "17": {
+   "system": 4,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "18": {
+   "system": 5,
+   "pairs": {
+    "AB": 0.833
+   }
+  },
+  "19": {
+   "system": 5,
+   "pairs": {
+    "AB": 0.882
+   }
+  },
+  "20": {
+   "system": 5,
+   "pairs": {
+    "AB": 0.941
+   }
+  },
+  "21": {
+   "system": 5,
+   "pairs": {
+    "AB": 1.0
+   }
+  },
+  "22": {
+   "system": 5,
+   "pairs": {
+    "AB": 0.882
+   }
+  }
+ },
+ "final": {
+  "source": "readA",
+  "bars": [
+   {
+    "n": 1,
+    "events": 13,
+    "notes": 11,
+    "rests": 2,
+    "chords": 0,
+    "grace": 0,
+    "conf": "H",
+    "note": "bar 2",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 1
+   },
+   {
+    "n": 2,
+    "events": 13,
+    "notes": 13,
+    "rests": 0,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "bar 3",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 1
+   },
+   {
+    "n": 3,
+    "events": 16,
+    "notes": 13,
+    "rests": 3,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "bar 4",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 1
+   },
+   {
+    "n": 4,
+    "events": 14,
+    "notes": 10,
+    "rests": 4,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 1
+   },
+   {
+    "n": 5,
+    "events": 16,
+    "notes": 13,
+    "rests": 3,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "unhesitating on rhythm (unnumbered triplet eighths); ledger pitches G3 A3 C4 checked",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 2
+   },
+   {
+    "n": 6,
+    "events": 13,
+    "notes": 13,
+    "rests": 0,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "bar 7",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 2
+   },
+   {
+    "n": 7,
+    "events": 18,
+    "notes": 13,
+    "rests": 5,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "bar 8",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 2
+   },
+   {
+    "n": 8,
+    "events": 16,
+    "notes": 10,
+    "rests": 6,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "whole-bar rest in a1; sign before E3 read as sharp",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 2
+   },
+   {
+    "n": 9,
+    "events": 16,
+    "notes": 13,
+    "rests": 3,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 2
+   },
+   {
+    "n": 10,
+    "events": 15,
+    "notes": 14,
+    "rests": 1,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "B#2 sign read as sharp; a2 shares first heads with a1",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 3
+   },
+   {
+    "n": 11,
+    "events": 18,
+    "notes": 17,
+    "rests": 1,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "signs (naturals/sharps) and D#4 chord head",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 3
+   },
+   {
+    "n": 12,
+    "events": 16,
+    "notes": 14,
+    "rests": 2,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "bass upper heads on ledger lines",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 3
+   },
+   {
+    "n": 13,
+    "events": 16,
+    "notes": 15,
+    "rests": 1,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 3
+   },
+   {
+    "n": 14,
+    "events": 15,
+    "notes": 14,
+    "rests": 1,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "first triplet heads shared with stem-up quarters",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 4
+   },
+   {
+    "n": 15,
+    "events": 14,
+    "notes": 11,
+    "rests": 3,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "bar 16",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 4
+   },
+   {
+    "n": 16,
+    "events": 15,
+    "notes": 14,
+    "rests": 1,
+    "chords": 0,
+    "grace": 0,
+    "conf": "M",
+    "note": "accidental before 3rd group first head read as sharp on B4 (could be natural)",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 4
+   },
+   {
+    "n": 17,
+    "events": 17,
+    "notes": 15,
+    "rests": 6,
+    "chords": 4,
+    "grace": 0,
+    "conf": "M",
+    "note": "rest glyphs tall (zigzag above hooked 8th rest), read as 8th rests",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 4
+   },
+   {
+    "n": 18,
+    "events": 15,
+    "notes": 16,
+    "rests": 2,
+    "chords": 3,
+    "grace": 0,
+    "conf": "M",
+    "note": "two voices triplet eighths, ledger pitches",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 5
+   },
+   {
+    "n": 19,
+    "events": 15,
+    "notes": 16,
+    "rests": 1,
+    "chords": 2,
+    "grace": 0,
+    "conf": "M",
+    "note": "accidental before D4 read as sharp",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 5
+   },
+   {
+    "n": 20,
+    "events": 15,
+    "notes": 14,
+    "rests": 3,
+    "chords": 2,
+    "grace": 0,
+    "conf": "M",
+    "note": "bar 21",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 5
+   },
+   {
+    "n": 21,
+    "events": 15,
+    "notes": 16,
+    "rests": 2,
+    "chords": 3,
+    "grace": 0,
+    "conf": "M",
+    "note": "bar 22",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 5
+   },
+   {
+    "n": 22,
+    "events": 15,
+    "notes": 16,
+    "rests": 1,
+    "chords": 2,
+    "grace": 0,
+    "conf": "M",
+    "note": "",
+    "sum_ok": true,
+    "partial": false,
+    "voices": [
+     {
+      "staff": "a",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "a",
+      "voice": 2,
+      "quarters": 3.0,
+      "ok": true
+     },
+     {
+      "staff": "b",
+      "voice": 1,
+      "quarters": 3.0,
+      "ok": true
+     }
+    ],
+    "system": 5
+   }
+  ]
+ },
+ "totals": {
+  "agents": 21,
+  "seconds": 1610,
+  "cost": 6.42,
+  "output_tokens": 160454,
+  "zooms": 15
+ },
+ "score": {
+  "reference": "dataset kern (btrkeks/polish-scores)",
+  "notes": {
+   "notes_ref": 299,
+   "notes_pred": 301,
+   "pitch_correct": 0.9933,
+   "exact": 0.9933,
+   "pitch_errors": 2,
+   "accidental_errors": 0,
+   "duration_errors": 0,
+   "missing": 0,
+   "extra": 2,
+   "cross_staff": 0,
+   "bars_ref": 22,
+   "bars_pred": 22,
+   "bar_length_errors": 0
+  },
+  "text": {
+   "raw": {
+    "CER": 0.0261,
+    "SER": 0.0329,
+    "LER": 0.1623
+   },
+   "normalised": {
+    "CER": 0.0155,
+    "SER": 0.0157,
+    "LER": 0.0489
+   }
+  },
+  "marks": {
+   "slur": {
+    "ref": 69,
+    "pred": 69,
+    "correct": 54,
+    "precision": 0.783,
+    "recall": 0.783,
+    "f1": 0.783
+   },
+   "tie": {
+    "ref": 15,
+    "pred": 12,
+    "correct": 12,
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.889
+   },
+   "beam": {
+    "ref": 131,
+    "pred": 130,
+    "correct": 130,
+    "precision": 1.0,
+    "recall": 0.992,
+    "f1": 0.996
+   }
+  },
+  "error_kinds": {
+   "pitch": 2,
+   "extra": 2
+  },
+  "per_bar": {
+   "3": {
+    "mark:slur": 1
+   },
+   "5": {
+    "mark:slur": 4
+   },
+   "7": {
+    "mark:slur": 1
+   },
+   "9": {
+    "mark:slur": 3
+   },
+   "10": {
+    "pitch": 1,
+    "mark:slur": 1
+   },
+   "11": {
+    "mark:slur": 1
+   },
+   "12": {
+    "mark:slur": 2,
+    "mark:tie": 1
+   },
+   "13": {
+    "mark:tie": 2,
+    "mark:slur": 2
+   },
+   "14": {
+    "mark:slur": 2
+   },
+   "17": {
+    "extra": 2,
+    "mark:slur": 4,
+    "mark:beam": 1
+   },
+   "18": {
+    "mark:slur": 5
+   },
+   "20": {
+    "pitch": 1,
+    "mark:slur": 1
+   },
+   "21": {
+    "mark:slur": 3
+   }
+  },
+  "examples": [
+   [
+    "10",
+    "1",
+    "pitch -2 steps",
+    "B4",
+    "G#4"
+   ],
+   [
+    "17",
+    "1",
+    "extra",
+    "A4",
+    "1"
+   ],
+   [
+    "17",
+    "1",
+    "extra",
+    "C#5",
+    "1"
+   ],
+   [
+    "20",
+    "1",
+    "pitch +1 steps",
+    "C#4",
+    "D4"
+   ]
+  ]
+ }
+}

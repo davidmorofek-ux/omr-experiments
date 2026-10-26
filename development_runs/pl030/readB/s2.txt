@@ -1,0 +1,45 @@
+key 0
+meter 3/8
+bar 10
+  a: 8:=G4
+  b: 8r
+// b10 conf=H pickup
+bar 11
+  a1: 4:=F4 16:=E4 16:=B-4
+  a2: 8r 8:=B-3+=C#4 8:=B3+=C4
+  b: 8r 8:=G3 8:=G3
+// b11 conf=M accidentals on chord 1 (flat B3, sharp C4) and chord pitches B3/C4
+bar 12
+  a1: 8.:=B-4 16:=A4 16:=F4 16:=D4
+  a2: 8:=C#4+=G3 16:=D4+=A#3 16r 8r
+  b: 8:=F3 16:=F2 16r 8r
+// b12 conf=L chord pitches and signs unclear, lower voice 8+16 assumed to fit sum
+bar 13
+  a: 4:=C4 16:=B3 16:=F4
+  b1: 8r 8:=F#3+=G3 8:=F3+=G3
+  b2: 8r 8:=D3 8:=D3
+// b13 conf=M
+bar 14
+  a: 8.:=F4 16:=E4 16:=C4 16:=A3
+  b1: 8:=G3 16:=A3+=E3 16r 8r
+  b2: 8:=D3+=C3 16:=C2 16r 8r
+// b14 conf=L bass accidentals hidden by arpeggio sign, not read
+bar 15
+  a: 8:=E4 8:=D#4+=A3 8:=G4+=Dn4+=G3
+  b: 8r 8:=B2 8:=B-2
+// b15 conf=M
+bar 16
+  a: 8:=C#4+=G3 8:=Fn4+=Cn4+=Fn3 8:=E4+=C4+=E3
+  b: 8:=A2 8:=A-2 8:=G2
+// b16 conf=M
+bar 17
+  a1: 8.:=D4+=C4 16:=E4 16:=F4 16:=G4
+  a2: 4r 8:=B3
+  b1: 8.:=D3 16:=E3 16:=F3 16:=G3
+  b2: 16:=F#2 16:=A2 8:=G2 8:=G1
+// b17 conf=M cross staff stems; B3 flagged eighth
+bar 18
+  a: 8:=G4+=B3 8:=C4 8:=G4
+  b1: 8:=F3 8:=E3 8r
+  b2: 8:=C2 8:=C3 8r
+// b18 conf=M

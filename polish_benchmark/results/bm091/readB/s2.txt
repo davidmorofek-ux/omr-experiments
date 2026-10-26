@@ -1,0 +1,23 @@
+key 3-
+meter 3/4
+clef b F4 @6
+bar 4
+  a: qq32:=B-5 qq32:=C6 qq32:=D6 8.:=C6 16:=Bn5 2:=B5
+  b: 8:=D4 8:=D4+=G4+=A4 2:=D4+=G4+=A4
+// b4 conf=M graces and chord pitches in staff b uncertain
+bar 5
+  a: 4:=A5 4:=G5 4r
+  b: 4:=Bn3+=D4+=F4+=A4 4:=C4+=E4+=G4 4r
+// b5 conf=M chord 1 four heads, natural on B3
+bar 6
+  a: qq8:=G4 8.:=G5 16:=Fn5 4:=E-5 4r
+  b: 4:=G3+=C4+=En4 4:=A3+=C4 4r
+// b6 conf=M
+bar 7
+  a: 16:=E5 16:=D5 16:=F5 16:=E5 16:=D5 16:=F5 16:=A5 16:=G5 qq8:=G5 16:=F5 16:=E5 qq8:=E5 16:=D5 16:=C5
+  b: 2:=F3+=A3+=D4 4r
+// b7 conf=M
+bar 8
+  a: 4:=Bn4+=D5+=G5 4:=Bn3+=D4+=G4 4r
+  b: qq8:=Fn3 4:=G3 4:=G2 4r
+// b8 conf=M

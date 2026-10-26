@@ -1,0 +1,194 @@
+{
+ "key": "2#",
+ "meter": "3/8",
+ "meter_printed": true,
+ "tuplets": "none",
+ "notes": "Allegro vivace, ff at start. Piano grand staff, 2 sharps (F C, D major; zoom-verified by orchestrator, bass chords are D-F#-A). S1 has grace notes (acciaccature) in treble and whole-bar rests in bass; S2 to S4 have grace-note figures. Time signature printed only in S1. Bar x approximate (converted from strip ticks).",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": "Piano"
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2#",
+   "barlines": [
+    {
+     "x": 716,
+     "kind": "single"
+    },
+    {
+     "x": 890,
+     "kind": "single"
+    },
+    {
+     "x": 1061,
+     "kind": "single"
+    },
+    {
+     "x": 1230,
+     "kind": "single"
+    },
+    {
+     "x": 1452,
+     "kind": "single"
+    },
+    {
+     "x": 1668,
+     "kind": "single"
+    },
+    {
+     "x": 1886,
+     "kind": "single"
+    },
+    {
+     "x": 2106,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "key sharps counted 4 (F C G D)"
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2#",
+   "barlines": [
+    {
+     "x": 646,
+     "kind": "single"
+    },
+    {
+     "x": 921,
+     "kind": "single"
+    },
+    {
+     "x": 1201,
+     "kind": "single"
+    },
+    {
+     "x": 1499,
+     "kind": "single"
+    },
+    {
+     "x": 1843,
+     "kind": "single"
+    },
+    {
+     "x": 2108,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2#",
+   "barlines": [
+    {
+     "x": 645,
+     "kind": "single"
+    },
+    {
+     "x": 970,
+     "kind": "single"
+    },
+    {
+     "x": 1259,
+     "kind": "single"
+    },
+    {
+     "x": 1549,
+     "kind": "single"
+    },
+    {
+     "x": 1833,
+     "kind": "single"
+    },
+    {
+     "x": 2109,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2#",
+   "barlines": [
+    {
+     "x": 598,
+     "kind": "single"
+    },
+    {
+     "x": 885,
+     "kind": "single"
+    },
+    {
+     "x": 1172,
+     "kind": "single"
+    },
+    {
+     "x": 1385,
+     "kind": "single"
+    },
+    {
+     "x": 1789,
+     "kind": "single"
+    },
+    {
+     "x": 2110,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  }
+ ]
+}

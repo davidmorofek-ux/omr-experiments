@@ -1,0 +1,148 @@
+{
+ "reference": "dataset kern (btrkeks/polish-scores)",
+ "notes": {
+  "notes_ref": 312,
+  "notes_pred": 315,
+  "pitch_correct": 0.9936,
+  "exact": 0.9936,
+  "pitch_errors": 1,
+  "accidental_errors": 1,
+  "duration_errors": 0,
+  "missing": 0,
+  "extra": 3,
+  "cross_staff": 0,
+  "bars_ref": 27,
+  "bars_pred": 27,
+  "bar_length_errors": 0
+ },
+ "text": {
+  "raw": {
+   "CER": 0.0648,
+   "SER": 0.0437,
+   "LER": 0.1463
+  },
+  "normalised": {
+   "CER": 0.0156,
+   "SER": 0.0152,
+   "LER": 0.0625
+  }
+ },
+ "marks": {
+  "slur": {
+   "ref": 45,
+   "pred": 33,
+   "correct": 33,
+   "precision": 1.0,
+   "recall": 0.733,
+   "f1": 0.846
+  },
+  "tie": {
+   "ref": 21,
+   "pred": 16,
+   "correct": 16,
+   "precision": 1.0,
+   "recall": 0.762,
+   "f1": 0.865
+  },
+  "beam": {
+   "ref": 88,
+   "pred": 86,
+   "correct": 86,
+   "precision": 1.0,
+   "recall": 0.977,
+   "f1": 0.989
+  },
+  "grace": {
+   "ref": 4,
+   "pred": 4,
+   "correct": 4,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "error_kinds": {
+  "pitch": 1,
+  "extra": 3,
+  "accidental": 1
+ },
+ "per_bar": {
+  "1": {
+   "mark:slur": 3
+  },
+  "2": {
+   "mark:slur": 3
+  },
+  "3": {
+   "mark:slur": 3
+  },
+  "4": {
+   "mark:slur": 3
+  },
+  "5": {
+   "mark:tie": 1
+  },
+  "6": {
+   "mark:tie": 2
+  },
+  "7": {
+   "mark:tie": 2
+  },
+  "14": {
+   "pitch": 1,
+   "extra": 1
+  },
+  "15": {
+   "mark:beam": 1
+  },
+  "18": {
+   "extra": 1
+  },
+  "21": {
+   "accidental": 1
+  },
+  "22": {
+   "mark:beam": 1
+  },
+  "27": {
+   "extra": 1
+  }
+ },
+ "examples": [
+  [
+   "14",
+   "1",
+   "pitch -1 steps",
+   "B-3",
+   "A-3"
+  ],
+  [
+   "14",
+   "1",
+   "extra",
+   "C4",
+   "1/2"
+  ],
+  [
+   "18",
+   "1",
+   "extra",
+   "D4",
+   "1/2"
+  ],
+  [
+   "21",
+   "1",
+   "accidental",
+   "C4",
+   "C#4"
+  ],
+  [
+   "27",
+   "1",
+   "extra",
+   "E4",
+   "3/2"
+  ]
+ ]
+}

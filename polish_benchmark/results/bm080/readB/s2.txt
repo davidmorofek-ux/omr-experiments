@@ -1,0 +1,18 @@
+key 5#
+meter 4/4
+bar 4
+  a1: 4r 4:=B4+=B3 4:=An4+=An3 4:=Gn4+=Gn3
+  a2: 8:=B4] 8r 2.:=E4
+  b: 16r 16:=E4 16:=B3 16:=Gn3 16:=C3 16:=E3 16:=B2 16:=Gn2 16:=C2 16:=E3 16:=B2 16:=G2 16:=C2 16:=E3 16:=B2 16:=G2
+// b4 conf=M two voices in a; voice1 beat1 rest implied; dot-dash before B4 ignored
+bar 5
+  a1: 4:=F4+=F3 4r 4r 16r 16:=F4 16:=F5 16:=F5
+  a2: 2r 2:=F4+=B3+=F3
+  b1: 16:=Dn2 16:=E#2 16:=F2 16:=G#2 16:=D2+=An2 16:=A#2 16:=B2 16:=C3 16:=Dn3 16:=D3 16:=F3 16:=B3 8:=Dn4 8r
+  b2: 4:=D2[ 8:=D2] 8r 2r
+// b5 conf=M two voices in b; D2 shared; E#2 sign read as sharp; implied rests in b2
+bar 6
+  a1: 8:=F6 8r 4r 6:=F4+=F3 6:=G#4+=G#3 6:=A#4+=A#3
+  a2: 2:=F4+=B3+=F3 2:=B3
+  b: 16r 16:=Dn4 16:=B3 16:=F3 16:=Dn3 16:=D3 16:=B2 16:=F2 16:=Dn2 16:=B2 16:=Gn2 16:=F2 16:=D2 16:=B2 16:=G2 16:=F2
+// b6 conf=M a2 beats3-4 B3 hollow alone; triplet 6 quarters

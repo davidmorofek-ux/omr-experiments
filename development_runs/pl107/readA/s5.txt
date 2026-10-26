@@ -1,0 +1,27 @@
+key 4#
+meter 2/4
+bar 26
+  a: 8:=F4')L 8:=C4' (8:=En4 16:=D4 16:=C4J
+  b: (16:=B2]L 16:=A#2 16:=B2 16:=G2J 8:=A2')L 8:=F2'J
+ // b26 conf=M accidental before E4 read as natural
+bar 27
+  a: 16:=D4')L 16:=B3' 16:=D4' 16:=G4'J 16:=F4'L 16:=C4' 16:=D4' 16:=E4'J
+  b: 8:=B2' (4:=B3 8:=A#3
+ // b27 conf=M
+bar 28
+  a: 16:=D4'L 16:=B3' 16:=D4' 16:=G4'J 16:=F4'L 16:=C4' 16:=D4' 16:=E4'J
+  b: 8:=B3)' (4:=B2 8:=A#2
+ // b28 conf=H
+bar 29
+  a: 16:=D4'L 16:=B3' 16:=D4' 16:=C4'J 8r (16:=E4L 16:=F4J
+  b1: <f> 16:=B3'L 16:=A3' 16:=G3' 16:=F3'J
+  b2: <cresc.> 8:=B2)'L 8:=C3' 8:=D3 8:=B2J
+ // b29 conf=L unresolved-sum b1: four 16ths only on beat 2, nothing printed for beat 1
+bar 30
+  a: 8:=G4mL 16:=F4 16:=E4)J (8:=A#4mL 16:=G4 16:=F4J
+  b: 8:=E3L 8:=B3'J (4:=E4
+ // b30 conf=M E3 also has a down stem with flag, read as one voice
+bar 31
+  a: 8:=B4)L 8:=F4' (8:=An4L 16:=G4 16:=F4J
+  b: 16:=E4L 16:=D4 16:=E4 16:=C4J 8:=D4')L 8:=B3'J
+ // b31 conf=M ledger pitches, natural before A4

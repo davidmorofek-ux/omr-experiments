@@ -1,0 +1,29 @@
+key 6-
+meter 3/4
+bar 7
+  a: 4:=E5+=E6 (4:=D5+=D6 4:=E5+=E6
+  b1: 4:=B2 (8:=B4L 8:=G4 8:=F4 8:=E4J
+  b2: 4r 2:=B3[
+// b7 conf=M bass clef; B3 half tied to bar 8
+bar 8
+  a: 4:=F5+=F6 4:=A5+=A6 4:=G5+=G6
+  b: 4:=B3]+=D4) (8:=B3L 8:=G3J 4:=B2)
+// b8 conf=M
+bar 9
+  a: 2:=F5+=F6) (8:=Cn5L 8:=E5J
+  b: <"molto-espress."> 4:=An2 4:=F3+=Cn4 4:=F3+=C4
+// b9 conf=M
+bar 10
+  a: 8:=D5L 8:=F4 8:=B4 8:=D5) (8:=D5 8:=D6J
+  b: 4:=B2 4:=F3+=D4 4:=F3+=D4
+// b10 conf=M six eighths single beam
+bar 11
+  a1: (2:=C6+=E6 4:=B5)
+  a2: 2.:=E5[
+  b: 4:=Gn2 4:=E3+=D4 4:=E3+=D4
+// b11 conf=L upper chord C6+E6 half with dot printed near F6 (sum would be 4 beats, kept undotted)
+bar 12
+  a1: 8:=B5+=E6L (8:=A5 8:=Gn5 8:=B5 8:=A5 8:=E5J)
+  a2: 8:=E5]+=B5+=E6 8r 4r 4r
+  b: 4:=A2 4:=E3+=A3+=C4 4:=E3+=A3+=C4
+// b12 conf=L E6 and B5 heads share stem-down with E5

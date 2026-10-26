@@ -1,0 +1,14 @@
+key 0
+meter 3/4
+bar 9
+  a: 8:=G4+=B4 16:=B4 16:=C5 8:=A4 16:=A4 16:=B4 4:=G4
+  b: 8:=G3 8:=G3+=B3 8:=D3+=F#3+=C4 8:=D3+=F#3+=C4 4:=G3+=B3
+// b9 conf=M two stacked accidentals left of beat-2 chord (read as sharp on F3; lower one unclear); dot under A4 ignored
+bar 10
+  a: 4:=C6 16:=C6 16:=G5 16:=A5 16:=B5 16:=C6 16:=D6 16:=E6 16:=C6
+  b: 8:=C3 8:=G3 8:=C4+=E4 8:=G3 8:=C4+=E4 8:=G3
+// b10 conf=M 8va applied
+bar 11
+  a: 8.:=B5 16:=D6 8.:=F6 16:=G5 16:=F#5 16:=G5 16:=A5 16:=B5
+  b: 8:=G2 8:=G3 8:=D4+=F4 8:=G3 8:=D4+=F4 8:=G3
+// b11 conf=M 8va applied; chord D4+F4 on ledgers

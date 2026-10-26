@@ -1,0 +1,7 @@
+{"key":"2#","meter":"4/4","meter_printed":true,"tuplets":"Many irregular groups with printed numbers: 7 (S1,S2,S3,S4 treble), 3 (S1,S2,S4 treble; S3 treble under 3), 5 (S2 treble, S3 treble and bass), 8 (S3 treble); fast cadenza-like runs","notes":"Piano, Adagio come un Recitativo, dolente, p, riten., a tempo (S4), cresc. molto, accelerando (S3), fermata in S3 bar 2 treble. First bar of S1 begins after C; the bar before the first bar line in S1 is a short pickup-like bar. Bar lines at system right ends are faint but visible.","grouping_note":"",
+"systems":[
+{"system":1,"x0":null,"staves":[{"clef":"G2","name":"Piano"},{"clef":"F4","name":""}],"key":"2#","barlines":[{"x":545,"kind":"single"},{"x":1762,"kind":"single"}],"continues":false,"multirest":[],"doubt":"right end line at 1762 is faint"},
+{"system":2,"x0":null,"staves":[{"clef":"G2","name":""},{"clef":"F4","name":""}],"key":"2#","barlines":[{"x":778,"kind":"single"},{"x":1765,"kind":"single"}],"continues":false,"multirest":[],"doubt":"bass stem near x=398 is not a bar line"},
+{"system":3,"x0":null,"staves":[{"clef":"G2","name":""},{"clef":"F4","name":""}],"key":"2#","barlines":[{"x":1017,"kind":"single"},{"x":1770,"kind":"single"}],"continues":false,"multirest":[],"doubt":""},
+{"system":4,"x0":null,"staves":[{"clef":"G2","name":""},{"clef":"F4","name":""}],"key":"2#","barlines":[{"x":835,"kind":"single"},{"x":1773,"kind":"single"}],"continues":false,"multirest":[],"doubt":""}
+]}

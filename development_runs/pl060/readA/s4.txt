@@ -1,0 +1,22 @@
+key 5-
+meter 3/4
+bar 19
+  a: 4:=C#5+=C#6 (4:=Dn5+=Dn6 4:=En5+=En6
+  b: (8:=Gn2L 8:=C#3 8:=En3 8:=An3 8:=C#4 8:=A3J
+// b19 conf=H
+bar 20
+  a: 4:=An4+=An5) (q16:=C#5+=C#6 4:=Bn4+=Bn5 4:=A4+=A5)
+  b: 4:=En4) 4:=C#4+=Gn3 4:=C4+=G3
+// b20 conf=M grace chord; bass first head single E4
+bar 21
+  a: 2.:=En5[+=An5[+=En6[
+  b: (8:=F#2L 8:=An2 8:=Dn3 8:=F#3 8:=An3 8:=Dn4J
+// b21 conf=H
+bar 22
+  a: 8:=E5]+=A5]+=E6]L (8:=Dn6 8:=G#5 8:=Bn5 8:=An5 8:=E#5J)
+  b: 4:=F#4[) 8:=F#4] 8r 4r
+// b22 conf=M
+bar 23
+  a: <dim.> 2.:=G#5[
+  b: (8:=Dn2L 8:=Dn3 8:=F#3 8:=G#3 8:=Cn4 8:=F#4J
+// b23 conf=M bass G2 clef sign at bar end, no note after it in this system

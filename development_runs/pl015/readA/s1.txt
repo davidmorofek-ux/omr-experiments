@@ -1,0 +1,26 @@
+key 5#
+meter 2/4
+bar 1
+  a: 4:=E4+=An4+=C5+=E5 4:=A4+=C5+=E5
+  b: <p> 8:=An1 8:=E3+=An3+=C4L 8:=A3+=C4+=E4 8:=E3+=A3+=C4J
+// b1 conf=M
+bar 2
+  a: 4:=E4+=An4+=C5+=E5 4:=A4+=C5+=E5
+  b: 8:=An1 8:=E3+=An3+=C4L 8:=A3+=C4+=E4 8:=E3+=A3+=C4J
+// b2 conf=M
+bar 3
+  a: 4:=E4+=An4+=Cn5+=E5 4:=A4+=C5+=E5
+  b: 8:=An1 8:=E3+=An3+=Cn4L 8:=A3+=C4+=E4 8:=E3+=A3+=C4J
+// b3 conf=M
+bar 4
+  a: 4:=E4+=Cn5+=E5 4:=F4+=C5+=E5
+  b: 8:=An1 8:=E3+=An3+=Cn4L 8:=A3+=C4+=E4 8:=E3+=A3+=C4J
+// b4 conf=M
+bar 5
+  a: (16:=Gn4+=B4+=E5L 16:=F5 16:=Gn5 16:=A#5J) (4:=B5
+  b: <cresc.> 8:=E2 8:=E3+=B3L 8:=Gn3+=E4 8:=E3+=B3J
+// b5 conf=M
+bar 6
+  a: 16:=B5L 16:=A5 16:=B5 16:=A5J 16:=Gn5L 16:=F5 16:=G5 16:=F5J
+  b: 8:=E2 8:=E3+=B3L 8:=Gn3+=E4 8:=E3+=B3J
+// b6 conf=M

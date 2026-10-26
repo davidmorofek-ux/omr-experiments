@@ -1,0 +1,27 @@
+key 4#
+meter 2/4
+clef b F4 @40:1100
+bar 38
+  a: 8:=A#4) (16:=E5+=F5L 16:=G5 8:=E5+=F5') (16:=E5 16:=D6J
+  b: 8:=F#4 <sf> (16:=A#4+=F4L 16:=B4 8:=A4+=F4J') <pp> 8r
+ // b38 conf=M chord signs and top D6 ledger
+bar 39
+  a: 16:=C6L 16:=D5 16:=F5 16:=B5J 16:=A#5L 16:=Dn5 16:=E#5 16:=G5J
+  b: 8r 8:=F3 (4:=F4[+=G4+=B4^
+ // b39 conf=M sharp before E5 and A5
+bar 40
+  a: 8:=F5+=C5') (16:=E4+=F4L 16:=G4 8:=F4') (16:=E4 16:=D5J
+  b: 8:=A#4+=F4]') <sf> (16:=A#3+=F3L 16:=B3 8:=A3+=F3J') <pp> 8r
+ // b40 conf=M clef change mid bar
+bar 41
+  a: 16:=C5L 16:=D4 16:=F4 16:=B4J 16:=A#4L 16:=Dn4 16:=E#4 16:=G4J
+  b: 8r 8:=F2 (4:=F3[+=G3+=B3^
+ // b41 conf=M
+bar 42
+  a: 8:=F4+=C4') (16:=F4L 16:=G4 8:=F4') (16:=F4 16:=G4J
+  b: 8:=A#3+=F3]') 8r 4r
+ // b42 conf=M
+bar 43
+  a: 8:=F4L') (16:=F4 16:=G4 16:=F4 16:=G4 16:=F4 16:=G4J)
+  b: 2r
+ // b43 conf=H

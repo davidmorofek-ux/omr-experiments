@@ -1,0 +1,29 @@
+key 2-
+meter 3/4
+bar 15
+  a: (2:=F5+=A5 8:=En5L 8:=A4J
+  b: 4:=A2 4:=G4+=C#4+=A3 4:=G4+=C4+=A3
+// b15 conf=L chord heads (a: F5+A5 count/dot uncertain; b: 3 heads, middle sign C#4)
+bar 16
+  a1: 8:=D5) 8r 4r 4r
+  a2: 8:=G#4L 8:=B4 8:=A4 8:=En4 8:=Gn4 8:=F4J
+  b: 4:=D1 2:=D4[+=A3[+=F3[
+// b16 conf=M D2 lowered by 8vb to D1 (line ends at chord, chord left unlowered since tied to bar 17)
+bar 17
+  a: 8:=En4L 8:=G4 8:=F4 (8:=En5 8:=G5 8:=F5J)
+  b: 8:=D4]+=A3]+=F3] 8r 4r 4r
+// b17 conf=M
+bar 18
+  a1: <ff> 2.:=F5+=A5+=C6+=E6
+  a2: 4r 12r 12:=F4+=F3 12r 4:=D5+=D4
+  b: 8:=B2+=B1 8r 12:=En3+=En2L 12r 12:=B3+=B2J 4r
+// b18 conf=L meter 3/4 and triplet beamed octaves inferred, voices guessed
+bar 19
+  a1: 2.:=D5+=F#5+=A5+=C6
+  a2: 4r 12r 12:=A4+=A3 12r 4:=D5+=D4
+  b: 8:=D3+=D2 8r 12:=F#3+=F#2L 12r 12:=B3+=B2J 4r
+// b19 conf=L same structure as 18
+bar 20
+  a: 4r 16r (16:=Bn4L 16:=C5 16:=E5 16:=F#5 16:=G5 16:=C6 16:=E6J
+  b: 8:=E3+=E2 8r 2:=B3+=C4+=G4^
+// b20 conf=M 3 quarters printed, bar continues in next system?

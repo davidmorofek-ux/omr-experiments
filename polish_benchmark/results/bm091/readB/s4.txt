@@ -1,0 +1,14 @@
+key 3-
+meter 3/4
+bar 12
+  a: 8.:=A-3 16:=G3 2:=G3
+  b: 8:=F4+=D4+=Bn3 8:=G4 8:=F4+=D4+=B3 8:=G4 8:=F4+=D4+=B3 8:=G4
+// b12 conf=M chords read as 3 heads F4 D4 B3 (middle head uncertain)
+bar 13
+  a: qq32:=Bn2 qq32:=C3 qq32:=D3 4:=C3 *clefG2 8.r 16:=G4 16:=G#4 16:=An4 32:=B-4 32:=Bn4 32:=C5 32:=C#5
+  b: 8:=E4+=C4 8:=G3 8:=E4+=C4 8:=G3 8:=E4+=C4 8:=G3
+// b13 conf=L graces and beam counts (16th vs 32nd) inferred from the sum; low notes G3 vs F3 uncertain
+bar 14
+  a: 16:=D5 16:=E-5 16:=En5 16:=F5 16:=F#5 16:=G5 16:=A-5 16:=G5 16:=Fn5 16:=E-5 16:=D5 16:=C#5
+  b: 8:=E4+=C4 8:=G4 8:=E4+=C4 8:=G4 8:=E4+=C4 8:=G4
+// b14 conf=M head 7 of a (Ab5) and accidental on last note uncertain

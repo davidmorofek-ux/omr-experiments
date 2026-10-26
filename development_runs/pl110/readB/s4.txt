@@ -1,0 +1,23 @@
+key 6-
+meter 3/4
+clef b F4 @19
+bar 16
+  a: 8r 8:=B5+=Cn5 8:=Cn6+=G5 8:=B5+=C5 8:=A5+=C5 8:=G5+=B4
+  b: 4:=E3+=E2 2:=B3[+=C4[+=G4[
+// b16 conf=M a: 6 eighths with rest; b: quarter chord then tied half chord
+bar 17
+  a: 8:=F5+=B4 8:=E5+=G4 8:=Cn5+=G4 8:=B4+=Cn4 8:=A4+=C4 8:=G4+=B3
+  b: 8:=B3]+=C4]+=G4] 8r 4r 4:=En3+=En2
+// b17 conf=M ledger chord in b, naturals
+bar 18
+  a: 8r 8:=F4+=A3 8:=G4+=Cn4 8:=F4+=A3
+  b: 8:=F3+=F2 8r 4r *clefG2 8:=A-4+=Cn4 8:=G-4+=B3
+// b18 conf=L unresolved-sum a: only 4 eighths printed, nothing printed in last beat; b clef treble from the clef sign to bar end
+bar 19
+  a: 8:=Cn5+=En4 8:=B4+=Cn4 8:=Gn5+=B4 8:=En5+=Gn4
+  b: 4r 8:=F3+=Gn2 8:=D3+=F2 4r
+// b19 conf=L unresolved-sum a: only 4 eighths printed, gap in middle; b assumed bass again (no printed clef)
+bar 20
+  a: 8:=An5+=Cn5 8:=F5+=An4 8:=Cn6+=En5 8:=B5+=C5
+  b: 4r 8:=C-4+=En3 8:=B-3+=D3 4r
+// b20 conf=L unresolved-sum a: only 4 eighths printed; b flats on C4 and B3 redundant with key

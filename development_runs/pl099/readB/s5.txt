@@ -1,0 +1,17 @@
+key 5#
+meter 4/4
+bar 14
+  a1: 4:=E#4 4:=En4 4:=D4 4:=C4
+  a2: 12:=E#3 12:=C4 12:=B3 12:=En3 12:=C4 12:=B3 12:=D3 12:=A3 12:=F3 12:=C3 12:=A3 12:=E3
+  b: 12:=F1 12:=F2 12:=C2 12:=F1 12:=F2 12:=C2 12:=F1 12:=F2 12:=D2 12:=F1 12:=F2 12:=E2
+// b14 conf=M triplet eighths inferred, ledger pitches low
+bar 15
+  a1: 4:=B2+=E3+=B3 4r *clefG2 4r 16r 16:=B3 16:=B4 16:=B4
+  a2: 2r 2:=B2[+=E3[+=B3[
+  b: 16:=Gn1 16:=B1 16:=C2 16:=D2 16:=E2 16:=D2 16:=E2 16:=F2 16:=Gn2 16:=G2 16:=B2 16:=E3 8:=Gn3 8r
+// b15 conf=M chord ties and 16th rest inferred
+bar 16
+  a1: 8:=C6 8r 4r *clefF4 6:=B3 6:=Cn4 6:=En4
+  a2: 2:=B2]+=E3]+=B3] 6:=B2+=E3 6:=Cn3 6:=Dn3
+  b: 16r 16:=Gn3 16:=E3 16:=B2 16:=Gn2 16:=G2 16:=E2 16:=B1 16:=Gn1 16:=E2 16:=Cn2 16:=B1 16:=G1 16:=E2 16:=C2 16:=B1
+// b16 conf=M

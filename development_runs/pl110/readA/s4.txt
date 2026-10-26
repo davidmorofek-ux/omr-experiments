@@ -1,0 +1,22 @@
+key 6-
+meter 3/4
+bar 16
+  a: 8r (8:=Cn5+=B5L 8:=G5+=Cn6) 8:=C5+=B5' 8:=C5+=A5' 8:=B4+=G5'J
+  b: 4:=E2+=E3 2:=B3[+=C4[+=G4[
+// b16 conf=M naturals printed on C heads (key sheet shows 5 flats, page says 6-); chord pitches checked by ledger count
+bar 17
+  a: 8:=B4+=F5L 8:=G4+=E5 8:=G4+=Cn5 8:=Cn4+=B4 8:=C4+=A4 8:=B3+=G4J
+  b: 8:=B3]+=C4]+=G4] 8r 4r 4:=En2+=En3
+// b17 conf=M
+bar 18
+  a: 8r (8:=A3+=F4L 8:=Cn4+=G4 8:=A3+=F4J) 4r
+  b: <dim.> 8:=F2+=F3 8r 4r *clefG2 (8:=Cn4+=A-4L 8:=B3+=G-4J)
+// b18 conf=M lower staff treble from clef sign
+bar 19
+  a: (8:=En4+=Cn5L 8:=Cn4+=B4J) 4r (8:=B4+=Gn5L 8:=Gn4+=En5J
+  b: 4r (8:=En4+=D5L 8:=D4+=B4J) 4r
+// b19 conf=M lower staff treble
+bar 20
+  a: 8:=Cn5+=An5L 8:=An4+=F5J) 4r (8:=En5+=Cn6L 8:=C5+=B5J
+  b: 4r (8:=Cn5+=A-5L 8:=B4+=G-5J) 4r
+// b20 conf=M lower staff treble

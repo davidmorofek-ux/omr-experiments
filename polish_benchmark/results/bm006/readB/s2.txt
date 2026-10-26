@@ -1,0 +1,30 @@
+key 4#
+meter 2/4
+bar 8
+  a: 16:=G6 16:=E5 16:=G5 16:=B5 16:=E6 16:=E5 16:=G5 16:=B5
+  b: 8:=B4 8:=G4 8:=E4 8:=Dn4
+// b8 conf=M bars hold 8 sixteenths (2/4) not 16; printed glyphs sum to 2/4; 8va applied in a
+bar 9
+  a: 8:=E6 16:=C7 16:=C6 16:=C7 16:=C6 16:=B6 16:=B5
+  b: 4:=C4 8:=D4 8:=E#4
+// b9 conf=M sign before last b head read as sharp
+bar 10
+  a: 16:=A6 16:=A5 16:=G6 16:=G5 16:=F6 16:=F5 16:=F6 16:=F5
+  b: 8:=F4 8:=G4 8:=A4 8:=C4
+// b10 conf=M
+bar 11
+  a: 16:=G6 16:=G5 16:=F#6 16:=F#5 16:=E6 16:=E5 16:=D6 16:=D5
+  b: 4:=C4 4:=B#3
+// b11 conf=L signs before F heads and B3 head unclear
+bar 12
+  a: 16:=F6 16:=F5 16:=E6 16:=E5 16:=D6 16:=D5 16:=C6 16:=C5
+  b: 4:=Bn3 4:=E4
+// b12 conf=M
+bar 13
+  a: 16:=B5 16:=B4 16:=C6 16:=C5 16:=D6 16:=D5 16:=E6 16:=E5
+  b: 8:=E4 8:=D4 8:=B4 8:=G4
+// b13 conf=M
+bar 14
+  a: 16:=E#6 16:=E#5 16:=F6 16:=F5 16:=G6 16:=G5 16:=A#6 16:=A#5
+  b: 8:=F4 8:=E#4 8:=En4 8:=C4
+// b14 conf=L accidental signs ambiguous sharp vs natural

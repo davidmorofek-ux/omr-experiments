@@ -1,0 +1,41 @@
+key 0
+meter 3/8
+bar 1
+  a: 8:=G3
+  b: 8r
+// b1 conf=M pickup eighth; a head hangs below 2nd ledger (G3 vs F3)
+bar 2
+  a: 8:=E3+=F3+=A3+=E4 8:=D3+=F3+=A3+=D4
+  b: 8:=C3 8:=B2
+// b2 conf=L dense chord clusters, inner heads uncertain
+bar 3
+  a: 8:=F3+=C4+=F4 8:=E3+=C4+=E4 8:=A3+=C4+=A4
+  b: 8:=A2 8:=G2 8:=F2
+// b3 conf=M
+bar 4
+  a1: 4:=G4 8:=F4
+  a2: 16:=C4 16:=G3 16:=G#3 16:=A3 16:=A#3 16:=B3
+  b: 4:=E2 8:=D2
+// b4 conf=M
+bar 5
+  a: 8:=B3+=F4 8:=C4+=E4 8:=G#3+=D4+=E4
+  b: 8:=C2 8:=C3 8:=B2
+// b5 conf=M
+bar 6
+  a: 8:=C4+=E4+=C5 8:=B3+=E4+=B4 8:=C4+=E4+=C5
+  b: 8:=A2 8:=G#2 8:=A2
+// b6 conf=M
+bar 7
+  a: 8:=E-3+=C4+=E-4 8:=D3+=C4+=D4 8:=G3+=C4+=G4
+  b: 8:=Gn2 8:=F#2 8:=E2
+// b7 conf=M
+bar 8
+  a: 4.r
+  b1: 8.:=A2+=A3 16:=B2+=B3 16:=C3+=C4 16:=D3+=D4
+  b2: 8:=E-2+=G3 8:=D2 8:=F#3
+// b8 conf=L staff a shows no rest; voice 2 uncertain
+bar 9
+  a: 4r
+  b1: 8:=C3+=F#3+=D4 8:=B2+=G3
+  b2: 8:=G1 8:=G2
+// b9 conf=L staff a empty; lower voice uncertain

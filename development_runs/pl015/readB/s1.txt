@@ -1,0 +1,26 @@
+key 5#
+meter 2/4
+bar 1
+  a: 4:=E4+=An4+=C5+=E5 4:=A4+=C5+=E5
+  b: 8:=An1 8:=E3+=An3+=C4 8:=An3+=C4+=E4 8:=E3+=An3+=C4
+// b1 conf=M naturals on A, bass low note A1 with 3 ledger lines
+bar 2
+  a: 4:=E4+=An4+=C5+=E5 4:=A4+=C5+=E5
+  b: 8:=An1 8:=E3+=An3+=C4 8:=An3+=C4+=E4 8:=E3+=An3+=C4
+// b2 conf=M
+bar 3
+  a: 4:=E4+=An4+=Cn5+=E5 4:=A4+=C5+=E5
+  b: 8:=An1 8:=E3+=An3+=Cn4 8:=An3+=C4+=E4 8:=E3+=An3+=C4
+// b3 conf=M
+bar 4
+  a: 4:=E4+=Cn5+=E5 4:=F4+=C5+=E5
+  b: 8:=An1 8:=E3+=An3+=Cn4 8:=An3+=C4+=E4 8:=E3+=An3+=C4
+// b4 conf=L first chord lowest head E4 vs second F4, accidentals
+bar 5
+  a: 16:=Gn4+=B4+=E5 16:=F5 16:=G-5 16:=A#5 4:=B5
+  b: 8:=E2 8:=E3+=B3 8:=Gn3+=E4 8:=E3+=B3
+// b5 conf=M last treble note B5 vs C6
+bar 6
+  a: 16:=B5 16:=A5 16:=B5 16:=A5 16:=Gn5 16:=F5 16:=G5 16:=F5
+  b: 8:=E2 8:=E3+=B3 8:=Gn3+=E4 8:=E3+=B3
+// b6 conf=M

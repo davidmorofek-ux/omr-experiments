@@ -1,0 +1,187 @@
+{
+ "key": "0",
+ "meter": "4/4",
+ "meter_printed": false,
+ "tuplets": "S1 treble bars 1,2,3 printed 3 over groups of three (16ths/8ths); S1 bass bar 1 printed 3 over three 8ths",
+ "notes": "Piano. No time signature printed (4/4 inferred). S1-S3 no key signature (accidentals inline). Key change to 5 sharps (F C G D A) after double bar at x722 in S4, S5 starts with 5#. Clef changes: S1 bass staff to treble then back to bass in bar 1; S1 treble bar 3 to bass clef near end; S2 treble staff starts with bass clef then treble mid-bar 1; S2 bass staff treble clef in bar 3 then back to bass. Arpeggio signs, pedal marks, 8va lines. Tempo words: mezza voce, poco espress., una corda, cresc. un poco. Right-end vertical line present on every system, counted as single bar line (doubt).",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 856,
+     "kind": "single"
+    },
+    {
+     "x": 1506,
+     "kind": "single"
+    },
+    {
+     "x": 2227,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "right-end line not detected by script but visible in zoom"
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "F4",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 736,
+     "kind": "single"
+    },
+    {
+     "x": 1268,
+     "kind": "single"
+    },
+    {
+     "x": 1710,
+     "kind": "single"
+    },
+    {
+     "x": 2230,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "top staff starts bass clef, changes to treble in bar 1"
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 898,
+     "kind": "single"
+    },
+    {
+     "x": 1544,
+     "kind": "single"
+    },
+    {
+     "x": 2212,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "right-end line not detected by script"
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 722,
+     "kind": "double"
+    },
+    {
+     "x": 1308,
+     "kind": "single"
+    },
+    {
+     "x": 1800,
+     "kind": "single"
+    },
+    {
+     "x": 2215,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "key changes to 5# after double bar at 722; right-end line not detected by script"
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 709,
+     "kind": "single"
+    },
+    {
+     "x": 1047,
+     "kind": "single"
+    },
+    {
+     "x": 1434,
+     "kind": "single"
+    },
+    {
+     "x": 1830,
+     "kind": "single"
+    },
+    {
+     "x": 2213,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  }
+ ],
+ "title": "Polish-scores page 25 (development)"
+}

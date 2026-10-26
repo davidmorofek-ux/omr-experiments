@@ -1,0 +1,14 @@
+key 0
+meter 3/4
+bar 9
+  a: 8:=B4+=G4L (16:=B4 16:=C5J) 8:=A4L (16:=A4 16:=B4J) 4:=G4
+  b: 8:=G3L 8:=G3+=B3J 8:=D3+=F#3+=C4L 8:=D3+=F#3+=C4J 4:=G3+=B3
+// b9 conf=M
+bar 10
+  a: (4:=C6 16:=C6L) (16:=G5 16:=A5 16:=B5J 16:=C6L 16:=D6 16:=E6 16:=C6J
+  b: <p> <"dolce."> 8:=C3L 8:=G3J 8:=E4+=C4L 8:=G3 8:=E4+=C4 8:=G3J
+// b10 conf=M
+bar 11
+  a: 8.:=B5L) 16:=D6J 8.:=F6L 16:=G5J (16:=F#5L 16:=G5 16:=A5 16:=B5J)
+  b: 8:=G2L 8:=G3J 8:=D4+=F4L 8:=G3 8:=D4+=F4 8:=G3J
+// b11 conf=M top head of chord D4+F4 smudged

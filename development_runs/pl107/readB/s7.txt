@@ -1,0 +1,27 @@
+key 4#
+meter 2/4
+clef b F4 @40:1140
+bar 38
+  a: 8:=A#4 16:=E5+=F5 16:=G5 8:=E5+=F5 16:=E5 16:=D6
+  b: 8:=F4 16:=A#4+=F4 16:=B4 8:=A4+=F4 8r
+// b38 conf=M chord pitches and accidentals; pickup sign sharp on a and b
+bar 39
+  a: 16:=C6 16:=D5 16:=F5 16:=B5 16:=A#5 16:=Dn5 16:=E#5 16:=G5
+  b: 8r 8:=F3 4:=F4+=G4+=B4
+// b39 conf=M accidentals on second group uncertain (sharp/natural), ledger notes C6 B5
+bar 40
+  a: 8:=F5+=C5 16:=E4+=F4 16:=G4 8:=F4 16:=E4 16:=D5
+  b: 8:=A#4+=F4 16:=F3+=A3 16:=B3 8:=F3+=A3 8r
+// b40 conf=M clef change inside bar; accidental before chords guessed
+bar 41
+  a: 16:=C5 16:=D4 16:=F4 16:=B4 16:=A#4 16:=Dn4 16:=E#4 16:=G4
+  b: 8r 8:=F2 4:=F3+=G3+=B3
+// b41 conf=M accidentals in a group 2 uncertain
+bar 42
+  a: 8:=C4+=F4 16:=F4 16:=G4 8:=F4 16:=F4 16:=G4
+  b: 8:=A#3+=F3 8r 4r
+// b42 conf=M accidentals on b chord uncertain
+bar 43
+  a: 8:=F4 16:=F4 16:=G4 16:=F4 16:=G4 16:=F4 16:=G4
+  b: 2r
+// b43 conf=H

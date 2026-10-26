@@ -1,0 +1,267 @@
+{
+ "key": "3#",
+ "meter": "6/8",
+ "meter_printed": false,
+ "tuplets": "none seen",
+ "notes": "Piano, no time signature printed (inferred 6/8). Key 3 sharps F C G. Last system ends with double bar then new key signature of 6 flats (with naturals) for next page. Mid-system clef changes: S4 bass staff to treble (bar 2) and back to bass (bar 3); S5 treble staff to bass in bar 3 then treble again; S5 bass staff ends with treble clef; S6 bass staff starts in treble, bass from bar 2; S6 has 8va line over bars 2-3. Tempo words: dolce, p, poco riten., a tempo, cresc., dimin., veloce e cresc., riten.",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "3#",
+   "barlines": [
+    {
+     "x": 507,
+     "kind": "single"
+    },
+    {
+     "x": 796,
+     "kind": "single"
+    },
+    {
+     "x": 1071,
+     "kind": "single"
+    },
+    {
+     "x": 1358,
+     "kind": "single"
+    },
+    {
+     "x": 1655,
+     "kind": "single"
+    },
+    {
+     "x": 2000,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "3#",
+   "barlines": [
+    {
+     "x": 480,
+     "kind": "single"
+    },
+    {
+     "x": 769,
+     "kind": "single"
+    },
+    {
+     "x": 1013,
+     "kind": "single"
+    },
+    {
+     "x": 1258,
+     "kind": "single"
+    },
+    {
+     "x": 1523,
+     "kind": "single"
+    },
+    {
+     "x": 1752,
+     "kind": "single"
+    },
+    {
+     "x": 2003,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "3#",
+   "barlines": [
+    {
+     "x": 530,
+     "kind": "single"
+    },
+    {
+     "x": 792,
+     "kind": "single"
+    },
+    {
+     "x": 1072,
+     "kind": "single"
+    },
+    {
+     "x": 1352,
+     "kind": "single"
+    },
+    {
+     "x": 1697,
+     "kind": "single"
+    },
+    {
+     "x": 2008,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "no bar line at right end; last bar continues on S4; orchestrator: the last bar is complete (3 quarters), the staff simply ends without a printed bar line"
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "3#",
+   "barlines": [
+    {
+     "x": 489,
+     "kind": "single"
+    },
+    {
+     "x": 740,
+     "kind": "single"
+    },
+    {
+     "x": 986,
+     "kind": "single"
+    },
+    {
+     "x": 1232,
+     "kind": "single"
+    },
+    {
+     "x": 1507,
+     "kind": "single"
+    },
+    {
+     "x": 1751,
+     "kind": "single"
+    },
+    {
+     "x": 2008,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "3#",
+   "barlines": [
+    {
+     "x": 555,
+     "kind": "single"
+    },
+    {
+     "x": 871,
+     "kind": "single"
+    },
+    {
+     "x": 1449,
+     "kind": "single"
+    },
+    {
+     "x": 2012,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bar 3 (x 871-1449) is wide; no extra bar line seen"
+  },
+  {
+   "system": 6,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    }
+   ],
+   "key": "3#",
+   "barlines": [
+    {
+     "x": 692,
+     "kind": "single"
+    },
+    {
+     "x": 1110,
+     "kind": "single"
+    },
+    {
+     "x": 1559,
+     "kind": "single"
+    },
+    {
+     "x": 1844,
+     "kind": "double"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bass staff opens with treble clef then F4 from bar 2; after double bar key changes to 6 flats (no notes)"
+  }
+ ],
+ "title": "Polish-scores page 83 (development)"
+}

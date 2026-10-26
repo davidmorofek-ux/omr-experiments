@@ -1,0 +1,30 @@
+key 2-
+meter 3/4
+bar 1
+  a: q16:=F4 2.:=F4+=D5+=F5
+  b: 4:=B1 4:=F3+=B3+=D4 4:=F3+=B3+=D4
+// b1 conf=M chord notes read from dots; bass B1 under ledger
+bar 2
+  a: q16:=D4 2.:=D4+=B4+=D5
+  b: 4:=D2 4:=D3+=F#3+=B3 4:=D3+=F3+=B3
+// b2 conf=M
+bar 3
+  a: 8r 8:=F#4 8:=G4 8:=D5 8:=C5 8:=F4
+  b: 4:=E2 4:=E3+=B3+=C4 4:=E3+=B3+=C4
+// b3 conf=M
+bar 4
+  a: 8:=G4 8:=D5 8:=C5 8:=A5 8:=G5 8:=C5
+  b: 4:=E2 4:=E3+=B3+=C4 4:=E3+=B3+=C4
+// b4 conf=M
+bar 5
+  a: q16:=A4 2.:=A4+=E5+=A5
+  b: 4:=F2 4:=F3+=A3+=E4 4:=F3+=A3+=E4
+// b5 conf=M
+bar 6
+  a: q16:=G4 2.:=G4+=E5+=G5
+  b: 4:=G2 4:=G3+=B3+=E4 4:=G3+=B3+=E4
+// b6 conf=M
+bar 7
+  a: 8r 8:=Bn4 8:=C5 8:=G5 8:=F5 8:=C#5
+  b: 4:=A2 4:=F3+=C4+=E4 4:=F3+=C4+=E4
+// b7 conf=M

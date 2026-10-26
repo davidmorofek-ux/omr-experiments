@@ -1,0 +1,21 @@
+key 5#
+meter 2/4
+bar 12
+  a: 2:=E5[
+  b: 8:=E2 8:=E3+=B3L 8:=Gn3+=E4 8:=E3+=B3J
+// b12 conf=M
+bar 13
+  a: 4:=E5] 4:=E5^[
+  b: 8:=Gn2L 8:=Cn4+=E3 <cresc.> 8:=E4+=C4 8:=C4+=E3J
+bar 14
+  a: 4:=E5] 4:=E5^[
+  b: 8:=Gn2L 8:=Cn4+=E3 8:=E4+=C4 8:=C4+=E3J
+bar 15
+  a: 4:=E5] 4:=E5[
+  b: 8:=An2L 8:=Cn4+=E3 8:=E4+=C4 8:=C4+=E3J
+bar 16
+  a: 4:=E5] (4:=E5
+  b: <dim.> 8:=A#2L 8:=C#4+=F3 8:=E4+=C4 8:=C4+=F3J
+bar 17
+  a: 4:=D5) 4:=D5[
+  b: <pp> 8:=B2L 8:=B3+=D3 8:=D4+=F3 8:=B3+=D3J

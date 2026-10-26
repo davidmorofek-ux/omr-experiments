@@ -1,0 +1,27 @@
+key 4#
+meter 2/4
+bar 13
+  a: q16:=G4 8:=G5; (4:=B4 8:=B#4
+  b: (16:=G#3+=E3L 16:=B3 16:=E4 16:=F4J 16:=G4L 16:=F4 16:=E4 16:=D4J)
+ // b13 conf=M grace, fermata on G5 eighth, sharp sign before last B4 uncertain, ledger notes
+bar 14
+  a: <"leggiero"> 16:=C5L 16:=A4 16:=E5 16:=F5J 8:=G5'L) (16:=A#4 16:=B4J
+  b: (16:=C4L 16:=D4 16:=C4 16:=F3J 16:=B3L 16:=Dn4 16:=B3 16:=E#3J
+ // b14 conf=M
+bar 15
+  a: 16:=C5L 16:=F4 16:=D5 16:=E5J 8:=F5')L (16:=G4 16:=An4J
+  b: 16:=A#3L 16:=C4 16:=A3 16:=En3J 16:=An3L 16:=Cn4 16:=A3 16:=D3J)
+ // b15 conf=M accidentals
+bar 16
+  a: 16:=B4L 16:=E4 16:=D5 16:=E5J 16:=A4L 16:=E4 16:=D5 16:=E5J)
+  b: (16:=G3L 16:=B3 16:=G3 16:=Dn3J 16:=A3L 16:=C4 16:=A3 16:=C3J
+ // b16 conf=M
+bar 17
+  a: (16:=G4L 16:=Dn4 16:=C5 16:=Dn5J 16:=F4L 16:=C4 16:=B#4 16:=C5J)
+  b: 16:=G3L 16:=B3 16:=G3 16:=B2J 16:=F3L 16:=A3 16:=F3 16:=A2J)
+ // b17 conf=M
+bar 18
+  a1: <"espress."> 16r (16:=C4L 16:=D4 16:=A4J 8.:=G4L 16:=G4J
+  a2: 16r 8.:=C4 16:=G4L 16:=C4 16:=D4 16:=G4J
+  b: (16:=F3L 16:=A3 16:=F3 16:=B2J 16:=F3L 16:=A3 16:=F3 16:=B2J
+ // b18 conf=M two voices

@@ -1,0 +1,107 @@
+key 6-
+meter 3/4 hidden
+clef a G2
+clef b F4
+clef b G2 @21
+clef b F4 @22
+clef b G2 @24
+bar 1
+  a: 4:=F5[+=D6[ 8.:=F5]+=D6]L 16:=F5+=D6J 4:=B5+=D5
+  b1: 4:=F2+=F3 (4:=D4 4:=F4)
+  b2: 4:=F2+=F3 2:=C4
+bar 2
+  a: 8r (8:=E5+=Cn6L 8:=F5+=D6) 8:=E5+=C6 8:=D5+=B5 8:=Cn5+=An5J
+  b1: 4:=F2+=F3 (4:=An3 4:=E4)
+  b2: 4:=F2+=F3 2:=G3
+bar 3
+  a: 4:=E5[+=Cn6[ 8.:=E5]+=C6]L 16:=E5+=C6J 4:=D5+=B5
+  b1: 4:=B2 (4:=D4 4:=F4)
+  b2: 4:=B2 2:=C4
+bar 4
+  a: 4:=F4+=B4+=D5+=F5 4:=F3+=F4 4:=G3+=F4
+  b: <f> 4:=B1+=B2 8:=En2+=En3L 8:=G2+=G3J 4r
+bar 5
+  a: 4:=F4+=An4+=E5+=F5 4:=F3+=F4 4:=G3+=F4
+  b: 4:=Cn2+=Cn3 8:=En2+=En3L 8:=G2+=G3J 4r
+bar 6
+  a: 4:=F4+=C-5+=F5 12:=F3L 12:=C4 12:=F4J 12:=F4L 12:=C5 12:=F5J
+  b: 4:=Dn2+=Dn3 4r (4:=A3+=B3+=C-4
+bar 7
+  a: 12:=E5L 12:=E4 12:=B4J (12:=E5L 12:=E5 12:=B5[J 4:=E5+=B5]+=E6)
+  b: 4:=B3+=G3) 4r 4:=G2+=G3
+bar 8
+  a: 8r (8:=A5+=F-6L 8:=B5+=G6) 8:=A5+=F6 8:=G5+=E6 8:=F-5+=D6J
+  b1: <p> 4:=D-2+=D-3 (4:=B3 4:=E-4)
+  b2: 4r 2:=A3
+bar 9
+  a: 4:=E5[+=C6[ 8.:=E5]+=C6]L 16:=E5+=C6J 4:=C5+=A5
+  b1: 4:=E2+=E3 (4:=C4 4:=E4)
+  b2: 4r 2:=C4+=A3
+bar 10
+  a: 8r (8:=D5+=B5L 8:=E5+=C6) 8:=D5+=B5 8:=C5+=A5 8:=B4+=Gn5J
+  b1: 4:=E2+=E3 (4:=Gn3 4:=D4)
+  b2: 4r 2:=G3+=E3
+bar 11
+  a: 4:=B5[+=D5[ 8.:=B5]+=D5]L 16:=B5+=D5J 4:=A5[+=C5[
+  b1: 4:=F-3+=F-2 (4:=A3 4:=C4)
+  b2: 4r 4:=A3+=F3 4r
+bar 12
+  a: <"poco-a-poco-cresc."> 8:=A5]+=C5]L (8:=A5+=C5 8:=C6+=Dn5) 8:=A5+=C5 8:=F5+=A4 8:=D5+=F4J
+  b1: 4:=Fn3+=Fn2 (4:=A3 4:=Dn4)
+  b2: 4r 4:=A3+=F3 4r
+bar 13
+  a: 8r (8:=E5+=G4L 8:=F5+=B4 8:=E5+=G4 8:=G5+=B4 8:=E5+=G4J)
+  b1: 4:=G3+=G2 (4:=B3 4:=E4)
+  b2: 4r 4:=B3+=G3 4r
+bar 14
+  a: 8r (8:=G5+=E6L 8:=An5+=G6) 8:=G5+=E6' 8:=Cn6+=E5' 8:=A5+=Cn5'J
+  b1: 4:=Cn3+=Cn2 (4:=An3 4:=E4)
+  b2: 4r 4:=An3+=G3 4r
+bar 15
+  a: 8r (8:=B5+=D5L 8:=Cn6+=F5) 8:=B5+=D5' 8:=D6+=F5' 8:=B5+=D5'J
+  b1: 4:=D3+=D2 (4:=F3 4:=B3)
+  b2: 4r 4:=F3+=D3 4r
+bar 16
+  a: 8r (8:=Cn5+=B5L 8:=G5+=Cn6) 8:=C5+=B5' 8:=C5+=A5' 8:=B4+=G5'J
+  b: 4:=E2+=E3 2:=B3[+=C4[+=G4[
+bar 17
+  a: 8:=B4+=F5L 8:=G4+=E5 8:=G4+=Cn5 8:=Cn4+=B4 8:=C4+=A4 8:=B3+=G4J
+  b: 8:=B3]+=C4]+=G4] 8r 4r 4:=En2+=En3
+bar 18
+  a: 8r (8:=A3+=F4L 8:=Cn4+=G4 8:=A3+=F4J) 4r
+  b: <dim.> 8:=F2+=F3 8r 4r *clefG2 (8:=Cn4+=A-4L 8:=B3+=G-4J)
+bar 19
+  a: (8:=En4+=Cn5L 8:=Cn4+=B4J) 4r (8:=B4+=Gn5L 8:=Gn4+=En5J
+  b: 4r (8:=En4+=D5L 8:=D4+=B4J) 4r
+bar 20
+  a: 8:=Cn5+=An5L 8:=An4+=F5J) 4r 8:=En5+=Cn6L 8:=C5+=B5J
+  b: 4r (8:=Cn5+=A-5L 8:=B4+=G-5J) 4r
+bar 21
+  a: (8:=D-6+=En5L 8:=B5+=D5J) 4r (8:=A-4+=Cn4L 8:=G4+=B3J
+  b: 4r (8:=Cn5+=En4L 8:=B4+=D-4J) 4r
+bar 22
+  a: 8:=F4+=An3) 8r 6r (12:=En3 12:=F3L 12:=An3 12:=Bn3J)
+  b: 4r 8:=F2+=F1 8r 4r
+bar 23
+  a: <"cresc.-sempre-e-stringendo"> 12rL 12:=Dn4 12:=F4J 12rL 12:=En4 12:=Gn4J 12:=F4L 12:=An4 12:=Bn4J
+  b1: <"marc."> 12:=En4L 12r 12rJ 12:=G4L 12r 12rJ 4r
+  b2: 8:=Cn4 8r 8:=E4 8r 4r
+bar 24
+  a: 12rL 12:=Dn5 12:=F5J 12rL 12:=En5 12:=Gn5J 12:=F5L 12:=An5 12:=Bn5J
+  b1: 12:=E5L 12r 12rJ 12:=G5L 12r 12rJ 4r
+  b2: 8:=Cn5 8r 8:=E5 8r 4r
+bar 25
+  a: 12r 12:=Dn6L 12:=F6J 12r 12:=En6L 12:=Gn6J 12r 12:=D6L 12:=F6J
+  b: <"con-Ped."> 12:=Cn6+=En6 12r 12r 12:=E6+=G6 12r 12r 12:=C6+=E6 12r 12r
+bar 26
+  a: 12r 12:=En6L 12:=Gn6J 12r 12:=Dn6L 12:=F6J 12r 12:=En6L 12:=Gn6J
+  b: 12:=E6+=G-6 12r 12r 12:=Cn6+=E6 12r 12r 12:=E-6+=G-6 12r 12r
+bar 27
+  a: 12r 12:=Dn6L 12:=F6J 12r 12:=En6L 12:=Gn6J 12r 12:=An6L 12:=Cn7J
+  b: 12:=Cn6+=E6 12r 12r 12:=E6+=G-6 12r 12r 12:=A-6+=Bn6 12r 12r
+bar 28
+  a: 4r 4r <f> 4:=F6
+  b: 8:=En7+=Cn7 <"riten."> 8r 4r 4r
+bar 29
+  a: 4r 4:=F4~ 4r
+  b: 4:=G5~ 4r *clefF4 4:=F3

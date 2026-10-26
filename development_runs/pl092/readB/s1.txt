@@ -1,0 +1,38 @@
+key 2#
+meter 3/8
+bar 1
+  a1: 8:=A5 16:=F5 16:=D5 16:=G5 16:=E5
+  a2: 4:=D5+=F4 8:=C5+=G4
+  b1: 4:=D4 8:=D4
+  b2: 4:=A3+=D3 8:=A3+=D3
+// b1 conf=H
+bar 2
+  a1: 8:=A5 16:=F5 16:=D5 16:=G5 16:=E5
+  a2: 4:=D5+=F4 8:=C5+=G4
+  b1: 4:=D4 8:=D4
+  b2: 4:=A3+=D3 8:=A3+=D3
+// b2 conf=H
+bar 3
+  a1: 8:=A5 16:=G5 16:=E5 16:=F5 16:=D5
+  a2: 4:=D5+=F4 8:=A4+=F4
+  b1: 4:=D4 8:=D4
+  b2: 4:=A3+=D3 8:=A3+=D3
+// b3 conf=H
+bar 4
+  a1: 16:=E5 16:=B4 8:=C5 8:=A4
+  a2: 4.:=G4
+  b1: 4:=C4 8:=C4
+  b2: 4:=A3+=D3 8:=A3+=D3
+// b4 conf=M bass top head C4 on ledger
+bar 5
+  a1: 8.:=F5 16:=D5 16:=A4 16:=F4
+  a2: 4.:=A4+=F4
+  b1: 4:=D4 8:=D4
+  b2: 4:=A3+=D3 8:=A3+=D3
+// b5 conf=H
+bar 6
+  a1: 16:=B4 16:=G4 8:=C5 8:=A4
+  a2: 4.:=G4
+  b1: 4:=E4 8:=E4
+  b2: 4:=A3+=D3 8:=A3+=D3
+// b6 conf=M bass E4 on 2nd ledger

@@ -1,0 +1,10 @@
+key 2#
+meter 4/4
+bar 3
+  a: 16:=G5L 8.:=F5J 8:=F5L 8:=F5J 6:=F5 12:=F5 16:=F5L 16:=F5 16:=F5 16:=F5J
+  b: 16:=D2L 16:=D3 16:=F3 16:=F4J 4:=F4+=A3+=F3 16:=D2L 16:=D3 16:=F3 16:=F4J 4:=F4+=An3+=F3
+// b3 conf=L G5 beam stubs dense, single dot on F5 so 16+8.; bass top F4
+bar 4
+  a: 8..:=F5L 32:=B4J 28:=B4L 28:=B4 28:=B4 28:=B4 28:=B4 28:=B4 28:=B4J 16.:=B4L 32:=A#4J 48:=A4L 48:=B4 48:=A4J 40:=G#4L 40:=A4 40:=B4 40:=C5 40:=D5J 8:=F5L 32:=F5J 32:=E5L 32:=D5 32:=C5 32:=C5 32:=E5 32:=D5 32:=C5J
+  b: 16:=C2L 16:=C3 16:=G3 16:=E4J 4:=E4+=G3+=C3+=C2 16:=F2L 16:=C3 16:=F3 16:=E4J 4:=E4+=F3+=C3+=F2
+// b4 conf=L unresolved-sum cadenza; 3 and 5 groups are 32nd tuplets (3 beams), G#4 sharp, bass top E4 (head on ledger)

@@ -1,0 +1,18 @@
+key 5#
+meter 4/4
+bar 1
+  a1: 2r 4r 16r <"legg."> (16:=F#4L 16:=F#5 16:=F#5J
+  a2: 2r <"poco-sf"> 2:=F#4[+=B3[+=F#3[
+  b1: <pp> 16:=Dn2L 16:=E#2 16:=F#2 16:=G#2J 16:=An2L 16:=A#2 16:=B2 16:=C#3J 16:=Dn3L 16:=D3 16:=F#3 16:=B3J 8:=Dn4 8r
+  b2: 4:=Dn2[ 8:=D2]
+// b1 conf=L unresolved-sum: LH voice 2 rests not printed (sums 1.5); low D2 shared by both LH voices, tied quarter to eighth
+bar 2
+  a1: 8:=F#6) 8r 4r (6:=F#4+=F#3 6:=G#4+=G#3 6:=A#4+=A#3)
+  a2: 2:=F#4]+=B3]+=F#3] 2:=B3
+  b: 16r (16:=Dn4L 16:=B3 16:=F#3J 16:=Dn3L 16:=D3 16:=B2 16:=F#2J 16:=Dn2L 16:=B2 16:=Gn2 16:=F#2J 16:=D2L 16:=B2 16:=G2 16:=F#2J
+// b2 conf=M top note F#6 (space above E6 ledger, no ledger through head); hollow down-stem B3 half under first triplet chord
+bar 3
+  a1: <sf> 4:=B3+=E4+=Gn4+=B4 4:=B6 4:=B5 4:=B4
+  a2: 4r (16:=E6L 16:=Gn6 16:=E6 16:=B5J 16:=E5L 16:=Gn5 16:=E5 16:=B4J 16:=E4L 16:=Gn4 16:=E4 16:=B3J)
+  b: 16:=C#2L 16:=E3 16:=B2 16:=Gn2J) 8:=C#2 8r <sf> 4:=C#3+=Gn3+=B3+=E4: 4r
+// b3 conf=M 8va covers first beat group only

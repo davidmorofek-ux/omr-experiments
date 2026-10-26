@@ -1,0 +1,18 @@
+key 5#
+meter 4/4
+clef b F4 @3
+bar 1
+  a1: 4r (4:=F4 4:=Bn4 4:=C5)
+  a2: 2r <"tutte-corde"> 16:=Bn3L 16:=F4 16:=G4 16:=F4J 16:=C4L 16:=F4 16:=G4 16:=F4J
+  b: 8:=En2L (16:=En3 16:=F3J <cresc.> 16:=E3L 16:=F3 16:=E3 16:=F3J 16:=E3L 16:=F3 16:=E3 16:=F3J 16:=E3L 16:=F3 16:=E3 16:=F3J
+// b1 conf=M signs read as sharps on B and E; 4r first beat is quarter rest
+bar 2
+  a1: 4r 4:=B6 4:=B6 4:=B4
+  a2: 4:=F5+=F4z <"legg."> (16:=F5L 16:=G5 16:=F5 16:=B4J 16:=F5L 16:=G5 16:=F5 16:=B4J 16:=F4L 16:=G4 16:=F4 16:=B3J)
+  b: 16:=D3L) 16:=F3 *clefG2 16:=B3 16:=D4J 8:=F4'L 8:=B4'J 8:=D5' 8r 4r *clefF4
+// b2 conf=M 8va over the B notes (written one octave up); signs before B and E are naturals; chord on beat 1 stem down only
+bar 3
+  a1: 4r (4:=F4 4:=Bn4 4:=C5
+  a2: 2r 16:=Bn3L 16:=F4 16:=G4 16:=F4J 16:=C4L 16:=F4 16:=G4 16:=F4J
+  b: (16:=E2L 16:=E3 16:=F3 16:=E3J 16:=F3L 16:=E3 16:=F3 16:=E3J 16:=F3L 16:=E3 16:=F3 16:=E3J 16:=F3L 16:=E3 16:=F3 16:=E3)J
+// b3 conf=M

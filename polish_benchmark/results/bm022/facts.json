@@ -1,0 +1,218 @@
+{
+ "key": "1-",
+ "meter": "3/4",
+ "meter_printed": false,
+ "tuplets": "none seen",
+ "notes": "Piano, 5 systems, 2 staves each. Key 1 flat (Bb) in S1 and S2; S2 ends with double bar at x~2043 followed by new signature of 4 flats (Bb Eb Ab Db) that applies from S3 to S5. S1 ends with rit., S2 starts a tempo. Grace notes and arpeggio signs present. S5 bass staff: C clef (tenor, C4) in bar 4 around x~1590 after a beam start, back to F4 just before the bar line at x~1910. Meter not printed, inferred (uncertain, could be 4/4 or 2/4). [orchestrator: meter 3/4, reader consensus in S2-S4]",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "1-",
+   "barlines": [
+    {
+     "x": 566,
+     "kind": "single"
+    },
+    {
+     "x": 872,
+     "kind": "single"
+    },
+    {
+     "x": 1167,
+     "kind": "single"
+    },
+    {
+     "x": 1495,
+     "kind": "single"
+    },
+    {
+     "x": 1797,
+     "kind": "single"
+    },
+    {
+     "x": 2146,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "first bar is a pickup-like partial bar; right end line at 2146 present"
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "1-",
+   "barlines": [
+    {
+     "x": 617,
+     "kind": "single"
+    },
+    {
+     "x": 958,
+     "kind": "single"
+    },
+    {
+     "x": 1358,
+     "kind": "single"
+    },
+    {
+     "x": 1746,
+     "kind": "single"
+    },
+    {
+     "x": 2043,
+     "kind": "double"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "after double bar only a new 4-flat key signature, no right end line"
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4-",
+   "barlines": [
+    {
+     "x": 694,
+     "kind": "single"
+    },
+    {
+     "x": 980,
+     "kind": "single"
+    },
+    {
+     "x": 1378,
+     "kind": "single"
+    },
+    {
+     "x": 1739,
+     "kind": "single"
+    },
+    {
+     "x": 2146,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4-",
+   "barlines": [
+    {
+     "x": 586,
+     "kind": "single"
+    },
+    {
+     "x": 851,
+     "kind": "single"
+    },
+    {
+     "x": 1086,
+     "kind": "single"
+    },
+    {
+     "x": 1407,
+     "kind": "single"
+    },
+    {
+     "x": 1827,
+     "kind": "single"
+    },
+    {
+     "x": 2143,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "4-",
+   "barlines": [
+    {
+     "x": 799,
+     "kind": "single"
+    },
+    {
+     "x": 1214,
+     "kind": "single"
+    },
+    {
+     "x": 1514,
+     "kind": "single"
+    },
+    {
+     "x": 1910,
+     "kind": "single"
+    },
+    {
+     "x": 2146,
+     "kind": "double"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bass staff has C4 clef change inside bar 4 (x~1590) back to F4 before x~1910; end double bar thin-thin"
+  }
+ ]
+}

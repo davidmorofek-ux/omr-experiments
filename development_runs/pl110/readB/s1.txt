@@ -1,0 +1,22 @@
+key 6-
+meter 3/4
+bar 1
+  a: 4:=D6+=F5[ 8.:=D6]+=F5] 16:=D6+=F5 4:=B5+=D5
+  b: 4:=F3+=F2 8:=D4 8r 4:=F4
+  // b1 conf=M b D4 eighth + eighth rest inferred from sum
+bar 2
+  a: 8r 8:=Cn6+=E5 8:=D6+=F5 8:=C6+=E5 8:=B5+=D5 8:=An5+=Cn5
+  b: 4:=F3+=F2 8:=An3 8r 4:=E4
+  // b2 conf=M
+bar 3
+  a: 4:=Cn6+=E5[ 8.:=C6]+=E5] 16:=C6+=E5 4:=B5+=D5
+  b: 4:=B2 8:=D4 8r 4:=F4
+  // b3 conf=M
+bar 4
+  a: 4:=F5+=D5+=B4+=F4 4:=F4+=F3 4:=F4+=G3
+  b: 4:=B2+=B1 6:=En3+=En2 6:=G3+=G2 6r
+  // b4 conf=M triplet reading uncertain
+bar 5
+  a: 4:=F5+=E5+=An4+=F4 4:=F4+=F3 4:=F4+=G3
+  b: 4:=Cn3+=Cn2 6:=En3+=En2 6:=G3+=G2 6r
+  // b5 conf=L accidentals on chord 1 unclear

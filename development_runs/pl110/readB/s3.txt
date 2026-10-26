@@ -1,0 +1,22 @@
+key 6-
+meter 3/4
+bar 11
+  a: 4:=D5[+=B5 8.:=D5]+=B5 16:=D5+=B5 4:=C5+=A5
+  b: 4:=F-2+=F-3 4:=G3+=A3 4:=C4
+// b11 conf=M tie D5 chord1 to chord2; b chord1 flats printed
+bar 12
+  a: 8:=C5+=A5 8:=C5+=A5 8:=Dn5+=C6 8:=C5+=A5 8:=A4+=F5 8:=F4+=D5
+  b: 4:=Fn2+=Fn3 4:=G3+=A3 4:=Dn4
+// b12 conf=M
+bar 13
+  a: 8r 8:=G4+=E5 8:=B4+=F5 8:=G4+=E5 8:=B4+=G5 8:=G4+=E5
+  b: 4:=G2+=G3 4:=G3+=B3 4:=E4
+// b13 conf=M
+bar 14
+  a: 8r 8:=G5+=E6 8:=An5+=G6 8:=G5+=E6 8:=E5+=Cn6 8:=Cn5+=A5
+  b: 4:=Cn2+=Cn3 4:=G3+=An3 4:=E4
+// b14 conf=M An3 natural placement uncertain (A3 vs G3)
+bar 15
+  a: 8r 8:=D5+=B5 8:=F5+=Cn6 8:=D5+=B5 8:=F5+=D6 8:=D5+=B5
+  b: 4:=D2+=D3 4:=E3+=F3 4:=B3
+// b15 conf=M

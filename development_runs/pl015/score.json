@@ -1,0 +1,201 @@
+{
+ "reference": "dataset kern (btrkeks/polish-scores)",
+ "notes": {
+  "notes_ref": 344,
+  "notes_pred": 339,
+  "pitch_correct": 0.9738,
+  "exact": 0.9738,
+  "pitch_errors": 0,
+  "accidental_errors": 4,
+  "duration_errors": 0,
+  "missing": 5,
+  "extra": 0,
+  "cross_staff": 0,
+  "bars_ref": 28,
+  "bars_pred": 28,
+  "bar_length_errors": 0
+ },
+ "text": {
+  "raw": {
+   "CER": 0.0354,
+   "SER": 0.0495,
+   "LER": 0.1947
+  },
+  "normalised": {
+   "CER": 0.0255,
+   "SER": 0.0309,
+   "LER": 0.1011
+  }
+ },
+ "marks": {
+  "slur": {
+   "ref": 39,
+   "pred": 31,
+   "correct": 27,
+   "precision": 0.871,
+   "recall": 0.692,
+   "f1": 0.771
+  },
+  "tie": {
+   "ref": 18,
+   "pred": 18,
+   "correct": 15,
+   "precision": 0.833,
+   "recall": 0.833,
+   "f1": 0.833
+  },
+  "beam": {
+   "ref": 103,
+   "pred": 102,
+   "correct": 102,
+   "precision": 1.0,
+   "recall": 0.99,
+   "f1": 0.995
+  },
+  "articulation": {
+   "ref": 2,
+   "pred": 0,
+   "correct": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "grace": {
+   "ref": 15,
+   "pred": 15,
+   "correct": 15,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "error_kinds": {
+  "accidental": 4,
+  "missing": 5
+ },
+ "per_bar": {
+  "5": {
+   "mark:tie": 1
+  },
+  "6": {
+   "mark:slur": 2,
+   "mark:tie": 1
+  },
+  "7": {
+   "mark:slur": 2
+  },
+  "9": {
+   "mark:slur": 2
+  },
+  "10": {
+   "mark:slur": 2
+  },
+  "11": {
+   "mark:slur": 2
+  },
+  "13": {
+   "mark:articulation": 1
+  },
+  "14": {
+   "accidental": 1
+  },
+  "15": {
+   "mark:articulation": 1
+  },
+  "17": {
+   "mark:slur": 1,
+   "mark:tie": 1
+  },
+  "18": {
+   "missing": 1,
+   "mark:tie": 2,
+   "mark:slur": 1
+  },
+  "19": {
+   "missing": 1
+  },
+  "20": {
+   "missing": 1
+  },
+  "21": {
+   "accidental": 1,
+   "missing": 1
+  },
+  "22": {
+   "accidental": 2,
+   "missing": 1
+  },
+  "23": {
+   "mark:beam": 1,
+   "mark:slur": 2
+  },
+  "28": {
+   "mark:slur": 2
+  }
+ },
+ "examples": [
+  [
+   "14",
+   "0",
+   "accidental",
+   "G#2",
+   "G2"
+  ],
+  [
+   "18",
+   "0",
+   "missing",
+   "B1",
+   "1/2"
+  ],
+  [
+   "19",
+   "0",
+   "missing",
+   "B1",
+   "1/2"
+  ],
+  [
+   "20",
+   "0",
+   "missing",
+   "B1",
+   "1/2"
+  ],
+  [
+   "21",
+   "1",
+   "accidental",
+   "A4",
+   "A-4"
+  ],
+  [
+   "21",
+   "0",
+   "missing",
+   "B1",
+   "1/2"
+  ],
+  [
+   "22",
+   "1",
+   "accidental",
+   "A4",
+   "A-4"
+  ],
+  [
+   "22",
+   "1",
+   "accidental",
+   "G4",
+   "G#4"
+  ],
+  [
+   "22",
+   "0",
+   "missing",
+   "B1",
+   "1/2"
+  ]
+ ]
+}

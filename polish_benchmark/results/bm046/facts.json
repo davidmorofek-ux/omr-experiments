@@ -1,0 +1,278 @@
+{
+ "key": "2-",
+ "meter": "3/4",
+ "meter_printed": false,
+ "tuplets": "No printed 3 or 6 seen; S5 and S6 right hand groups of three beamed eighths against bass quarters may be triplets (uncertain); S2 bar 6 and S1 groups of 6 sixteenths under one slur are plain beams.",
+ "notes": "Piano, two staves per system. Key 2 flats (B, E), G minor. Meter not printed on this page, inferred 4/4 with low confidence. Tempo I. at top of S1, p armonioso, con Ped., legg., espress., meno f, cresc. e molto espress., ff. 8va dotted lines over S1 bar 4-5, S3 and S4. Clef changes in lower staff: S1 bass to treble in bar 2, back to bass in bar 3 (before bar 4), treble again in bar 6; S2 lower staff starts treble, bass clef late in bar 1; S4 lower staff bass to treble in bar 4, bass clef cautionary at system end. The right end of each system has a closing line across both staves, counted as single bar line. [orchestrator: meter 3/4, all S1-S3 readers]",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2-",
+   "barlines": [
+    {
+     "x": 499,
+     "kind": "single"
+    },
+    {
+     "x": 762,
+     "kind": "single"
+    },
+    {
+     "x": 1025,
+     "kind": "single"
+    },
+    {
+     "x": 1270,
+     "kind": "single"
+    },
+    {
+     "x": 1563,
+     "kind": "single"
+    },
+    {
+     "x": 1817,
+     "kind": "single"
+    },
+    {
+     "x": 2107,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    }
+   ],
+   "key": "2-",
+   "barlines": [
+    {
+     "x": 503,
+     "kind": "single"
+    },
+    {
+     "x": 765,
+     "kind": "single"
+    },
+    {
+     "x": 1013,
+     "kind": "single"
+    },
+    {
+     "x": 1282,
+     "kind": "single"
+    },
+    {
+     "x": 1542,
+     "kind": "single"
+    },
+    {
+     "x": 1794,
+     "kind": "single"
+    },
+    {
+     "x": 2108,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "lower staff clef treble then bass late in bar 1"
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2-",
+   "barlines": [
+    {
+     "x": 485,
+     "kind": "single"
+    },
+    {
+     "x": 772,
+     "kind": "single"
+    },
+    {
+     "x": 1047,
+     "kind": "single"
+    },
+    {
+     "x": 1366,
+     "kind": "single"
+    },
+    {
+     "x": 1703,
+     "kind": "single"
+    },
+    {
+     "x": 2108,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2-",
+   "barlines": [
+    {
+     "x": 677,
+     "kind": "single"
+    },
+    {
+     "x": 1019,
+     "kind": "single"
+    },
+    {
+     "x": 1359,
+     "kind": "single"
+    },
+    {
+     "x": 1707,
+     "kind": "single"
+    },
+    {
+     "x": 2108,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2-",
+   "barlines": [
+    {
+     "x": 564,
+     "kind": "single"
+    },
+    {
+     "x": 873,
+     "kind": "single"
+    },
+    {
+     "x": 1219,
+     "kind": "single"
+    },
+    {
+     "x": 1544,
+     "kind": "single"
+    },
+    {
+     "x": 1837,
+     "kind": "single"
+    },
+    {
+     "x": 2108,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 6,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2-",
+   "barlines": [
+    {
+     "x": 594,
+     "kind": "single"
+    },
+    {
+     "x": 873,
+     "kind": "single"
+    },
+    {
+     "x": 1238,
+     "kind": "single"
+    },
+    {
+     "x": 1533,
+     "kind": "single"
+    },
+    {
+     "x": 1832,
+     "kind": "single"
+    },
+    {
+     "x": 2110,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  }
+ ]
+}

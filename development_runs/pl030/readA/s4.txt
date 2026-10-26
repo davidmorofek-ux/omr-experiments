@@ -1,0 +1,31 @@
+key 0
+meter 3/8
+bar 27
+  a1: <pp> <"e-legatissimo"> 4:=E4 8:=D4[
+  a2: 4:=G3_ 16:=G3]L 16:=E3J
+  b: 16:=C2L 16:=E2 16:=D2 16:=C2 16:=B1 16:=B-1J
+// b27 conf=M tie G3 assumed; low bass heads A1/B-1 uncertain
+bar 28
+  a1: 16:=D4]L 16:=C4 16:=F4 16:=E4 16:=B4 16:=A4J
+  a2: 8:=F3L 8:=B-3+=A3+=G3 8:=E-4+=C4J
+  b: 16:=A1L 16:=A-1 16:=G1 16:=D-3 16:=C3 16:=F#2J
+// b28 conf=M
+bar 29
+  a1: 16:=A4L 16:=G#4J 8.:=Gn4L 16:=F#4J
+  a2: 8:=D4+=Bn3 4:=C4[
+  b: 16:=Fn2L 8:=E2 16:=E-2 16:=D2 16:=A-2J
+// b29 conf=M
+bar 30
+  a1: 8:=Fn4L 8:=E4 8:=D4+=E4J
+  a2: 16:=C4]L 16:=B3 16:=C4J 8.r
+  b1: 8.r 16:=En3L 16:=F#3 16:=G#3J
+  b2: 16:=G2L 16:=D-2 16:=C2 16:=D3 16:=C#3 16:=B2J
+// b30 conf=M cross-staff beam (a2 first 3 sixteenths, b1 last 3)
+bar 31
+  a: <"crescendo-poco-a-poco"> (16:=C5+=E4+=C4L 16:=B4+=E4+=B3J 4:=C5+=E4+=C4)
+  b: 8.:=A2L 16:=A2+=A1 16:=G#2+=G#1 16:=A2+=A1J
+// b31 conf=M
+bar 32
+  a: (16:=E-4+=C4+=E-3L 16:=D4+=C4+=D3J 4:=E4+=C4+=E3
+  b: 8.:=Gn2+=Gn1L 16:=G2+=G1 16:=F#2+=F#1 16:=G2+=G1J
+// b32 conf=M

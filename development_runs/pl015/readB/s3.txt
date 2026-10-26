@@ -1,0 +1,26 @@
+key 5#
+meter 2/4
+bar 12
+  a: 2:=E5
+  b: 8:=E2 8:=E3+=B3 8:=Gn3+=E4 8:=E3+=B3
+// b12 conf=M stray mark after key sig ignored
+bar 13
+  a: 4:=E5 4:=E5
+  b: 8:=Gn2 8:=Cn4+=E3 8:=E4+=C4 8:=C4+=E3
+// b13 conf=M accidentals natural
+bar 14
+  a: 4:=E5 4:=E5
+  b: 8:=Gn2 8:=Cn4+=E3 8:=E4+=C4 8:=C4+=E3
+// b14 conf=M
+bar 15
+  a: 4:=E5 4:=E5
+  b: 8:=An2 8:=Cn4+=E3 8:=E4+=C4 8:=C4+=E3
+// b15 conf=M
+bar 16
+  a: 4:=E5 4:=E5
+  b: 8:=A#2 8:=C#4+=F3 8:=E4+=C#4 8:=C#4+=F3
+// b16 conf=M
+bar 17
+  a: 4:=D5 4:=D5
+  b: 8:=B2 8:=B3+=D3 8:=D4+=F3 8:=B3+=D3
+// b17 conf=M

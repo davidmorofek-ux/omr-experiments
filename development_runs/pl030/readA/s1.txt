@@ -1,0 +1,41 @@
+key 0
+meter 3/8
+bar 1
+  a: 8:=G3
+  b: <p> 8r
+// b1 conf=M G3 on 2nd ledger below treble
+bar 2
+  a: (4:=E3+=G3+=A3+=E4 8:=D3+=G3+=A3+=D4
+  b: (4:=C3 8:=B2
+// b2 conf=L chord heads dense
+bar 3
+  a: 8:=F3+=C4+=F4L 8:=E3+=C4+=E4 8:=A3+=C4+=A4J)
+  b: 8:=A2L 8:=G2 8:=F2J)
+// b3 conf=M
+bar 4
+  a1: (4:=G4 8:=F4)
+  a2: 16:=C4L 16:=G3 16:=G#3 16:=A3 16:=A#3 16:=B3J
+  b: (4:=E2 8:=D2)
+// b4 conf=M
+bar 5
+  a: (8:=F4+=A3L 8:=E4+=C4) 8:=E4+=D4+=G#3J
+  b: (8:=C2L 8:=C3 8:=B2J)
+// b5 conf=L chords
+bar 6
+  a: (8:=C5+=E4+=C4L 8:=B4+=E4+=B3 8:=C5+=E4+=C4J
+  b: (8:=A2L 8:=G#2 8:=A2J
+// b6 conf=M
+bar 7
+  a: 8:=E-3+=C4+=E-4L 8:=D3+=C4+=D4 8:=G3+=C4+=G4J)
+  b: 8:=Gn2L 8:=F#2 8:=E2J)
+// b7 conf=M
+bar 8
+  a: <sf> 4.r
+  b1: 8.:=A2+=A3L 16:=B2+=B3 16:=C3+=C4 16:=D3+=D4J
+  b2: 8:=E-2+=G3 8:=D2 8:=F#3
+// b8 conf=L a staff empty (rest not printed), dense
+bar 9
+  a: 4r
+  b1: (8:=D4+=F#3+=C3L 8:=G3+=B2J)
+  b2: 8:=G1L 8:=G2J
+// b9 conf=L unresolved

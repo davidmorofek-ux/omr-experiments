@@ -1,0 +1,16 @@
+key 5#
+meter 4/4
+bar 13
+  a1: (2:=F4 4:=E4) 4r
+  a2: 12:=F3L 12:=B#3 12:=G3J 12:=F3L 12:=B3 12:=G3J 4:=E3 4r
+  b: (12:=C2L 12:=C3 12:=G2J 12:=C2L 12:=C3 12:=G2J 12:=C2L 12:=G2 12:=C3J 12:=E3L 12:=G3 12:=C4J
+// b13 conf=M triplet 8ths unprinted (3 per beat); half note on F4 space; a2 last rest padded; E3/E4 share stem
+bar 14
+  a: 1r
+  b: 12:=E4L 12:=C4 12:=G3J 12:=E3 12:=G3L 12:=E3J 12:=C3L 12:=E3 12:=C3J 12:=G2L 12:=C3 12:=G2J)
+// b14 conf=M
+bar 15
+  a1: 4r 4:=An3+=An4 *clefF4 4r 4:=E3+=E4
+  a2: 4r (12:=An3L 12:=Gn4 12:=E4J 12r 12:=An3L 12:=Gn3J 12:=E3L 12:=A3 12:=G3J)
+  b: <p> 12:=C2L 12:=An2 12:=E3J 4r 4:=D3+=D4 4r
+// b15 conf=M octave chords A3+A4, E3+E4 double-stemmed (lower head also starts triplet); clef token in a1; a2 first rest padded

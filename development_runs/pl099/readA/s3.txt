@@ -1,0 +1,19 @@
+key 5#
+meter 4/4
+clef b G2 @8
+clef b F4 @9
+bar 7
+  a1: 4r 4:=F5 4:=D5 4:=E5
+  a2: 4r (4:=F5+=F4 16:=D4L 16:=B4 16:=C5 16:=B4J 16:=E4L 16:=B4 16:=C5 16:=B4J
+  b: (16:=G2L 16:=B3 16:=C4 16:=B3J 16:=G3L 16:=B3 16:=C4 16:=B3J 16:=G3L 16:=B3 16:=C4 16:=B3J 16:=G3L 16:=B3 16:=C4 16:=B3J)
+// b7 conf=M two voices upper staff, rest shape
+bar 8
+  a1: 4r 4:=E6 4:=E6 4:=E5
+  a2: 4:=C6+=C5) (16:=B5L 16:=C6 16:=B5 16:=E5J 16:=B5L 16:=C6 16:=B5 16:=E5J 16:=B4L 16:=C5 16:=B4 16:=E4J[)
+  b: *clefG2 (16:=Gn3L 16:=B3 16:=E4 16:=Gn4J 8:=B4L) 8:=E5'J 8:=Gn5' 8r 4r
+// b8 conf=M ledger notes high
+bar 9
+  a1: <"con-gran-espress."> (2:=E5 2:=D5)
+  a2: 12:=E4]L 12:=C5 12:=A4J 12:=E4L 12:=C5 12:=A4J 12:=D4L 12:=B4 12:=F4J 12:=D4L 12:=B4 12:=F4J
+  b: *clefF4 12r (12:=F3L 12:=C3J 12:=F2L 12:=F3 12:=C3J 12:=F2L 12:=F3 12:=D3J 12:=F2L 12:=F3 12:=D3J)
+// b9 conf=M triplets inferred from sums

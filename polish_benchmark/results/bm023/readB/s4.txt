@@ -1,0 +1,14 @@
+key 0
+meter 3/4
+bar 12
+  a: 4:=C6 16:=C6 16:=G5 16:=A5 16:=B5 16:=C6 16:=D6 16:=E6 16:=C6
+  b: 8:=C3 8:=G3 8:=D4+=F4 8:=G3 8:=D4+=F4 8:=G3
+// b12 conf=L chord D4+F4 from ledger reading, pitches uncertain
+bar 13
+  a: 8.:=B5 16:=D6 8.:=F6 16:=G5 16:=F#5 16:=G5 16:=A5 16:=B5
+  b: 8:=G2 8:=G3 8:=D4+=F4 8:=G3 8:=D4+=F4 8:=G3
+// b13 conf=L chord D4+F4 from ledger reading, pitches uncertain
+bar 14
+  a: 8.:=C6 16:=D6 8:=E6 8:=G6 8:=F6 8:=D6
+  b: 16:=C3 16:=G3 16:=E3 16:=G3 16:=C3 16:=G3 16:=E3 16:=G3 16:=B2 16:=G3 16:=D3 16:=G3
+// b14 conf=H

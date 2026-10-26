@@ -1,0 +1,18 @@
+key 2#
+meter 4/4
+bar 15
+  a: 4:=D4+=F4+=B4' 4:=D4+=F4+=B4' 8:=E4+=G4+=C5L (8:=A4 8:=F4 8:=G4J
+  b: 4:=B2' 4:=B3' 4:=A2' 4:=A3'
+// b15 conf=M third chord heads read one step above chords 1-2
+bar 16
+  a: 8:=E4L 8:=F4 8:=D4 8:=E4J) 4:=D4+=A4' 4:=D4+=A4+=D5'
+  b: 4:=G2' 4:=G3' 4:=F2' 4:=F3'
+// b16 conf=H
+bar 17
+  a: 4:=D4+=A4+=C5' 4:=D4+=G4+=B4' 8:=B3+=F4+=A4L 8:=G4+=B4 8:=F4+=A4 8:=E4+=G4J
+  b: 4:=G2' 4:=G3' 4:=C2' 4:=C3'
+// b17 conf=M chord 1 top head C5 vs B4
+bar 18
+  a: 8:=D4+=F4L 8:=E4+=G4 8:=F4+=A4 8:=G4+=B4J 8:=A4+=C5L 8:=B4+=D5 8:=C5+=E5 8:=D5+=F5J
+  b: 4:=D2' 4:=D4' 4:=A3' 4:=F3'
+// b18 conf=M

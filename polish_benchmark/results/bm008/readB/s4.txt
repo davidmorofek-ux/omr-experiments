@@ -1,0 +1,15 @@
+key 2#
+meter 4/4
+bar 4
+  a: 8:=C5 8:=B4 24:=B4 24:=B4 24:=B-4 24:=A4 24:=G#4 24:=Gn4 4:=F4 28:=F4 28:=F4 28:=Fn4 28:=E4 28:=E-4 28:=D4 28:=C4
+  b: 20r 20:=G2 20:=G3 20:=D4 20:=G4 4r 16r 16:=D2 16:=D3 16:=A3 4r
+// b4 conf=M second part; 7 group read as 7 in time of 4; rests B/D read as quarter rests
+bar 5
+  a: 4:=Cn4[ 20:=C4] 20:=C4 20:=C4 20:=C4 20:=C4 32:=C4; 32:=D4 32:=C4 32:=D4 32:=E4 32:=D4 32:=C4 32:=B3 32:=B3 32:=D4 32:=C4 32:=B3
+  b: 20r 20:=E1 20:=E2 20:=Cn3 20:=A#3 4:=G4 4r
+// b5 conf=L cadenza; treble sums to 7/8 as printed; G4 duration and ledger counts uncertain
+bar 6
+  a: 1r
+  b1: 4:=B3 4:=A#3 2:=E3+=F3+=A3+=D4
+  b2: 2r 2:=F2
+// b6 conf=L treble staff empty (1r added to fill); chord of 5 ovals uncertain; second voice guessed

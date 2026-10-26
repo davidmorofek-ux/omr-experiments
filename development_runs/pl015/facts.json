@@ -1,0 +1,222 @@
+{
+ "key": "5#",
+ "meter": "2/4",
+ "meter_printed": false,
+ "tuplets": "none",
+ "notes": "Piano, brace; key sharps F C G D (inferred meter 2/4: bass eighth rest + three eighths per bar). Dynamics p, pp, hairpins. No repeats, no clef changes.",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 535,
+     "kind": "single"
+    },
+    {
+     "x": 770,
+     "kind": "single"
+    },
+    {
+     "x": 1030,
+     "kind": "single"
+    },
+    {
+     "x": 1268,
+     "kind": "single"
+    },
+    {
+     "x": 1555,
+     "kind": "single"
+    },
+    {
+     "x": 1875,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 593,
+     "kind": "single"
+    },
+    {
+     "x": 862,
+     "kind": "single"
+    },
+    {
+     "x": 1177,
+     "kind": "single"
+    },
+    {
+     "x": 1550,
+     "kind": "single"
+    },
+    {
+     "x": 1875,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 567,
+     "kind": "single"
+    },
+    {
+     "x": 827,
+     "kind": "single"
+    },
+    {
+     "x": 1090,
+     "kind": "single"
+    },
+    {
+     "x": 1353,
+     "kind": "single"
+    },
+    {
+     "x": 1617,
+     "kind": "single"
+    },
+    {
+     "x": 1875,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 555,
+     "kind": "single"
+    },
+    {
+     "x": 897,
+     "kind": "single"
+    },
+    {
+     "x": 1172,
+     "kind": "single"
+    },
+    {
+     "x": 1565,
+     "kind": "single"
+    },
+    {
+     "x": 1878,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 565,
+     "kind": "single"
+    },
+    {
+     "x": 768,
+     "kind": "single"
+    },
+    {
+     "x": 1008,
+     "kind": "single"
+    },
+    {
+     "x": 1268,
+     "kind": "single"
+    },
+    {
+     "x": 1622,
+     "kind": "single"
+    },
+    {
+     "x": 1880,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  }
+ ]
+}

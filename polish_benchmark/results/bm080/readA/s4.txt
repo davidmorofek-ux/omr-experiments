@@ -1,0 +1,17 @@
+key 5#
+meter 4/4
+bar 10
+  a1: (4:=F5] 4:=E5 4:=D5 4:=C5
+  a2: <cresc.> 12:=F4L 12:=B#4 12:=G4J 12:=E4L 12:=C5 12:=G4J 12:=D4L 12:=G4 12:=F4J 12:=C4L 12:=G4 12:=E4J
+  b: (12:=C3L 12:=D4 12:=G3J 12:=C3L 12:=C4 12:=G3J 12:=D3L 12:=G3 12:=D3J 12:=E3L 12:=G3 12:=E3J
+// b10 conf=M tie into F5 at start; B#4 sharp printed; bass beat 1 middle D4 above ledger
+bar 11
+  a1: 4:=B4 4:=An4 4:=G4 4:=F4)
+  a2: 12:=B3L 12:=E#4 12:=C4J 12:=An3L 12:=F4 12:=C4J 12:=G3L 12:=C4 12:=B3J 12:=F3L 12:=C4 12:=A3J
+  b: 12:=F2L 12:=G3 12:=C3J 12:=F2L 12:=F3 12:=C3J 12:=G2L 12:=C3 12:=G2J 12:=A2L 12:=C3 12:=A2J
+// b11 conf=M lower treble ledger-line heads in dense groups
+bar 12
+  a1: (4:=En4 4:=D4 4:=An4 4:=G4)
+  a2: <"espress."> 12:=En3L 12:=B#3 12:=G3J 12:=D3L 12:=B3 12:=G3J 12:=An3L 12:=D4 12:=B3J 12:=G3L 12:=D4 12:=B3J
+  b: 12:=G2) 12r 12r (12:=G2L 12:=D2J 12:=G1L 12:=G2 12:=D2J 12:=G1L 12:=G2 12:=D2J)
+// b12 conf=L unresolved-sum bass: printed flagged G2, two 8th rests, G2 D2, then two triplet groups; one triplet slot short

@@ -1,0 +1,262 @@
+{
+ "key": "6-",
+ "meter": "3/4",
+ "meter_printed": false,
+ "tuplets": "Printed 3: S6 treble bar 4 (two groups, x about 1360 and 1500) and S6 bass bars 1 and 2 (3 under the groups at x about 405 and 703). Possible unmarked fast groups: S4 bass bars 1,3,4 and S3 bass bar 5 (rising runs of 6-7 notes), check beaming.",
+ "notes": "Key 5 flats B E A D G (confirmed zoom). No time signature printed, 3/4 inferred (S1 bar 1 is a dotted half). Tempo words: a tempo (S1), molto espress. (S2), dolce (S3, S5), dimin. (S4), animato (S6). Clef changes: S1 bass staff changes to G2 in bar 3 (x about 1112, just before bar line 1146) and stays treble to system end; S4 bass staff has a G2 clef at the very end of bar 5 (x about 2027) and S5 bass staff starts in G2 then changes back to F4 at x about 676 just before first bar line 693. Page starts with page number 8. No repeats, no multi-bar rests. S6 has two bar lines missed by the script at x 553 and 857. [orchestrator zoom: key 6-]",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 543,
+     "kind": "single"
+    },
+    {
+     "x": 810,
+     "kind": "single"
+    },
+    {
+     "x": 1146,
+     "kind": "single"
+    },
+    {
+     "x": 1450,
+     "kind": "single"
+    },
+    {
+     "x": 1775,
+     "kind": "single"
+    },
+    {
+     "x": 2046,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 576,
+     "kind": "single"
+    },
+    {
+     "x": 853,
+     "kind": "single"
+    },
+    {
+     "x": 1152,
+     "kind": "single"
+    },
+    {
+     "x": 1454,
+     "kind": "single"
+    },
+    {
+     "x": 1688,
+     "kind": "single"
+    },
+    {
+     "x": 2047,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 546,
+     "kind": "single"
+    },
+    {
+     "x": 797,
+     "kind": "single"
+    },
+    {
+     "x": 1057,
+     "kind": "single"
+    },
+    {
+     "x": 1363,
+     "kind": "single"
+    },
+    {
+     "x": 1785,
+     "kind": "single"
+    },
+    {
+     "x": 2048,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 632,
+     "kind": "single"
+    },
+    {
+     "x": 884,
+     "kind": "single"
+    },
+    {
+     "x": 1280,
+     "kind": "single"
+    },
+    {
+     "x": 1662,
+     "kind": "single"
+    },
+    {
+     "x": 2051,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 693,
+     "kind": "single"
+    },
+    {
+     "x": 1108,
+     "kind": "single"
+    },
+    {
+     "x": 1457,
+     "kind": "single"
+    },
+    {
+     "x": 1790,
+     "kind": "single"
+    },
+    {
+     "x": 2053,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bass staff starts in G2, F4 from x 676"
+  },
+  {
+   "system": 6,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "6-",
+   "barlines": [
+    {
+     "x": 555,
+     "kind": "single"
+    },
+    {
+     "x": 857,
+     "kind": "single"
+    },
+    {
+     "x": 1276,
+     "kind": "single"
+    },
+    {
+     "x": 1665,
+     "kind": "single"
+    },
+    {
+     "x": 2056,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bar lines at 555 and 857 not in script candidates"
+  }
+ ]
+}

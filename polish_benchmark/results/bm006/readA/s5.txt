@@ -1,0 +1,26 @@
+key 4#
+meter 2/4
+bar 29
+  a: (4:=B-4+=B-5 8:=Cn5+=Cn6L 8:=Dn5+=Dn6J
+  b: 16:=Dn4L 16:=Fn4 16:=D4 16:=A-3J 16:=D4L 16:=F4 16:=D4 16:=A3J
+// b29 conf=M half-length bar (8 sixteenths) as printed, meter likely 2/4
+bar 30
+  a: 8:=E-5+=E-6L 8:=Fn5+=Fn6 8.:=Gn5+=Gn6 16:=B-4+=B-5J)
+  b: 16:=E-4L 16:=Gn4 16:=E4 16:=Gn3+=B-3J 16:=G3L 16:=B3 16:=E4 16:=G4J
+// b30 conf=L lower 4th note: two ovals G3 and B-3, natural before G3 faint
+bar 31
+  a: (4:=B-4+=B-5 4:=A4[+=A5
+  b: 16:=Cn4L 16:=E-4 16:=C4 16:=F#3J 16:=C4L 16:=E4 16:=C4 16:=F3J
+// b31 conf=M dot after upper chord 2 ignored (beat alignment gives quarter); F#3 sign unsure
+bar 32
+  a: 4:=A4]+=A5 4:=A-4+=A-5)
+  b: 16:=Cn4L 16:=E-4 16:=C4 16:=F#3J 16:=C4L 16:=E4 16:=C4 16:=F3J
+// b32 conf=M
+bar 33
+  a: (4:=Gn4+=Gn5 8:=A4+=A5L 8:=B4+=B5J
+  b: <"crescendo-molto"> 16:=B3L 16:=En4 16:=B3 16:=Gn3J 16:=Fn3L 16:=G3 16:=B3 16:=E4J
+// b33 conf=M
+bar 34
+  a: 8:=Cn5+=Cn6L 8:=Dn5+=Dn6 8.:=E5+=E6) 16:=A4+=A5J
+  b: 16:=Cn4L 16:=E4 16:=C4 16:=Gn3J 16:=E3L 16:=G3 16:=C4 16:=E4J
+// b34 conf=M

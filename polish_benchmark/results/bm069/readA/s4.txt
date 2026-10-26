@@ -1,0 +1,20 @@
+key 0
+meter 3/8
+clef b F4 @21
+bar 18
+  a: 32:=Cn4L) (32:=B4 32:=D5 32:=C5J) 4:=E-6+=G5+=E-5^
+  b: 8:=A2 *clefG2 32r (32:=G#4L 32:=B4 32:=A4J 32:=C5L 32:=B4 32:=A4 32:=Gn4J
+  // b18 conf=M meter 3/8 (bar sums 3/8 not 4/4); chord E-6 G5 E-5 zoomed; sign before G4 read as sharp
+bar 19
+  a: 32r (32:=B4L 32:=D5 32:=C5J) 4:=B-5+=D5+=B-4^
+  b: 8:=F#4) 32r (32:=F4L 32:=A4 32:=G4J 32:=G4L 32:=Fn4 32:=E4 32:=D4J
+  // b19 conf=M lower staff treble clef
+bar 20
+  a1: 8r 8:=G5[^L 32:=G5] 32:=A4 32:=B4 32:=C5J
+  a2: 32r (32:=G#4L 32:=Bn4 32:=A4J) 8:=Gn4[+=A4[L 32:=G4]+=A4] 16.:=F#4+=D#4J
+  b: 8:=C#4) <"riten."> <"espress."> 32r (32:=C4L 32:=E4 32:=D4J 32:=D4L 32:=Cn4 32:=B3 32:=A3J)
+  // b20 conf=M zoomed: A4 head is upper-voice 32nd only (two dots for F#4 D#4); lower voice G4+A4 tied 8 then 32
+bar 21
+  a: <"a-tempo"> (4:=C4+=F#4+=D5 8:=G4+=B3)
+  b: 32r (32:=G2L 32:=A3 32:=G#3J 32:=B3L 32:=A3 32:=G3 32:=A3J) 8:=Gn2
+  // b21 conf=M bass clef from start of bar

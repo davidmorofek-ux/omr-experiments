@@ -1,0 +1,23 @@
+key 6-
+meter 3/4
+bar 29
+  a: 4:=F4+=B4+=D5+=F5 4:=F4+=F3 4:=F4+=F3
+  b: 4:=B2+=B1 6:=En3+=En2 12:=G3+=G2 4r
+// b29 conf=M bass triplet read as quarter-triplet + eighth-triplet to fill beat; F3 on 3rd ledger
+bar 30
+  a: 4:=F4+=An4+=E5+=F5 4:=F4+=F3 4:=F4+=F3
+  b: 4:=Cn3+=Cn2 6:=En3+=En2 12:=G3+=G2 4r
+// b30 conf=M chord head count in treble beat 1, triplet rhythm
+bar 31
+  a: 4:=F4+=Cn5+=F5 12:=F3 12:=Cn4 12:=F4 12:=F4 12:=C5 12:=F5
+  b: 4:=D3+=D2 4r 4:=E4+=F3[
+// b31 conf=M two unmarked triplet groups of eighths (needed to fill beats)
+bar 32
+  a: 12:=B4 12:=F4 12:=B4 12:=F5 12:=F5[ 12:=B5[ 4:=F5]+=B5]+=F6
+  b: 4:=D4+=F3] 4r 4:=D3+=D2
+// b32 conf=M
+bar 33
+  a: 8r 8:=G5+=E6 8:=A5+=F6 8:=G5+=E6 8:=F5+=D6 8:=E5+=Cn6
+  b1: 4:=Cn3+=Cn2 4:=B3 4:=E4
+  b2: 4r 2:=G3+=B3
+// b33 conf=L voice 2 hollow heads (half chord B3+G3) with unprinted beat-1 rest to sum

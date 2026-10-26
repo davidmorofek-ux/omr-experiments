@@ -1,0 +1,198 @@
+{
+ "key": "5#",
+ "meter": "4/4",
+ "meter_printed": false,
+ "tuplets": "none",
+ "notes": "No time signature printed; 4/4 inferred (S2 bars hold 4 quarters). S1 has 4 sharps (F C G D) in both staves, ends with a double bar then a key change (naturals cancelling F C G D A? then 2 sharps F C); S2 to S5 have 2 sharps (F C). Fermatas over and under the last chord of S1. Dynamics p in S2 and S3, crescendo/diminuendo hairpins. S1 first bass chord has naturals. No clef changes, no repeats, no multirests. Final bar of S5 is a thin-thick end bar. [orchestrator zoom: key 5# in S1, 2# from S2]",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "5#",
+   "barlines": [
+    {
+     "x": 597,
+     "kind": "single"
+    },
+    {
+     "x": 910,
+     "kind": "single"
+    },
+    {
+     "x": 1172,
+     "kind": "single"
+    },
+    {
+     "x": 1433,
+     "kind": "single"
+    },
+    {
+     "x": 1708,
+     "kind": "single"
+    },
+    {
+     "x": 1965,
+     "kind": "double"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "After the double bar at 1965 only the new key signature follows (naturals plus 2 sharps), no notes."
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2#",
+   "barlines": [
+    {
+     "x": 715,
+     "kind": "single"
+    },
+    {
+     "x": 1178,
+     "kind": "single"
+    },
+    {
+     "x": 1584,
+     "kind": "single"
+    },
+    {
+     "x": 2080,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2#",
+   "barlines": [
+    {
+     "x": 666,
+     "kind": "single"
+    },
+    {
+     "x": 1101,
+     "kind": "single"
+    },
+    {
+     "x": 1576,
+     "kind": "single"
+    },
+    {
+     "x": 2082,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2#",
+   "barlines": [
+    {
+     "x": 693,
+     "kind": "single"
+    },
+    {
+     "x": 1131,
+     "kind": "single"
+    },
+    {
+     "x": 1594,
+     "kind": "single"
+    },
+    {
+     "x": 2085,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2#",
+   "barlines": [
+    {
+     "x": 657,
+     "kind": "single"
+    },
+    {
+     "x": 1088,
+     "kind": "single"
+    },
+    {
+     "x": 1607,
+     "kind": "single"
+    },
+    {
+     "x": 2082,
+     "kind": "end"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  }
+ ]
+}

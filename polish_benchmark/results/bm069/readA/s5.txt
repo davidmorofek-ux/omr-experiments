@@ -1,0 +1,27 @@
+key 0
+meter 3/8
+clef b F4 @25
+bar 22
+  a: 8r
+  b: (8:=G3
+// b22 conf=M tail of bar split across systems (repeat start after clef)
+bar 23
+  a: 32r (32:=G4L 32:=B-5+=G5 32:=A5+=F5J 16:=G5+=E5')  16r 32r <"un-poco"> (32:=G5+=E5L 32:=F5+=D5 32:=E5+=C#5J
+  b: 8:=G2')  *clefG2 32r (32:=G3L 32:=E4+=C#4 32:=F4+=D4J 16:=G4+=E4') 16r
+// b23 conf=H
+bar 24
+  a1: 4.:=A5)
+  a2: 16:=A5L (32:=C#5 32:=D5J) <cresc.> (32:=D5L 32:=E5) (32:=E5 32:=F5J) (32:=F5L 32:=E5) (32:=E5 32:=D5J)
+  b1: 16r (16:=F3L 16:=F4 16:=C#4 16:=D4 16:=F4J
+  b2: 16r 16:=F3[ 4:=F3]
+// b24 conf=M staff b still treble; A5 shared by both voices
+bar 25
+  a: 32r (32:=F4L 32:=F5+=D5 32:=E5+=C5J 16:=D5+=B4')  16r 32r (32:=D5+=B4L 32:=C5+=A4 32:=B4+=G#4J
+  b: 8:=D3) 32r (32:=D3L 32:=B3+=G#3 32:=C4+=A3J 16:=D4+=B3') 16r
+// b25 conf=H
+bar 26
+  a1: 4.:=E5)
+  a2: 16:=E5L (32:=G#4 32:=A4J) (32:=A4L 32:=B4) (32:=B4 32:=C5J) (32:=C5L 32:=B4) (32:=B4 32:=A4J)
+  b1: 16r (16:=C3L 16:=C4 16:=G#3 16:=A3 16:=C4J
+  b2: 16r 16:=C3[ 4:=C3]
+// b26 conf=M

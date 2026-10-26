@@ -1,0 +1,7 @@
+
+MANUSCRIPT NOTES (this page is an 18th-century autograph in ink, not print)
+- Staff lines are faint and wavy; bar lines are hand drawn, may be slanted, short, or drawn through each staff separately (not across the gap). A note stem that is long can look like a bar line: a bar line has no note head attached.
+- Clef, key and meter are written only at the start of system 1 and stay in force on later systems unless a new clef is written. Fixed by the orchestrator (already checked by zoom): staff a = soprano clef C1 (C clef on the BOTTOM line, bottom line = C4, lines C4 E4 G4 B4 D5), staff b = bass clef F4 (old shape, the two dots surround the 4th line; lines G2 B2 D3 F3 A3). Key 3 flats (Bb Eb Ab), meter C = 4/4.
+- CROSSED-OUT material: notes, beams or whole passages struck through with diagonal or wavy strokes, or blotted, are deleted; ignore them and read the replacement written above, below or next to them. Side notes, numbers, letters or sketches in the margins or between systems (for example a lone letter above system 1) are NOT music.
+- Hand-drawn shapes vary: a quarter rest looks like a hook or "z", an eighth rest like a "7", 16th and 32nd rests are 7 with 2 or 3 flags; flats are small "b", naturals are often slanted; beams may be single strokes that do not touch every stem; dots may be blots. Small notes (appoggiaturas, grace notes) are written smaller with a flag.
+- Watch the strokes between the two staves of a system: notes there belong to whichever staff their stem and beam connect to.

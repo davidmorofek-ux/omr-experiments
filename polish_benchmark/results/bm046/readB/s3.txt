@@ -1,0 +1,29 @@
+key 2-
+meter 3/4
+bar 15
+  a: 2:=F5+=A5 8:=En5 8:=A4
+  b: 4:=A2 4:=A3+=C#4+=G4 4:=A3+=C4+=G4
+// b15 conf=L a chord has a dot (would be 3+1); meter looks 3/4 not 4/4
+bar 16
+  a1: 8:=D5 8r 4r 4r
+  a2: 8:=G#4 8:=B4 8:=A4 8:=En4 8:=Gn4 8:=F4
+  b: 4:=D2 2:=F3+=A3+=D4
+// b16 conf=M
+bar 17
+  a: 8:=En4 8:=G4 8:=F4 8:=En5 8:=G5 8:=F5
+  b: 8:=F3+=A3+=D4 8r 4r 4r
+// b17 conf=M
+bar 18
+  a1: 2.:=F5+=A5+=C6+=E6
+  a2: 4r 12r 12:=F4+=G3 12r 4:=D5+=D4
+  b: 8:=B1+=B2 8r 12:=En2+=En3 12r 12:=B2+=B3 4r
+// b18 conf=L triplet with cross-staff middle chord, pitches of middle chord unsure
+bar 19
+  a1: 2.:=D#5+=F#5+=A5+=C6
+  a2: 4r 12r 12:=A4+=B3 12r 4:=D5+=D4
+  b: 8:=D2+=D3 8r 12:=F#2+=F#3 12r 12:=B2+=B3 4r
+// b19 conf=L
+bar 20
+  a: 4r 16r 16:=Bn4 16:=C5 16:=E5 16:=F#5 16:=G5 16:=C6 16:=E6
+  b: 8:=E2+=E3 8r 2:=B3+=C4+=G4
+// b20 conf=M

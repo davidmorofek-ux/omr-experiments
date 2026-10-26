@@ -1,0 +1,18 @@
+key 6-
+meter 3/4
+bar 19
+  a: 4:=C#6+=C#5 4:=Dn6+=Dn5 4:=En6+=En5
+  b: 8:=Gn2 8:=C#3 8:=En3 8:=An3 8:=C#4 8:=A3
+bar 20
+  a: 4:=An5+=An4 q16:=C#6+=C#5 4:=Bn5+=Bn4 4:=A5+=A4
+  b: 4:=En4 4:=C#4+=Gn3 4:=C4+=G3
+  // b20 conf=M hollow ghost circle left of E4 head ignored
+bar 21
+  a: 2.:=En6+=An5+=En5
+  b: 8:=F#2 8:=An2 8:=Dn3 8:=F#3 8:=An3 8:=Dn4
+bar 22
+  a: 8:=E6+=A5+=E5 8:=Dn6 8:=G#5 8:=Bn5 8:=An5 8:=E#5
+  b: 4:=F#4 8:=F4 8r 4r
+bar 23
+  a: 2.:=G#5
+  b: 8:=Dn2 8:=Dn3 8:=F#3 8:=G#3 8:=Cn4 8:=F#4

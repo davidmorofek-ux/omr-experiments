@@ -1,0 +1,137 @@
+{
+ "reference": "dataset kern (btrkeks/polish-scores)",
+ "notes": {
+  "notes_ref": 299,
+  "notes_pred": 301,
+  "pitch_correct": 0.9933,
+  "exact": 0.9933,
+  "pitch_errors": 2,
+  "accidental_errors": 0,
+  "duration_errors": 0,
+  "missing": 0,
+  "extra": 2,
+  "cross_staff": 0,
+  "bars_ref": 22,
+  "bars_pred": 22,
+  "bar_length_errors": 0
+ },
+ "text": {
+  "raw": {
+   "CER": 0.0261,
+   "SER": 0.0329,
+   "LER": 0.1623
+  },
+  "normalised": {
+   "CER": 0.0155,
+   "SER": 0.0157,
+   "LER": 0.0489
+  }
+ },
+ "marks": {
+  "slur": {
+   "ref": 69,
+   "pred": 69,
+   "correct": 54,
+   "precision": 0.783,
+   "recall": 0.783,
+   "f1": 0.783
+  },
+  "tie": {
+   "ref": 15,
+   "pred": 12,
+   "correct": 12,
+   "precision": 1.0,
+   "recall": 0.8,
+   "f1": 0.889
+  },
+  "beam": {
+   "ref": 131,
+   "pred": 130,
+   "correct": 130,
+   "precision": 1.0,
+   "recall": 0.992,
+   "f1": 0.996
+  }
+ },
+ "error_kinds": {
+  "pitch": 2,
+  "extra": 2
+ },
+ "per_bar": {
+  "3": {
+   "mark:slur": 1
+  },
+  "5": {
+   "mark:slur": 4
+  },
+  "7": {
+   "mark:slur": 1
+  },
+  "9": {
+   "mark:slur": 3
+  },
+  "10": {
+   "pitch": 1,
+   "mark:slur": 1
+  },
+  "11": {
+   "mark:slur": 1
+  },
+  "12": {
+   "mark:slur": 2,
+   "mark:tie": 1
+  },
+  "13": {
+   "mark:tie": 2,
+   "mark:slur": 2
+  },
+  "14": {
+   "mark:slur": 2
+  },
+  "17": {
+   "extra": 2,
+   "mark:slur": 4,
+   "mark:beam": 1
+  },
+  "18": {
+   "mark:slur": 5
+  },
+  "20": {
+   "pitch": 1,
+   "mark:slur": 1
+  },
+  "21": {
+   "mark:slur": 3
+  }
+ },
+ "examples": [
+  [
+   "10",
+   "1",
+   "pitch -2 steps",
+   "B4",
+   "G#4"
+  ],
+  [
+   "17",
+   "1",
+   "extra",
+   "A4",
+   "1"
+  ],
+  [
+   "17",
+   "1",
+   "extra",
+   "C#5",
+   "1"
+  ],
+  [
+   "20",
+   "1",
+   "pitch +1 steps",
+   "C#4",
+   "D4"
+  ]
+ ]
+}

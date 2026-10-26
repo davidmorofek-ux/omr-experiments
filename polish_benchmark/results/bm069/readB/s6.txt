@@ -1,0 +1,22 @@
+key 0
+meter 3/8
+clef b F4 @30
+bar 27
+  a: 32r 32:=G#5 32:=C6 32:=A5 4:=Gn5+=D6+=Gn6
+  b1: 8:=B2 *clefG2 32r 32:=B-4 32:=D#5 32:=F5 32:=E5 32:=D5 32:=E5 32:=Dn5
+  b2: 8r 32r 16.:=B-4 8:=B4
+// b27 conf=M two voices in b, bar is 3/8 as printed (12 x 32nd), page fact says 4/4
+bar 28
+  a: 32r 32:=F#5 32:=A5 32:=G5 4:=Fn5+=Cn6+=Fn6
+  b1: 8:=C#5+=A#4 32r 32:=A-4 32:=C5 32:=E5 32:=D5 32:=C5 32:=D5 32:=Cn5
+  b2: 8r 32r 16.:=A-4 8:=A4
+// b28 conf=M chord accidentals (naturals a, sharps b) read from glyphs
+bar 29
+  a1: 32r 32:=E5 32:=G5 32:=F5 16:=C#5+=E#5+=B-5 16:=Cn5+=E-5+=A5 32:=A-5 32:=D5 32:=En5 32:=F5
+  a2: 4r 32:=D5+=B4 16.:=A-4+=B4
+  b: 8:=B4+=G4 32r 16:=G4 32:=F#4 32:=F4 32:=Fn4 32:=E4 32:=D4
+// b29 conf=L second voice in a and chord accidentals unclear
+bar 30
+  a: 4:=G5+=B4+=F4 8:=C5+=E4
+  b: *clefF4 32r 32:=C3 32:=D4 32:=C#4 32:=E4 32:=D4 32:=C4 32:=D4 8:=Cn3
+// b30 conf=L printed bar line inside the last segment (bar 30), final flags look double (16th?) but sum needs 8th

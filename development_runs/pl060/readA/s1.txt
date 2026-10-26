@@ -1,0 +1,27 @@
+key 6-
+meter 3/4
+clef b G2 @4
+bar 1
+  a: <p> 2.:=C4
+  b: 4:=A1 (8:=G3L 8:=E3J 4:=E4
+// b1 conf=H
+bar 2
+  a: (2.:=G4+=C5+=G5
+  b: 4:=E4) (8:=C4L 8:=A3J 4:=E4)
+// b2 conf=H
+bar 3
+  a: 4:=F4+=C5+=F5) 8.r <p> 16:=A5 4:=E5[+=A5+=E6
+  b: 4:=D2 (8:=D3L 8:=F3 8:=C4 8:=F4J
+// b3 conf=M flag on A5 read as 16th (double flag); bass G2 clef sign after last note, applied from bar 4
+bar 4
+  a: 8.:=E5]+=A5+=E6L 16:=A5J (4..:=D5+=A5+=D6) (16:=F5
+  b: 4:=C5) (4:=D4' 4:=C5')
+// b4 conf=M double dots on second chord, 16th final; b in treble
+bar 5
+  a: 4..:=C5+=F5+=C6) 16:=B4+=G5+=B5 4:=B-4[+=G-5[+=B-5[
+  b: 4:=E4 (8:=B5L 8:=G5J 4:=E6)
+// b5 conf=M last chord tied into bar 6
+bar 6
+  a: 4:=B-4]+=G-5]+=B-5] (4:=C5+=C6' 4:=Cn5+=Cn6')
+  b: 4:=E4 (4:=B5+=F6' 4:=B5+=Fn6')
+// b6 conf=M naturals on C in a; natural on F6 in b

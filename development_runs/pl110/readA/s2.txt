@@ -1,0 +1,25 @@
+key 6-
+meter 3/4
+bar 6
+  a: 4:=F4+=C-5+=F5 12:=F3L 12:=C4 12:=F4J 12:=F4L 12:=C5 12:=F5J
+  b: 4:=Dn2+=Dn3 4r (4:=A3+=B3+=C-4
+// b6 conf=M triplet groups unprinted 3, bass chord 3 heads
+bar 7
+  a: 12:=E5L 12:=E4 12:=B4J (12:=E5L 12:=E5 12:=B5[J 4:=E5+=B5]+=E6)
+  b: 4:=B3+=G3) 4r 4:=G2+=G3
+// b7 conf=M
+bar 8
+  a: 8r (8:=A5+=F-6L 8:=B5+=G6) 8:=A5+=F6 8:=G5+=E6 8:=F-5+=D6J
+  b1: <p> 4:=D-2+=D-3 (4:=B3 4:=E-4)
+  b2: 4r 2:=A3
+// b8 conf=M
+bar 9
+  a: 4:=E5[+=C6[ 8.:=E5]+=C6]L 16:=E5+=C6J 4:=C5+=A5
+  b1: 4:=E2+=E3 (4:=C4 4:=E4)
+  b2: 4r 2:=C4+=A3
+// b9 conf=M
+bar 10
+  a: 8r (8:=D5+=B5L 8:=E5+=C6) 8:=D5+=B5 8:=C5+=A5 8:=B4+=Gn5J
+  b1: 4:=E2+=E3 (4:=Gn3 4:=D4)
+  b2: 4r 2:=G3+=E3
+// b10 conf=M

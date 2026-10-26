@@ -1,0 +1,27 @@
+key 0
+meter 2/4
+bar 18
+  a: (8:=A4L 8:=B4J) 8:=C5 (16:=E5L 16:=D5J)
+  b: <"leggiero"> 4r (q16:=F5 8:=F5+=C6) 8r
+  c: 8:=C3'L 8:=A3+=F4'J 8:=C3'L 8:=A3+=F4'J
+// b18 conf=M grace pitch and C6 chord top
+bar 19
+  a: (8:=C5L 8:=B4J) 8:=A4 8:=G4
+  b: 4r (q16:=F5 8:=F5+=D6) 8r
+  c: 8:=C3'L 8:=G3+=F4'J 8:=C3'L 8:=G3+=F4'J
+// b19 conf=M
+bar 20
+  a: 4:=C5 8:=G5 8:=G5
+  b: 4r (q16:=E5 8:=E5+=G6) 8r
+  c: 8:=C3'L 8:=G3+=E4'J 8:=C3'L 8:=G3+=E4'J
+// b20 conf=M chord top G6 on 4 ledgers
+bar 21
+  a: 4:=G5 8:=E5 8:=D5
+  b: 16r 16:=C5L 16:=C6 16:=C5[J 8:=C5]+=C6 8r
+  c: 8:=E3'L 8:=C4+=G4'J 8:=E3'L 8:=C4+=B-4'J
+// b21 conf=M
+bar 22
+  a: 4:=C5 4:=F5
+  b: 8r 16:=C5[L 16:=C5]+=C6J 8r 16:=C5[L 16:=C5]+=C6J
+  c: 8:=F3'L 8:=C4+=A4'J 8:=A3'L 8:=C4+=F4'J
+// b22 conf=M

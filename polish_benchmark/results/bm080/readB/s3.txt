@@ -1,0 +1,17 @@
+key 5#
+meter 4/4
+bar 7
+  a1: 4:=B3+=E4+=Gn4+=B4 4:=B6 4:=B5 4:=B4
+  a2: 4r 16:=E6 16:=Gn6 16:=E6 16:=B5 16:=E5 16:=Gn5 16:=E5 16:=B4 16:=E4 16:=Gn4 16:=E4 16:=B3
+  b: 16:=C2 16:=E3 16:=B2 16:=Gn2 8:=C2 8r 4:=C3+=Gn3+=B3+=E4 4r
+// b7 conf=M 8va under beat 2 group only (line ends before 2nd B5); G5n written explicitly as the natural printed on G5 applies on staff; chord ovals B3 E4 G4 B4 counted
+bar 8
+  a1: 4r 4:=B3+=B4 4:=An3+=An4 4:=Gn3+=Gn4
+  a2: 8:=B4 8r 2.:=E4
+  b: 16r 16:=E4 16:=B3 16:=Gn3 16:=C3 16:=E3 16:=B2 16:=Gn2 16:=C2 16:=E3 16:=B2 16:=G2 16:=C2 16:=E3 16:=B2 16:=G2
+// b8 conf=M first bass head E4 vs F4 on ledger line judged E4
+bar 9
+  a1: 4:=F3+=F4 4r 2:=F5
+  a2: 4r 4r 12:=F4 12:=D5 12:=An4 12:=F4 12:=D5 12:=A4
+  b: 12:=B#1 12:=D3 12:=An2 12:=B1 12:=A2 12:=D3 12:=B#2 12:=D4 12:=An3 12:=B2 12:=D4 12:=A3
+// b9 conf=M triplet eighths inferred from sums (no 3 seen); B#1 sharp printed before head below 2 ledger lines; rest could be 8th with dotted chord

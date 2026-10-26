@@ -1,0 +1,27 @@
+key 6-
+meter 3/4
+bar 1
+  a: 2.:=C4
+  b: 4:=A1 8:=G3 8:=E3 4:=E4
+// b1 conf=M bass A1 quarter assumed, dot not visible
+bar 2
+  a: 2.:=G5+=C5+=G4
+  b: 4:=E4 8:=C4 8:=A3 4:=E4
+// b2 conf=H
+bar 3
+  a: 4:=F5+=C5+=F4 8.r 16:=A5 4:=E6[+=A5[+=E5[
+  b: 4:=D2 8:=D3 8:=F3 8:=C4 8:=F4
+// b3 conf=M dotted 8th rest + 16th inferred to fill beat 2
+clef b G2 @4
+bar 4
+  a: 8.:=E6]+=A5]+=E5] 16:=A5[ 4..:=D6+=A5]+=D5 16:=F5
+  b: 4:=C5 4:=D4 4:=C5
+// b4 conf=M
+bar 5
+  a: 4..:=D6+=F5+=C5 16:=B5+=G5+=B4 4:=B5[+=G5[+=B4[
+  b: 4:=E4 8:=B5 8:=G5 4:=E6
+// b5 conf=M
+bar 6
+  a: 4:=B5]+=G5]+=B4] 4:=C6+=C5 4:=Cn6+=Cn5
+  b: 4:=E4 4:=F6+=B5 4:=Fn6+=B5
+// b6 conf=L naturals placement unsure in b

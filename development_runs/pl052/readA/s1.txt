@@ -1,0 +1,37 @@
+key 0
+meter 2/4
+bar 1
+  a: <"a-tempo"> 4:=E5 8:=C5 8:=B4
+  b: <"a-tempo"> <"leggiero"> 4r q16:=E5 8:=E5+=G5 8r
+  c: 8:=C3L 8:=G3+=E4J 8:=C3L 8:=G3+=E4J
+// b1 conf=M chord/grace pitches
+bar 2
+  a: (8:=A4L 8:=B4J) 8:=C5 (16:=E5L 16:=D5J)
+  b: 4r q16:=F5 8:=F5+=C6 8r
+  c: 8:=C3L 8:=A3+=F4J 8:=C3L 8:=A3+=F4J
+// b2 conf=M
+bar 3
+  a: (8:=C5L 8:=B4J) 8:=A4 8:=G4
+  b: 4r q16:=F5 8:=F5+=D6 8r
+  c: 8:=C3L 8:=G3+=F4J 8:=C3L 8:=G3+=F4J
+// b3 conf=M
+bar 4
+  a: 4:=C5 8:=G5 8:=G5
+  b: 4r q16:=E5 8:=E5+=G6 8r
+  c: 8:=C3L 8:=G3+=E4J 8:=C3L 8:=G3+=E4J
+// b4 conf=M
+bar 5
+  a: 4:=G5 8:=E5 8:=D5
+  b: 16r 16:=C5L 16:=C6 16:=C5[J 8:=C5]+=C6 8r
+  c: 8:=E3L 8:=C4+=G4J 8:=E3L 8:=C4+=B-4J
+// b5 conf=M
+bar 6
+  a: 4:=C5 4:=F5
+  b: 8r 16:=C5[L 16:=C5]+=C6J 8r 16:=C5[L 16:=C5]+=C6J
+  c: 8:=F3L 8:=C4+=A4J 8:=A3L 8:=C4+=F4J
+// b6 conf=M
+bar 7
+  a: 8:=E5 (16:=D5L 16:=F5J) 8:=E5 8:=D5
+  b: 8r 16:=G5[L 16:=G5]+=G6J 8r 16:=G5[L 16:=G5]+=G6J
+  c: 8:=G3L 8:=C4+=E4J 8:=G3L 8:=B3+=F4J
+// b7 conf=L tile cropped at right; last b 16th inferred, c chords unclear

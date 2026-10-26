@@ -1,0 +1,198 @@
+{
+ "key": "3#",
+ "meter": "3/4",
+ "meter_printed": true,
+ "tuplets": "none",
+ "notes": "Piano, brace. Key F#,C#,G#. Lento e molto espressivo, ben legato, cresc. poco a poco, dimin. Meter printed in S1 only. No clef changes, repeats or multirests. S1 bar 4 and S4 bar 4 end at the right end line.",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "3#",
+   "barlines": [
+    {
+     "x": 935,
+     "kind": "single"
+    },
+    {
+     "x": 1341,
+     "kind": "single"
+    },
+    {
+     "x": 1744,
+     "kind": "single"
+    },
+    {
+     "x": 2152,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "3#",
+   "barlines": [
+    {
+     "x": 738,
+     "kind": "single"
+    },
+    {
+     "x": 1089,
+     "kind": "single"
+    },
+    {
+     "x": 1442,
+     "kind": "single"
+    },
+    {
+     "x": 1794,
+     "kind": "single"
+    },
+    {
+     "x": 2155,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "3#",
+   "barlines": [
+    {
+     "x": 828,
+     "kind": "single"
+    },
+    {
+     "x": 1274,
+     "kind": "single"
+    },
+    {
+     "x": 1704,
+     "kind": "single"
+    },
+    {
+     "x": 2152,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "3#",
+   "barlines": [
+    {
+     "x": 835,
+     "kind": "single"
+    },
+    {
+     "x": 1269,
+     "kind": "single"
+    },
+    {
+     "x": 1716,
+     "kind": "single"
+    },
+    {
+     "x": 2146,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "3#",
+   "barlines": [
+    {
+     "x": 738,
+     "kind": "single"
+    },
+    {
+     "x": 1089,
+     "kind": "single"
+    },
+    {
+     "x": 1442,
+     "kind": "single"
+    },
+    {
+     "x": 1794,
+     "kind": "single"
+    },
+    {
+     "x": 2145,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  }
+ ]
+}

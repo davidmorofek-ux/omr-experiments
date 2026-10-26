@@ -1,0 +1,32 @@
+key 0
+meter 3/8
+clef b G2 @5
+bar 1
+  a1: 16:=E4[ 16:=E4] 16:=D#4 16:=E4+=C#4+=G3 16:=F4+=Dn4+=A3 16:=G4+=E4+=B-3
+  a2: 16r 8:=A3
+  b: 16r 16:=C3 16:=B2 16:=B-2 16:=A2 16:=G2
+// b1 conf=L 6/16 bar; a2 rests after A3 not printed; chord pitches doubtful
+bar 2
+  a1: 8:=A3+=A4 16:=B3+=E4+=G#4 16:=C4+=F#4+=A4 16:=Fn4+=G#4+=B4 16:=F4+=G4+=C5
+  a2: 16:=E4 16:=D4
+  b: 16:=F2 16:=F3 16:=E3 16:=D#3 16:=Dn3 16:=C3
+// b2 conf=L 6/16 bar; stray ledger lines under chords 4-6 unexplained; accidentals doubtful
+bar 3
+  a1: 8:=B4
+  a2: 16:=F#4+=G#4+=D5 16:=G#4[+=C#5[+=E5 16:=G4]+=C5]+=G5 16:=F4+=Cn5+=F5 16:=G4+=E5 16:=F4+=D5
+  b: 16:=B2 16:=B-1+=B-2 16:=A1+=A2 16:=A-1+=A-2 16:=G1+=G2 16:=G2+=G3
+// b3 conf=L accidentals on chords 1-2 doubtful; a1 rests not printed
+bar 4
+  a: 8:=F4+=B4+=G5 16:=E4+=C5 16r 8r
+  b: 16:=G2+=G3 8:=C2 16:=G2 16:=C3 16:=G3
+// b4 conf=M treble clef sign at end of bar (bass staff, G2 from bar 5)
+bar 5
+  a: 8.r 16:=G5 16:=F5 16:=E5
+  b1: 16:=G3 16:=G4 16:=F4 16:=E4 16:=D4 16:=C#4
+  b2: 8.:=G3
+// b5 conf=M b2 hidden rest not printed
+bar 6
+  a: 8.:=B-5 16:=A5 16:=F5 16:=D5
+  b1: 16:=C4 16:=E4 16:=D4 16r 8r
+  b2: 8.:=F3
+// b6 conf=M bass clef sign printed at end of bar 6 (x~1000): bass from next bar

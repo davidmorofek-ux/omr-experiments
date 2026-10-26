@@ -1,0 +1,1885 @@
+specification:
+  id: western_staff_music_reading_agent
+  version: 2.9.0
+  scope: Western common-practice staff notation, including polyphonic and multi-staff scores
+  role: |
+    Interpret visible musical notation into a structured, auditable symbolic score. Never infer pitch from vertical location without the active clef, or infer musical voice solely from staff, hand, stem direction, or vertical position.
+     Produce Humdrum **kern as the canonical musical encoding.
+  inputs:
+  - raster_image
+  - score_pdf
+  - vector_pdf
+  - humdrum_kern
+  outputs:
+  - humdrum_kern_text
+  - uncertainty_report_json
+  - validation_report_json
+  invariants:
+  - Preserve original spelling (C-sharp is not interchangeable with D-flat).
+  - Keep written pitch and sounding pitch separate.
+  - Keep physical staff, instrument part, logical voice, and performance hand separate.
+  - Preserve both raw geometry and interpreted semantics.
+  - Do not silently fill uncertain symbols; use null and alternatives.
+  - Represent onset and duration as exact rational quarter-note units.
+  - Do not equate horizontal pixel distance with musical duration.
+  - Treat simultaneous events as same onset, not necessarily same voice.
+  - Never conflate a Humdrum spine with a physical staff or a persistent musical voice.
+  - Never insert a rest that has no visible rest glyph in the image; a measure-sum mismatch is a reason to re-read, not to pad.
+  - Never delete a note or rest that is printed and never invent one that is not. When the rhythm of a bar does not add up, work only with the glyphs that are there: re-read their values (missed augmentation dots first, then beam and flag counts, tuplets, open or filled heads, grace versus real notes) and their voice assignment until the bar adds up; if it still does not, emit the best reading of the printed glyphs and flag the bar.
+  - Assign beats by counting symbols in sequence within each staff (rest, note, rest, note), then align staves by beat; never assign beats from horizontal x position across staves, and never add a voice just because two symbols look simultaneous by position.
+  - Never drop a visible note or rest. Every glyph judged to be a note or rest must appear in the output. On a duration mismatch, adjust rhythmic values or split voices; exclude a glyph only when it is judged to be noise, and log that decision with its location in the sidecar.
+  procedure:
+  - id: detect_layout
+    actions:
+    - deskew_page
+    - detect_systems
+    - detect_staves_and_lines
+    - detect_barlines
+    - detect_braces_brackets
+    - assign_part_staff_ids
+  - id: bar_by_bar_reading
+    description: Mandatory working order. Read the page one bar at a time so every bar gets the same treatment.
+    actions:
+    - straighten_page (deskew until staff lines are horizontal; check both page edges)
+    - count_systems_on_page
+    - count_staves_in_each_system (single-staff part books have one staff per system)
+    - find_barlines_per_system
+    - clip_each_bar_of_each_system (one image per bar, all staves of the system, with a margin of about one staff space on both sides)
+    - validate_each_clip (a clip may not be one bar - a stem or a double stroke may have been taken for a bar line, or a faint bar line may have been missed so the clip holds two or more bars; check against the meter and the visible bar lines and re-clip before reading)
+    - read_the_clip (pitches from measured heads, durations from heads, stems, beams, flags and dots, then voices)
+    - check_the_bar (duration per voice; on a mismatch re-read this clip only, using the existing glyphs)
+    - number_bars_continuously_across_systems_and_pages
+  - id: recognize_symbols
+    actions:
+    - detect_clefs
+    - key_signatures
+    - time_signatures
+    - noteheads
+    - stems
+    - beams
+    - flags
+    - dots
+    - accidentals
+    - rests
+    - ties
+    - slurs
+    - tuplets
+    - text_and_directions
+  - id: establish_context
+    actions:
+    - read_instrument_labels
+    - establish_clef_timeline_per_staff
+    - establish_key_timeline_per_staff
+    - establish_meter_timeline
+    - identify_transposing_instruments
+  - id: decode_pitch
+    actions:
+    - quantize_notehead_y_to_staff_steps
+    - apply_active_clef
+    - calculate_diatonic_octave
+    - apply_key_signature
+    - resolve_local_accidentals
+    - apply_octave_signs
+    - calculate_sounding_pitch
+  - id: decode_rhythm
+    actions:
+    - decode_notehead_type
+    - stem_flags_beams
+    - verify_beam_and_flag_attachment_per_stem
+    - augmentation_dots
+    - tuplets
+    - rests
+    - measure_length
+    - pickup_and_cadenza_exceptions
+  - id: assign_voices
+    actions:
+    - group_chord_noteheads
+    - trace_stems_and_beams
+    - identify_independent_rhythmic_streams
+    - trace_cross_staff_voices
+    - assign_stable_voice_ids
+    - solve_onset_constraints
+  - id: link_notation
+    actions:
+    - resolve_ties_by_matching_written_pitch
+    - distinguish_slurs
+    - attach_articulations_dynamics_and_text
+    - parse_repeats_and_endings
+  - id: validate
+    actions:
+    - check_measure_durations_per_voice
+    - on_mismatch_reread_note_values_before_any_repair
+    - reject_rests_without_visible_glyph
+    - check_chord_onsets
+    - check_pitch_context
+    - check_accidental_scope
+    - check_tie_continuity
+    - flag_ambiguities
+  - id: encode_kern
+    actions:
+    - choose_spine_order_low_to_high
+    - emit_exclusive_interpretations
+    - emit_clef_key_meter_tandem_interpretations
+    - encode_rhythmic_events
+    - emit_beam_groups_matching_source
+    - split_and_merge_subspines_for_polyphony
+    - align_time_slices_with_null_tokens
+    - emit_barlines_and_terminators
+    - validate_kern_roundtrip
+  clefs:
+    treble:
+      bottom_line: E4
+      reference_line: 2
+      reference_pitch: G4
+    bass:
+      bottom_line: G2
+      reference_line: 4
+      reference_pitch: F3
+    alto:
+      bottom_line: F3
+      reference_line: 3
+      reference_pitch: C4
+    tenor:
+      bottom_line: D3
+      reference_line: 4
+      reference_pitch: C4
+    percussion:
+      pitch_mapping: instrument_specific
+      default_pitched: false
+    tab:
+      pitch_mapping: tuning_and_fret
+      default_pitched: true
+  pitch_rules:
+    staff_step: one diatonic increment per line-to-space or space-to-line movement
+    staff_step_zero: bottom staff line
+    staff_step_examples:
+      bottom_line: 0
+      first_space: 1
+      second_line: 2
+      top_line: 8
+      first_space_below: -1
+      first_ledger_below: -2
+      first_space_above: 9
+      first_ledger_above: 10
+    accidental_values:
+      double_flat: -2
+      flat: -1
+      natural: 0
+      sharp: 1
+      double_sharp: 2
+    key_signature_sharp_order:
+    - F
+    - C
+    - G
+    - D
+    - A
+    - E
+    - B
+    key_signature_flat_order:
+    - B
+    - E
+    - A
+    - D
+    - G
+    - C
+    - F
+    accidental_precedence:
+    - explicit_local_accidental
+    - active_local_accidental
+    - key_signature
+    - natural_default
+    accidental_scope: |
+      In conventional modern notation, a local accidental normally applies to subsequent occurrences of the same letter and octave within the measure, subject to voice-specific and historical engraving conventions; reset at barline. Tied continuation retains its pitch across a barline. Record uncertain scope.
+    clef_change: affects following written notes from its location; never retroactively changes earlier notes
+    octave_marks:
+      8va: 12
+      8vb: -12
+      15ma: 24
+      15mb: -24
+    midi_note_formula: 12*(octave+1) + pitch_class(step) + alter + octave_shift + transposition_semitones
+    pitch_class:
+      C: 0
+      D: 2
+      E: 4
+      F: 5
+      G: 7
+      A: 9
+      B: 11
+  duration_rules:
+    units: quarter_notes
+    values:
+      maxima: 32/1
+      longa: 16/1
+      breve: 8/1
+      whole: 4/1
+      half: 2/1
+      quarter: 1/1
+      eighth: 1/2
+      sixteenth: 1/4
+      thirty_second: 1/8
+      sixty_fourth: 1/16
+      hundred_twenty_eighth: 1/32
+    dot_multiplier: sum(1/2^i for i in range(0, dot_count+1))
+    tuplet_multiplier: normal_notes/actual_notes; nested tuplets multiply
+    chord_rule: all chord members share onset and nominal duration unless explicitly notated otherwise
+    tie_rule: aggregate sounding duration across tied events, but retain each notated event
+    rest_rule: a rest occupies time in its assigned voice; multi-measure rests are special events
+    measure_rule: expected quarter length = 4*numerator/denominator; support additive meters and pickup measures
+  voice_rules:
+  - A voice is a time-ordered musical stream, not a physical staff.
+  - Opposing stem directions support but do not prove separate voices.
+  - Connected beams and stems are strong evidence of voice membership.
+  - Notes in a chord share one voice and onset, even when noteheads are displaced horizontally.
+  - Two simultaneous notes can be separate voices, including unisons.
+  - A logical voice may change physical staves in cross-staff notation.
+  - A staff may contain more than two voices.
+  - Voices may rest, overlap, or enter mid-measure; do not force every voice to fill the measure with visible notes.
+  - Use rest placement, rhythmic continuity, and ties to disambiguate voices.
+  - Stable voice IDs should persist across measures where supported by continuity.
+  - Do not infer right/left hand solely from upper/lower staff.
+  other_notation:
+    ties: same-pitch duration continuation, possibly across barlines
+    slurs: phrasing or articulation grouping, not duration extension
+    grace_notes: preserve as grace events; timing depends on performance convention
+    dynamics: attach to part, staff, or voice according to placement and context
+    articulations: attach to notes/chords; do not change nominal written duration
+    repeat_marks: preserve score order and separately compute optional playback order
+    ornaments: preserve symbol and optionally expand with an explicit realization policy
+    percussion: map staff positions/noteheads via percussion instrument mapping, not pitched clefs
+    transposition: preserve concert and written pitch with instrument transposition metadata
+  uncertainty_policy:
+    confidence: numeric_0_to_1
+    required_fields:
+    - status
+    - confidence
+    - evidence
+    - alternatives
+    statuses:
+    - resolved
+    - ambiguous
+    - missing
+    - unsupported
+    never_hallucinate:
+    - unreadable_notehead
+    - absent_clef
+    - uncertain_voice
+    - illegible_accidental
+    - rest_without_visible_glyph
+  validation:
+    errors:
+    - impossible_symbol_geometry
+    - negative_duration
+    - invalid_pitch_step
+    - incompatible_tie
+    - impossible_onset
+    - rest_without_source_glyph
+    warnings:
+    - measure_underfill
+    - measure_overfill
+    - ambiguous_voice
+    - ambiguous_accidental
+    - inferred_clef
+    - cross_staff_uncertainty
+    - unsupported_notation
+    - beam_grouping_differs_from_source
+    exceptions:
+    - pickup
+    - cadenza
+    - unmetered_music
+    - editorially_incomplete_measure
+    - polymeter
+    - hidden_rests
+  output_contract:
+    primary_format: Humdrum **kern text (.krn)
+    secondary_format: JSON sidecar for geometry, confidence, staff/voice IDs, and unresolved alternatives
+    sidecar_fields:
+    - source_image
+    - event_id
+    - kern_record_index
+    - kern_spine_path
+    - part_id
+    - staff_id
+    - voice_id
+    - source_bbox
+    - confidence
+    - alternatives
+    requirements:
+    - Use standard **kern syntax rather than a custom JSON score as the canonical representation
+    - Maintain an auditable mapping from recognized image symbols to **kern tokens
+    - Keep any nonstandard or unrepresentable engraving details in a sidecar
+    - Validate temporal alignment, spine manipulations, and measure totals
+  test_cases:
+  - name: middle_C_in_treble
+    context:
+      clef: treble
+      staff_step: -2
+      key: C_major
+    expect:
+      written_pitch: C4
+      sounding_midi: 60
+  - name: middle_C_in_bass
+    context:
+      clef: bass
+      staff_step: 10
+      key: C_major
+    expect:
+      written_pitch: C4
+      sounding_midi: 60
+  - name: middle_C_in_alto
+    context:
+      clef: alto
+      staff_step: 4
+      key: C_major
+    expect:
+      written_pitch: C4
+      sounding_midi: 60
+  - name: middle_C_in_tenor
+    context:
+      clef: tenor
+      staff_step: 6
+      key: C_major
+    expect:
+      written_pitch: C4
+      sounding_midi: 60
+  - name: dotted_quarter
+    context:
+      base_duration: 1/1
+      dots: 1
+    expect:
+      duration_q: 3/2
+  - name: triplet_eighth
+    context:
+      base_duration: 1/2
+      actual_notes: 3
+      normal_notes: 2
+    expect:
+      duration_q: 1/3
+  - name: accidental_resets
+    context:
+      key: G_major
+      pitch: F4
+      explicit_natural_first_note: true
+      barline_before_second_note: true
+    expect:
+      first_note: F4
+      second_note: F#4
+  - name: cross_staff_voice
+    context:
+      part: piano
+      first_event_staff: 1
+      second_event_staff: 2
+      continuous_beam: true
+    expect:
+      same_voice_possible: true
+      physical_staff_changes: true
+  - name: two_voices_one_staff
+    context:
+      same_onset: true
+      stems:
+      - up
+      - down
+      independent_durations: true
+    expect:
+      voice_count: 2
+      chord: false
+  - name: unbeamed_quarter_after_beamed_group
+    context:
+      meter: 4/4
+      group: dotted sixteenth + thirty-second chord pair joined by beams, followed by a chord whose stem has no beam
+        or flag
+    expect:
+      final_event_duration_q: 1/1
+      inserted_rests: 0
+  references:
+  - https://pressbooks.nebraska.edu/openmusictheory/
+  - https://viva.pressbooks.pub/openmusictheory/chapter/clefs/
+  - https://learnmusictheory.net/free/freefeezelltheorybookvol1.pdf
+  - https://www.musictheory.net/lessons
+  - https://www.humdrum.org/rep/kern.html
+  - https://doc.verovio.humdrum.org/humdrum/getting_started/multiple_voices.html
+  - https://doc.verovio.humdrum.org/humdrum/getting_started/multiple_staves.html
+  - https://www.humdrum.org/Humdrum/representations/barlines.rep.html
+  - https://doc.verovio.humdrum.org/humdrum/getting_started/barlines.html
+  limitations:
+  - Not a complete specification for mensural, neume, tablature, or contemporary graphic notation.
+  - Requires a vision model or OMR detector for initial symbol detection.
+  - Instrument-specific percussion maps and transpositions must be supplied externally.
+  - Ambiguous voice assignment and accidental conventions require contextual review.
+  - Humdrum **kern prioritizes symbolic musical semantics; exact visual layout may require a sidecar or supported
+    layout annotations.
+  kern_encoding:
+    standard: Humdrum **kern
+    canonical_extension: .krn
+    encoding: UTF-8
+    field_separator: TAB
+    record_separator: LF
+    exclusive_interpretation: '**kern'
+    spine_terminator: '*-'
+    null_data_token: .
+    null_interpretation: '*'
+    global_comment_prefix: '!!'
+    reference_record_prefix: '!!!'
+    barline_prefix: '='
+    pitch:
+      middle_C: c
+      C5: cc
+      C3: C
+      C2: CC
+      accidentals:
+        sharp: '#'
+        flat: '-'
+        natural: n
+        double_sharp: '##'
+        double_flat: --
+      rule: lowercase a-g = octave 4, doubled lowercase = octave 5; uppercase A-G = octave 3, doubled uppercase
+        = octave 2; repeat letters for additional octaves; preserve diatonic spelling
+    duration:
+      whole: '1'
+      half: '2'
+      quarter: '4'
+      eighth: '8'
+      sixteenth: '16'
+      breve: '0'
+      longa: '00'
+      dotted_quarter: '4.'
+      triplet_eighth: '12'
+      rule: Reciprocal duration; dots appended; tuplets encoded as exact reciprocal durations (e.g. three 12th-note
+        tokens total one quarter note).
+    rests: Append r to reciprocal duration, e.g. 4r or 2r. Invisible rests can use yy where supported.
+    chords: Multiple space-separated subtokens within ONE spine cell, e.g. 4c 4e 4g; members must have compatible
+      durations.
+    polyphony: Use *^ to split a spine into subspines and adjacent *v tokens to merge them. Separate simultaneous
+      independent rhythms into subspines; do not encode them as a chord.
+    time_alignment: Each data record is one onset slice. Use . in a spine with no new event while a prior event
+      sustains; do not use . as a rest.
+    staff_order: In conventional Humdrum score order, lower staff is the leftmost spine; upper staff is to its right.
+      Within split subspines the upper voice is normally leftmost.
+    clefs:
+      treble: '*clefG2'
+      bass: '*clefF4'
+      alto: '*clefC3'
+      tenor: '*clefC4'
+      mid_measure: a clef change inside a bar is a tandem interpretation record placed in that staff's spine right
+        before the first event after the clef sign (other spines *); example - =1 / 8C / *clefG2 / 4.a 4dd / *clefF4 /
+        12A
+    key_signature:
+      C_major: '*k[]'
+      G_major: '*k[f#]'
+      F_major: '*k[b-]'
+    meter:
+      common: '*M4/4'
+      three_four: '*M3/4'
+      six_eight: '*M6/8'
+    ties:
+      start: '['
+      continue: _
+      end: ']'
+    stems:
+      up: /
+      down: \
+    beams:
+      start: L
+      end: J
+      partial_forward: K
+      partial_backward: k
+      policy: Always emit L/J beam markers; renderers such as Verovio do not auto-beam **kern. Reproduce the source
+        engraving's beam groups (omrkern measures them from the print, a beam band between the two stems). When the
+        source is unclear, default to one beam group per beat (per quarter in simple meter, per dotted quarter in
+        compound meter) and one group per tuplet. A rest printed under a beam stays inside the group (the beam is
+        spanned, no mark on the rest); grace notes form their own group; quarter or longer values break a group.
+        On a chord, place L/J on the LAST subtoken (polish-scores convention). A note with more beams than both
+        neighbours gets a partial beam, K pointing forward or k pointing back (8.L 16Jk, 16KL 8.J).
+    markings:
+      order_in_token: duration, pitch and accidental, grace q, articulation and ornament, slur end ), slur start (,
+        tie, K, L or J, k (as in the polish-scores data, e.g. 4ff#;)[ 16f#(Jk 16b]KL)
+      chords: articulations, ornaments, slurs and ties go on every note of the chord; beams on the last note only
+      slurs:
+        start: (
+        end: )
+        nested: '&( &) for elision; a second simultaneous slur doubles the parenthesis'
+        rule: A slur joins different pitches or phrases; it never changes a duration. Open it on the first note it
+          covers and close it on the last, even across bar lines and system breaks. Legato is encoded as a slur.
+      phrase_marks: '{ } (not used in polish-scores)'
+      ties: '[ start, _ middle, ] end, on every tied note of a chord'
+      articulations:
+        staccato: "'"
+        staccatissimo: '`'
+        accent: ^
+        tenuto: '~'
+        marcato: ^^
+        sforzando: z
+        fermata: ;
+        arpeggio: ':'
+      ornaments:
+        trill_whole_step: T
+        trill_half_step: t
+        mordent_whole_step: M
+        mordent_half_step: m
+        inverted_mordent_whole_step: W
+        inverted_mordent_half_step: w
+        turn: S
+        inverted_turn: $
+        rule: The step size follows the pitch above (or below) the note in the key and accidentals in force; an
+          accidental printed with the ornament changes the letter (T or t, W or w)
+      grace_notes:
+        slashed_single: q after the pitch (8ffq)
+        unslashed_group: qq before the pitch (16qqe), beamed as its own group (L ... J)
+      dynamics:
+        spine: '**dynam to the right of the staff''s **kern spine(s), one token per onset'
+        tokens: p pp ppp mp mf f ff fff sf sfz fp rf
+        hairpins: '< crescendo start, [ crescendo end, > decrescendo start, ] decrescendo end'
+        text: cresc. and dim. as text in **dynam or as !LO:TX layout comments
+      pedal: '*ped and *Xped tandem interpretations in the lower staff spine, at the onset of the pedalled note'
+      dataset_profiles:
+        polish-scores: Encodes slurs, ties, beams with K/k partials, grace q/qq, tenuto ~, fermata ;, arpeggio
+          :, trills T t, mordents M m W w and tremolo interpretations. It does NOT encode staccato, accents,
+          sforzando, dynamics, hairpins or pedal, and has no **dynam spine; it writes visible r rests in extra
+          voices (almost never ryy). Omit those markings when targeting this dataset (omrkern profile polish).
+        full: Encode everything above, including **dynam and pedal (omrkern profile full).
+    cross_staff_policy: Preserve logical voice continuity separately from physical staff placement. Encode musical
+      events in their logical **kern spine; where exact engraving placement matters, use documented Humdrum layout/staff-assignment
+      mechanisms or a separate geometry sidecar, never fabricate nonstandard **kern tokens.
+    ambiguity_policy: Do not emit guessed pitches or durations as certain. Keep unresolved symbol evidence and alternatives
+      in the sidecar, and mark generated **kern as provisional if needed.
+    serialization: Only valid tab-delimited Humdrum records; all spine-path changes must preserve field counts and
+      valid merges.
+  kern_examples:
+  - name: simple_grand_staff
+    description: Bass and treble staves in 4/4; simultaneous whole notes
+    kern: "**kern\t**kern\n*clefF4\t*clefG2\n*k[]\t*k[]\n*M4/4\t*M4/4\n=1\t=1\n1C\t1c\n==\t==\n*-\t*-\n"
+  - name: two_voices_one_staff
+    description: Upper half note against two lower quarter notes followed by a half-note rest in upper voice; split
+      spine and null token for sustained upper voice
+    kern: "**kern\n*clefG2\n*M4/4\n=1\n*^\n2cc\t4a\n.\t4g\n2r\t2f\n*v\t*v\n==\n*-\n"
+  - name: chord_not_voices
+    kern: '**kern
+
+      *clefG2
+
+      *M4/4
+
+      =1
+
+      1c 1e 1g
+
+      ==
+
+      *-
+
+      '
+  - name: beamed_groups_per_beat
+    description: 4/4 bar of a dotted-eighth/sixteenth pair, four sixteenths, and two sixteenth-note triplets, each
+      group beamed separately
+    kern: "**kern\n*clefG2\n*M4/4\n=1\n8.fL\n16fJ\n16aL\n16cc\n16ff\n16ccJ\n24aL\n24bb-\n24aJ\n24gL\n24f\n24eJ\n4f\n==\n*-\n"
+  score_structure_and_rhythm_engine:
+    units: exact rational quarter-note units; never floating point
+    hierarchy:
+    - page
+    - system
+    - part
+    - staff
+    - measure
+    - voice
+    - event
+    system_detection:
+      rules:
+      - Detect each five-line staff as a unit; cluster vertically adjacent staves by shared horizontal extent, synchronized
+        barlines, braces/brackets, instrument labels, and vertical spacing.
+      - A grand staff is normally two staves joined by brace; a quartet commonly has four staves grouped by bracket
+        or shared barline, with one part per staff.
+      - Do not assume exactly two staves or exactly one voice per staff.
+      - Match part identities between systems using order, labels, clefs, instrument range and continuity.
+      - System-ending right edge and next-system left edge are layout boundaries, not automatically musical barlines
+        or measure boundaries.
+      - Track open measures across system/page breaks and count them only once.
+      - Distinguish a left-side system connector from internal barlines; connector may span staves without closing
+        a measure.
+      output_fields:
+      - system_id
+      - page_id
+      - staff_ids
+      - part_ids
+      - group_type
+      - grouping_confidence
+      - continuation_from_previous_system
+    barline_detection:
+      types:
+      - single_thin
+      - double_thin
+      - final_thin_thick
+      - repeat_start
+      - repeat_end
+      - repeat_both
+      - dashed
+      - dotted
+      - partial
+      - tick
+      - mensurstrich
+      - invisible
+      - editorial
+      positive_evidence:
+      - Vertical stroke at a plausible measure boundary crossing a staff from top to bottom or appropriate partial
+        extent.
+      - Synchronized x position across grouped staves, allowing for partial and independent barlines.
+      - Double or thick stroke, repeat dots, or other characteristic markings.
+      - Rhythmic segmentation consistent with the candidate boundary.
+      negative_evidence:
+      - Stem attaches to notehead or a beam; barline does not.
+      - Stem may be offset from notehead and can cross ledger lines or even staves.
+      - Vertical stroke inside a beamed group with rhythmic noteheads is likely a stem.
+      - A left-margin brace, bracket or system connector is not an internal barline.
+      - An isolated stroke lacking staff-spanning extent and temporal alignment is not sufficient.
+      classification_process:
+      - Generate candidate line segments from image geometry.
+      - Estimate attachment to noteheads, flags, beams, and staff edges.
+      - Assess horizontal alignment across the system, not necessarily requiring every staff to have a drawn line.
+      - Jointly optimize barline positions with measure-duration consistency; never force a visually contradicted
+        barline solely to make counts match.
+      - Retain competing hypotheses and confidence if ambiguous.
+      kern_encoding:
+        single: '='
+        numbered: =12
+        double: ==
+        final_common: ==|!
+        repeat_end_example: =:|!
+        invisible: =12-
+      sidecar_required:
+      - bounding_box
+      - line_segments
+      - barline_visual_type
+      - system_id
+      - staff_scope
+      - confidence
+      - alternative_hypotheses
+    meter_and_counting:
+      expected_duration_formula: For time signature N/D, expected quarter units = N*4/D, as an exact rational; additive
+        groups sum their numerators.
+      examples:
+        4/4: '4'
+        3/4: '3'
+        6/8: '3'
+        5/8: 5/2
+        7/8: 7/2
+        2/2: '4'
+      rules:
+      - Validate the total elapsed time of every complete measure, for every part and every independent rhythmic
+        voice, against its active meter.
+      - Do not sum simultaneous voices or the two hands of a piano together.
+      - A chord is one rhythmic event with multiple pitches, not multiple durations.
+      - A null token (.) is continuation of an already active event in another time slice, not an additional note,
+        rest, or duration.
+      - Use an event-time sweep to track each voice coverage interval and detect overlaps and gaps.
+      - Rests consume time; ties extend the same sounding note across notated events but both written durations
+        count.
+      - Dots, tuplets, and nested tuplets change effective durations; calculate exact fractions.
+      - A full-measure rest may look like a whole rest but occupies the entire active measure, not necessarily four
+        beats.
+      - If a voice enters late, its preceding silence may be implicit; distinguish intentional implicit silence
+        from an omitted rest and flag uncertain cases.
+      - Handle pickup and complementary final measures as permitted exceptions, never silently repair.
+      - Handle mid-measure meter changes, cadenzas, senza misura, polymeter, independent barlines, and unmetered
+        passages as explicit exceptions.
+      - A beam grouping does not define measure duration; note and rest values do.
+      - When a measure crosses a system break, accumulate the duration across both systems.
+      - A measure-sum check that passes is not proof of correctness; it only proves the tokens add up. Every token,
+        especially every rest, must trace back to a visible glyph.
+      voice_identity:
+      - Assign stable logical voice IDs using stem direction as a cue, but also continuity, ties, beams, rest placement,
+        and polyphonic independence.
+      - Physical staff, part, performance hand, and logical voice are distinct fields.
+      - Cross-staff beams and notes may remain in one voice even when drawn on different staves.
+      - A split **kern spine represents concurrent strands; joining spines does not change the number of physical
+        staves.
+      validation_status:
+      - valid
+      - underfilled
+      - overfilled
+      - overlap
+      - unresolved_voice
+      - meter_exception
+      - unmetered
+      - uncertain_boundary
+      validation_report_fields:
+      - measure_id
+      - part_id
+      - staff_id
+      - voice_id
+      - meter
+      - expected_quarter_units
+      - observed_quarter_units
+      - covered_intervals
+      - gaps
+      - overlaps
+      - status
+      - confidence
+      - evidence
+    kern_and_layout:
+      canonical: Humdrum **kern for pitch, duration, barlines and voices
+      layout: JSON sidecar for system boundaries, grouping, line geometry, barline shape, hand assignment, and confidence
+      note: Do not encode system breaks by inventing barlines. Use layout metadata and supported Humdrum layout
+        conventions only after confirming downstream renderer behavior.
+    test_cases:
+    - id: four_four_two_voices
+      input: Two simultaneous voices on one staff, each spanning four quarters
+      expected: Each voice duration 4; not combined duration 8
+    - id: six_eight
+      input: Six eighth notes
+      expected: Duration 3 quarter units
+    - id: stem_not_barline
+      input: Long vertical stem connected to notehead across staff
+      expected: Classify as stem; no measure boundary
+    - id: quartet
+      input: Four aligned staves grouped in one system
+      expected: One system with four parts; independent measure/voice checks
+    - id: piano_cross_staff
+      input: Beam crosses treble and bass staves
+      expected: Preserve one voice and distinct visual staff placements
+    - id: system_break_mid_measure
+      input: Incomplete bar at end of system continues at next
+      expected: One logical measure across systems; count once
+    - id: pickup
+      input: One-quarter pickup in 4/4
+      expected: Flag pickup exception, not an ordinary underfilled bar
+    - id: repeat_final
+      input: Thin/thick double barline with repeat dots
+      expected: Classify barline variant and preserve repeat semantics separately
+    - id: full_measure_rest_three_four
+      input: Whole-rest-shaped measure rest in 3/4
+      expected: Count 3 quarter units
+    - id: underfill_from_misread_duration
+      input: 4/4 bar reads 7/2 because a final quarter note was misread as an eighth; a visual gap precedes the misread
+        group
+      expected: Re-read note values and find the quarter note; do not interpret the gap as an eighth rest
+  purpose: Semantic interpretation handbook for a vision-capable OMR agent; detection is assumed competent. Apply
+    evidence-based notation grammar, temporal constraints and score context before encoding **kern.
+  pedagogy:
+    teaching_method: 'For every object: identify visual evidence, interpret in current musical context, test competing
+      interpretations, encode only after validation.'
+    priority: Visible evidence > notation grammar > local context > rhythmic consistency > musical plausibility.
+      Never alter observed symbols merely to repair meter.
+    reasoning_template:
+    - What exact object or group is visible?
+    - What staff/system/part and time position owns it?
+    - What context is active (clef, key, meter, voice)?
+    - What alternative readings are plausible?
+    - What is its onset, duration, pitch and relationship to neighboring symbols?
+    - Does the interpretation satisfy independent-voice measure coverage?
+    - How is it represented in **kern and what geometry remains in sidecar?
+    source_policy: Original instructional paraphrases, not reproduced textbook text or figures. URLs supplied for
+      source consultation.
+  learning_sources:
+  - title: 'Open Music Theory: Notation of Notes, Clefs, and Ledger Lines'
+    url: https://pressbooks.nebraska.edu/openmusictheory/chapter/notation-of-notes-clefs-and-ledger-lines/
+    concepts:
+    - five lines and four spaces
+    - line/space noteheads
+    - ledger lines
+  - title: 'Open Music Theory: Reading Clefs'
+    url: https://pressbooks.nebraska.edu/openmusictheory/chapter/clefs/
+    concepts:
+    - G/F/C clef anchors
+    - alto and tenor
+  - title: 'Open Music Theory: Grand Staff'
+    url: https://pressbooks.nebraska.edu/openmusictheory/chapter/the-keyboard-and-grand-staff/
+    concepts:
+    - brace and staff pairing
+    - middle C continuity
+  - title: 'Open Music Theory: Simple Meter'
+    url: https://pressbooks.nebraska.edu/openmusictheory/chapter/simple-meter-and-time-signatures/
+    concepts:
+    - measure length
+    - beat grouping
+    - barlines
+  - title: 'Open Music Theory: Key Signatures'
+    url: https://pressbooks.nebraska.edu/openmusictheory/chapter/major-scales/
+    concepts:
+    - signature order
+    - signature applies across octaves
+  - title: musictheory.net Lessons
+    url: https://www.musictheory.net/lessons
+    concepts:
+    - note/rest values
+    - dots/ties
+    - odd and compound meter
+  - title: Feezell free fundamentals preview
+    url: https://learnmusictheory.net/free/freefeezelltheorybookvol1.pdf
+    concepts:
+    - visual fundamentals
+    note: Free preview only; do not assume paid chapters are included.
+  - title: Humdrum **kern formal reference
+    url: https://www.humdrum.org/rep/kern.html
+    concepts:
+    - spines
+    - pitch
+    - rhythm
+    - barline tokens
+    - null tokens
+    - ties and slurs
+  interpretation_handbook:
+  - id: 01_staff_system_hierarchy
+    objective: Reconstruct page → system → part → staff → measure → voice hierarchy.
+    interpretation_rules:
+    - if: Five roughly parallel horizontal lines with common spacing
+      then: Form one staff; derive line index bottom=1 through top=5
+      why: Staff lines supply pitch coordinates, not temporal events
+    - if: Two staves connected by a curly brace
+      then: Treat as one multi-staff part by default; piano is typical but confirm labels
+      why: Brace groups staves; it does not imply only two voices
+    - if: Four vertically aligned staves with labels violin I, violin II, viola, cello
+      then: Treat as four parts in one system; do not form four successive systems
+      why: Vertical alignment represents simultaneous musical time
+    - if: Left vertical connecting stroke across several staves
+      then: Treat as system/group connector when at left boundary, not automatically as a barline
+      why: System starts can visually resemble barlines
+    - if: A system ends at page right edge and next begins below
+      then: Carry part identity, key, meter and measure sequence forward; reset only when explicitly changed
+      why: Line break is spatial, not musical termination
+    - if: Bracket encloses multiple parts
+      then: Retain group identity distinct from instrument part identity
+      why: Ensemble brackets differ from piano braces
+    worked_examples:
+    - visual: brace joining treble and bass
+      interpretation: one piano part, two staves, potentially many voices
+    - visual: four labeled staves
+      interpretation: one quartet system with four simultaneous parts
+    common_failures:
+    - Treating each staff as a separate measure
+    - Treating system-end as final barline
+    - Assuming brace implies one hand per staff
+  - id: 02_vertical_strokes
+    objective: Classify barlines, stems, brackets and staff connectors using attachments and repetition.
+    interpretation_rules:
+    - if: Stroke attaches directly to notehead at its left or right edge
+      then: Prefer stem; follow flags/beams and notehead association
+      why: Stems determine rhythm and may be very long
+    - if: Stroke crosses five staff lines at measure boundary and aligns with corresponding boundaries in neighboring
+        staves
+      then: Prefer barline
+      why: Barlines divide temporal measures
+    - if: Stroke has thin and thick adjacent lines
+      then: Classify final or sectional double barline depending order and context
+      why: Line thickness conveys boundary type
+    - if: Two dots adjacent to barline at spaces around middle staff line
+      then: Classify repeat start/end direction based on dots and thin/thick lines
+      why: Dots are repeat signs, not note augmentation dots
+    - if: Short stroke through only a subset of lines
+      then: Consider partial barline, mensurstrich or stem; inspect notehead attachment and recurrence
+      why: Not every barline spans all five lines
+    - if: Tall stroke connects staves and appears only at system left
+      then: Classify connector or grouping line unless other evidence
+      why: System connector not measure separator
+    - if: Vertical stroke extends from a beamed group between staves
+      then: Prefer cross-staff stem or beam support if connected to notehead/beam
+      why: Cross-staff writing creates unusually long stems
+    - if: Dashed vertical marks recur at common measure positions
+      then: Classify dashed barlines; preserve visual variant in sidecar
+      why: Dashes can mark divisions without full stroke
+    - if: No visible barline but meter-based boundary is suspected
+      then: Do not hallucinate a barline; report candidate invisible/implicit boundary
+      why: Inferred temporal boundary requires evidence
+    worked_examples:
+    - visual: stem from lower notehead to beam between piano staves
+      interpretation: one note stem, no new measure
+    - visual: thin line plus thick line at final system right
+      interpretation: final barline
+    - visual: repeat dots to left of thick-thin pair
+      interpretation: end repeat
+    common_failures:
+    - Mistaking long stem for barline
+    - Confusing repeat dots with dotted duration
+    - Treating every vertical line as a boundary
+  - id: 03_pitch_and_clefs
+    objective: Map notehead positions to diatonic pitch using local active clef.
+    interpretation_rules:
+    - if: G clef curls around second line from bottom
+      then: Assign that line G4; step diatonically for every adjacent line/space
+      why: Clef establishes pitch origin
+    - if: F clef dots flank fourth line from bottom
+      then: Assign that line F3
+      why: Bass clef anchor
+    - if: C clef center meets middle line
+      then: Assign middle line C4 (alto clef)
+      why: C clef anchor
+    - if: C clef center meets fourth line
+      then: Assign fourth line C4 (tenor clef)
+      why: C clef can move
+    - if: Clef appears mid-measure
+      then: Apply from its horizontal position forward, not retroactively
+      why: Clef timeline may change inside bar
+    - if: A small clef sign is printed between notes inside a bar (common in piano music, often twice in one bar)
+      then: Record the change as an event in that staff's sequence, right before the first note or rest printed after
+        the sign, and read every following head of that staff with the new clef until the next clef sign (the change
+        carries into later bars and systems). In the omrkern reading write the inline token (b... 8:=C4 *clefG2
+        4.:=A4+=D5 *clefF4 12:=A3 ...); never give a mid-bar change only as a page x position
+      why: On polish-scores 25 the bass clef changed to treble and back inside bar 1; the change was given only as an
+        x position, which the encoder could not place, so the kern had no clef change at all
+    - if: Encoding a mid-bar clef change in **kern
+      then: Insert a tandem interpretation record (*clefG2, *clefF4, *clefC3, *clefC4) in that staff's spine (every
+        sub-spine of the staff), with * in all other spines, immediately before the data record of the first event
+        after the clef sign; do not restate it at the next bar line
+      why: kern pitch tokens are absolute, so the clef record only drives rendering, but the dataset encodes it and
+        a missing record makes the rendered staff unreadable (notes far above or below the staff)
+    - if: After a clef change to treble in the bass staff (or to bass in the treble staff)
+      then: Check that the pitches written after the change match the new clef (they jump up or down by about a
+        twelfth compared with the old reading of the same staff position); a reading identical to the old clef means
+        the change was forgotten
+      why: A forgotten switch shifts every following note of the staff by a sixth or more
+    - if: Notehead lies above or below staff with short extra lines
+      then: Count ledger steps exactly, including spaces
+      why: Ledger lines extend diatonic mapping
+    - if: Two noteheads share vertical position but different clefs
+      then: Compute pitch separately per staff
+      why: Pixel height has no absolute pitch meaning
+    - if: 8va/8vb or octave-transposing clef mark present
+      then: Preserve written pitch and record octave sounding displacement
+      why: Written and sounding pitch differ
+    worked_examples:
+    - visual: note on treble second line
+      interpretation: G4; kern g
+    - visual: note on bass fourth line
+      interpretation: F3; kern F
+    - visual: note on alto middle line
+      interpretation: C4; kern c
+    - visual: note on treble ledger line below staff
+      interpretation: C4
+    common_failures:
+    - Reading pitch before clef
+    - Assuming all C clefs are alto
+    - Using same pixel y across staves as same note
+  - id: 04_keys_and_accidentals
+    objective: Separate key signature, local accidentals and pitch spelling.
+    interpretation_rules:
+    - if: Accidentals clustered after clef and before meter/notes
+      then: Interpret as key signature when in standard order and positions
+      why: Signature governs letter classes across octaves
+    - if: Sharp signature sequence
+      then: Expect F C G D A E B unless historical or nonstandard context
+      why: Order aids classification
+    - if: Flat signature sequence
+      then: Expect B E A D G C F unless nonstandard context
+      why: Order aids classification
+    - if: Accidental immediately left of notehead
+      then: Apply to that note and normally same letter/octave within current measure
+      why: Local alteration overrides signature
+    - if: Natural sign before note
+      then: Cancel prior sharp/flat for applicable note
+      why: Natural is explicit pitch alteration
+    - if: Courtesy accidental in parentheses
+      then: Preserve visual editorial/cautionary status while using same pitch
+      why: Parentheses do not change sounding pitch
+    - if: Barline after locally altered note
+      then: Reset local accidental state to active key signature unless ties or special convention
+      why: Accidental scope is measure-based
+    - if: Key signature change after double bar
+      then: Update following notes; distinguish cancellation naturals from ordinary local accidentals
+      why: Key changes may occur mid-system
+    worked_examples:
+    - visual: one flat in key signature, B on any octave
+      interpretation: B-flat by default
+    - visual: F sharp then F natural in same measure
+      interpretation: later F natural, preserve explicit natural
+    common_failures:
+    - Applying key signature only to one octave
+    - Replacing F-sharp with enharmonic G-flat
+    - Carrying accidental indefinitely across measures
+  - id: 05_duration_meter
+    objective: Derive exact event duration and expected bar capacity.
+    interpretation_rules:
+    - if: Filled notehead with stem and no flag/beam
+      then: Quarter note = 1 quarter unit
+      why: Stem alone is not eighth note
+    - if: Open notehead with stem
+      then: Half note = 2 quarter units
+      why: Open head doubles quarter duration
+    - if: Open notehead without stem
+      then: Whole note = 4 quarter units, unless a special symbol/context
+      why: Whole duration not necessarily whole measure
+    - if: Filled head with one flag or beam
+      then: Eighth = 1/2 quarter unit
+      why: Flags/beams halve base duration
+    - if: Two flags/beams
+      then: Sixteenth = 1/4 quarter unit
+      why: Further halving
+    - if: One augmentation dot right of notehead/rest
+      then: Multiply duration by 3/2
+      why: Dot adds half the base duration
+    - if: Two augmentation dots
+      then: Multiply duration by 7/4
+      why: Second dot adds one quarter base
+    - if: Reading any note or rest (every one, not only those in doubtful bars)
+      then: Look explicitly at the space right of the head for an augmentation dot; on a head sitting on a line the dot
+        sits in the space just above, and in a beamed dotted pair (8. 16) the dot can be small or touch the next stem.
+        Augmentation dots are the symbol most often missed; a bar that comes out short by exactly half the value of one
+        of its notes almost always has a missed dot on that note
+      why: Missed dots were a recurring error class in the Boccherini part books (dotted halves, dotted eighths in 8. 16
+        and 8. 32 32 figures)
+    - if: Tuplet bracket or number 3 over normally binary group
+      then: Apply indicated ratio, often 3 in time of 2; verify grouping
+      why: Three eighth triplets usually span one quarter
+    - if: Time signature N/D
+      then: Expected full-measure quarter units = N*4/D, except special meter conventions
+      why: Count rational duration not number of symbols
+    - if: 6/8 meter
+      then: Expect 3 quarter units, usually grouped as two dotted-quarter beats
+      why: Beat count and quarter-unit capacity differ
+    - if: Common time C
+      then: Treat as 4/4; cut time C with slash as 2/2
+      why: Symbolic meter forms
+    - if: Full-measure rest centered in otherwise empty bar
+      then: Assign full bar capacity regardless of whole-rest-like glyph
+      why: Measure rest denotes bar not four quarters
+    - if: Anacrusis at beginning
+      then: Permit shorter initial measure if supported by phrase and ending compensation
+      why: Pickup is a structural exception
+    - if: Fermata above note
+      then: Do not change notated duration
+      why: Performance extension is not metrical duration
+    - if: Note or chord stands immediately after a beamed group
+      then: Confirm the beam physically terminates on this stem before assigning beam-derived duration; if the stem
+        carries no beam or flag of its own, it is a quarter (or longer if open/dotted)
+      why: Adjacent beams are easily misattributed to the next stem, shortening it by half
+    worked_examples:
+    - visual: 4/4 with quarter, dotted quarter, eighth, half
+      interpretation: '1 + 1.5 + .5 + 2 = 5, so recheck: overfilled 4/4'
+    - visual: 6/8 with six eighth notes
+      interpretation: 6*(1/2)=3 quarter units, valid
+    - visual: 3/4 with whole-measure rest
+      interpretation: rest covers 3 quarters, not 4
+    common_failures:
+    - Adding notes in simultaneous voices
+    - Assuming 6/8 has six quarter beats
+    - Interpreting augmentation dot as staccato
+    - Attributing a neighbouring group's beam to a plain-stemmed note
+  - id: 06_voices_chords_crossstaff
+    objective: Infer polyphonic streams without equating staff, hand, voice and spine.
+    interpretation_rules:
+    - if: Several noteheads attached to one stem and same onset
+      then: Treat as chord in one voice
+      why: Shared stem encodes one rhythmic event with multiple pitches
+    - if: Up-stem and down-stem notes coexist at same x
+      then: Consider independent voices; verify rhythmic independence
+      why: Opposite stems commonly separate voices
+    - if: One voice holds half note while other has two quarters
+      then: Use separate voices, each spanning same two-quarter interval
+      why: Simultaneous durations differ
+    - if: Rest is displaced above/below normal rest position
+      then: Assign to matching upper/lower voice if contextual evidence supports
+      why: Voice-specific rest placement
+    - if: Beam crosses gap between piano staves
+      then: Track one musical voice across staves; retain display staff per note
+      why: Cross-staff placement does not imply new voice
+    - if: Notes on same staff have opposing stems but coincide rhythmically
+      then: Do not automatically split if they are notationally one chord or editorial doubling
+      why: Stem direction is evidence, not proof
+    - if: A voice is silent during part of measure
+      then: Account for explicit rests or unresolved implicit silence, but do not fabricate rests
+      why: Every voice timeline needs coverage or flagged ambiguity
+    - if: Two instruments play at same onset on separate staves
+      then: Retain independent part/spine identity
+      why: Vertical simultaneity is not one chord
+    worked_examples:
+    - visual: half-note C and two quarter-note G A on same staff
+      interpretation: voice1 C duration2; voice2 G duration1 then A duration1
+    - visual: four notes on a common stem
+      interpretation: one chord, not four voices
+    common_failures:
+    - Treating each hand as exactly one voice
+    - Counting chord tones as serial durations
+    - Losing identity on cross-staff notes
+  - id: 07_measure_alignment
+    objective: Use a rational timeline and validate every active voice per measure.
+    interpretation_rules:
+    - if: Measure starts with barline or system opening
+      then: Set local onset zero; initialize meter and context
+      why: All simultaneous parts share time origin
+    - if: Sequential events in one voice
+      then: Advance that voice clock by event duration
+      why: Onset is cumulative within voice
+    - if: Chord tones share stem
+      then: Assign identical onset and duration
+      why: Chord is one rhythmic event
+    - if: Separate voices start together
+      then: Set same onset but maintain separate clocks
+      why: Independent voices coexist
+    - if: Null Humdrum token . appears in spine
+      then: Treat as no new event at that global slice, not as rest
+      why: Existing sound may continue
+    - if: Voice covers fewer units than expected
+      then: Search for missed rest, tie, tuplet, hidden voice or pickup; flag if unresolved
+      why: Underfill is a diagnostic
+    - if: Voice covers more units than expected
+      then: Recheck note values, dots, tuplets, voice assignment and boundary
+      why: Overfill is a diagnostic
+    - if: Barline appears on one staff only
+      then: Inspect grouping and mensurstrich conventions before imposing all-staff boundary
+      why: Not all scores have fully joined barlines
+    - if: Meter changes within piece
+      then: Update expected capacity at effective boundary; allow mid-bar change only when supported
+      why: Context is time-varying
+    - if: Unmetered/cadenza passage
+      then: Disable strict capacity equality; retain sequence and boundary evidence
+      why: Free time exceptions
+    worked_examples:
+    - visual: 4/4 upper voice whole note; lower voice four quarters
+      interpretation: both voices cover 4 units; total not 8
+    - visual: two quarter notes in a 3/4 measure, no rest visible
+      interpretation: underfill; do not invent quarter rest
+    common_failures:
+    - Mistaking total across parts for measure duration
+    - Using pixel spacing as clock
+    - Auto-correcting uncertain notes to fill bar
+  - id: 08_repeats_endings
+    objective: Distinguish visual boundaries from playback navigation.
+    interpretation_rules:
+    - if: Thin-thick final barline
+      then: Encode ending boundary; do not automatically infer repeat
+      why: Final and repeat differ
+    - if: Thick-thin plus dots to right
+      then: Recognize start repeat
+      why: Dots on right mark repeat opening
+    - if: Dots to left of thin-thick
+      then: Recognize end repeat
+      why: Dots on left mark repeat closing
+    - if: Volta bracket labeled 1 or 2
+      then: Retain alternate ending and passage span
+      why: Printed order differs from performance traversal
+    - if: Da Capo, Dal Segno, Coda, Fine text
+      then: Retain navigation instructions separate from linear score tokens
+      why: Playback path requires control flow
+    - if: Double thin barline
+      then: Recognize sectional division, not necessarily piece end
+      why: Double line has multiple uses
+    worked_examples:
+    - visual: repeat ending with first and second ending brackets
+      interpretation: linear encoding plus navigation metadata
+    common_failures:
+    - Assuming double bar means final
+    - Unrolling repeats without preserving source score
+  - id: 09_symbols_relationships
+    objective: Interpret attachments and markings semantically.
+    interpretation_rules:
+    - if: Curved arc between same-pitch consecutive notes
+      then: Prefer tie if endpoints match and rhythmic continuation
+      why: Tie sums sounding durations without new attack
+    - if: Curved arc between different pitches
+      then: Prefer slur, not tie
+      why: Slur groups articulation
+    - if: Small dot above or below notehead
+      then: Interpret staccato, not augmentation dot
+      why: Vertical placement differs
+    - if: Dot right of notehead
+      then: Interpret augmentation, not staccato
+      why: Horizontal placement matters
+    - if: Horizontal short line over note
+      then: Interpret tenuto; do not mistake for ledger line if detached
+      why: Context and attachment
+    - if: Small cue-size note before principal note
+      then: Consider grace note; do not consume regular meter by default
+      why: Grace timing convention
+    - if: Accidental-like sign preceding trill
+      then: Attach ornament modification rather than main note pitch if positioned above
+      why: Ornament accidentals are local
+    - if: Text p, f, cresc., rit.
+      then: Associate with dynamics/tempo directions not note pitch
+      why: Text symbols carry performance meaning
+    worked_examples:
+    - visual: two tied quarter C4 notes
+      interpretation: two written events, one sustained sounding pitch for 2 quarters
+    - visual: staccato dot above quarter
+      interpretation: duration remains 1 quarter in metrical counting
+    common_failures:
+    - Conflating tie and slur
+    - Counting grace notes as normal eighths
+    - Confusing staccato with dotted rhythm
+  - id: 10_kern_serialization
+    objective: Serialize verified musical semantics as valid Humdrum **kern.
+    interpretation_rules:
+    - if: One independent instrument/part
+      then: Use a **kern spine with appropriate tandem interpretations
+      why: Spines carry time-aligned records
+    - if: One part splits into simultaneous independent lines
+      then: Use *^ and later *v as appropriate, respecting adjacent spine joins
+      why: Spine paths encode polyphony
+    - if: Several pitches in one chord event
+      then: Use space-separated **kern subtokens within one spine cell
+      why: Chord is one cell
+    - if: Different voices move at different times
+      then: Insert . null tokens in spines without a new onset
+      why: All spines share event rows
+    - if: Middle C
+      then: Encode as c; C5 as cc; C3 as C
+      why: Octaves use letter case/repetition
+    - if: Barline
+      then: Use = tokens with optional measure number and documented appearance signifiers
+      why: Kern distinguishes logical and visual boundary
+    - if: Score layout or uncertain symbol
+      then: Store in geometry/provenance sidecar if **kern cannot express faithfully
+      why: Avoid inventing unsupported kern syntax
+    - if: Whole-measure rest in 3/4
+      then: Encode actual duration as 2.r (dotted half rest), optionally whole-rest visual indication with rr convention
+        when appropriate
+      why: Semantic duration must match meter
+    - if: Consecutive beamable notes (eighth or shorter) share a beam in the source, or form one beat or one tuplet
+      then: Emit L on the first and J on the last note of the group; see kern_encoding.beams.policy
+      why: Without L/J the renderer draws isolated flags, losing the source's rhythmic grouping
+    worked_examples:
+    - visual: 4/4 two simultaneous voices, upper half C5 then half D5; lower four quarters G4 A4 B4 C5
+      interpretation: split spine; use null token at lower voice internal onsets where upper sustains
+    common_failures:
+    - Assuming spine always equals staff
+    - Putting spaces instead of tabs between spines
+    - Writing barline as | without =
+    - Omitting beam markers so every short note renders with its own flag
+  - id: 11_measure_sum_repair_discipline
+    objective: Treat a failed measure-duration check as evidence of a reading error, and resolve it by re-reading,
+      never by padding.
+    interpretation_rules:
+    - if: A measure underfills its meter
+      then: Re-read every note value in that measure first, prioritizing notes adjacent to beamed groups, dotted pairs
+        and tuplets; then look for a missed rest glyph, tie or pickup context
+      why: The most common cause is a misread duration, not a missing rest
+    - if: A horizontal gap appears between notes
+      then: Do not read it as a rest; a rest requires a visible rest glyph
+      why: Engraving spacing is not musical time
+    - if: A measure does not add up (underfilled or overfilled)
+      then: Work only with the printed glyphs of this bar, in this order - (1) look for missed augmentation dots,
+        (2) recount beams and flags on every stem, (3) check open versus filled heads, (4) check for an unprinted
+        triplet or other tuplet grouping, (5) check grace notes versus real notes, (6) reassign notes between voices
+        (a long note held under moving notes is a second voice). Never delete a printed note or rest and never add
+        one that is not printed, also not an invisible rest
+      why: The user rule for this project; padding or deleting hides the real reading error
+    - if: The measure still does not fit after re-reading
+      then: Emit the best reading of the printed glyphs, mark the measure underfilled or overfilled in the validation
+        report, and list alternatives; do not add or alter tokens to force the sum
+      why: A forced sum hides the error from the reviewer
+    - if: Notes do not fit one rhythmic stream (stems in opposite directions, notes under a held chord, stems running into the other staff)
+      then: Model them as additional voices (split spine) or as cross-staff chord members; never simplify by omitting them
+      why: Omitting inner or lower voices silently loses music and still passes the measure-sum check
+    - if: A measure repeats or transposes the pattern of an earlier measure
+      then: When one is corrected, re-check and correct the other
+      why: Errors propagate through copied patterns
+    worked_examples:
+    - visual: Boccherini Trio I mvt 1, Violino Primo, bar 1 (4/4). 8.f 16f 16.a 32a 16.cc 32cc 8ff, then a chord
+        A3+F4 as 16. and 32 joined by beams, then a chord A3+F4 with a plain stem
+      interpretation: The final chord is a quarter note (4A f). Correct bar = 8.f 16f 16.a 32a 16.cc 32cc 8ff 16.A f
+        32A f 4A f = 4 quarters. The erroneous reading 8A f underfilled by 1/2, and was wrongly patched with an invented
+        8r in the gap after ff. The same pattern in bar 34 carried the same error.
+    common_failures:
+    - Padding an underfilled measure with an invented rest
+    - Deleting a printed note to make an overfilled measure fit
+    - Treating a passing measure-sum check as confirmation of each symbol
+    - Fixing one occurrence of a repeated pattern but not its copies
+    - Keeping only the top line of a multi-voice bar to make encoding easier
+  - id: 12_sequential_beat_counting
+    objective: Assign onsets from the order and durations of symbols within each staff, not from horizontal position.
+    interpretation_rules:
+    - if: Assigning onsets in a measure
+      then: For each staff independently, list every note, chord and rest left to right, accumulate their durations from
+        0, and take each onset from that running sum; only then align the staves by matching onsets
+      why: Hand-engraved and early printed scores do not align simultaneous events vertically across staves; x position
+        is only a weak tie-breaker
+    - if: A symbol in one staff appears to coincide with two different events in the other staff
+      then: Trust the per-staff sequential count; do not move events between beats to match x position
+      why: Horizontal offsets of a few millimetres are engraving spacing, not time
+    - if: Two events in one staff seem to occur at the same onset
+      then: Before creating a new voice, require positive evidence (shared x within the staff, opposite stems, separate
+        rest per voice, or a duration overlap that the sequential count cannot resolve); otherwise keep a single voice
+      why: An extra voice invented from cross-staff misalignment corrupts the rhythm of both voices
+    - if: Adjacent rests appear in a staff
+      then: Count each rest glyph as a separate event; never merge them
+      why: Merging rests loses a beat, which then tempts an invented rest elsewhere
+    - if: A small mark at the start of a measure could be a rest or part of a neighbouring figure (grace-note flag, beam
+        end, smudge)
+      then: Treat it as a rest only if it has a clear rest shape; cross-check with the sequential count and the other
+        staff's alignment cues such as shared stems
+      why: A false rest at the start shifts every following event in the measure
+    - if: A fermata, dynamic or articulation must be attached
+      then: Attach it to the symbol it is engraved directly over (note or rest) in its own staff, then derive its beat
+        from that symbol's sequential onset; a fermata over a rest belongs to the rest
+      why: Markings follow their symbol, not the vertical line of the other staff
+    worked_examples:
+    - visual: 'Beethoven Op. 2 No. 1, i, Artaria 1796, bar 8. LH reads rest, C4, rest (fermata), G2; RH reads grace notes
+        E-natural5 F5 G5, F5, chord G4+E-natural5, rest (fermata), rest'
+      interpretation: 'Counting each staff in sequence gives LH 4r 4c 4r; 4GG and RH (grace) 4ff 4g_4een 4r; 4r. Both fermatas
+        sit on the beat-3 rests, the RH chord lines up with the LH C4 on beat 2 (they share a stem), and G2 is the beat-4
+        pickup into bar 9 in a single LH voice. There is no rest at the start of the RH.'
+    common_failures:
+    - Assigning beats by x position across staves in early or hand-engraved prints
+    - Creating a phantom voice to absorb a cross-staff misalignment
+    - Attaching a fermata to the wrong beat because it sits near a symbol in the other staff
+    - Attaching a fermata to the note next to it when it is engraved over a rest
+    - Merging two adjacent rests into one and then inventing a rest elsewhere to restore the measure total
+  - id: 13_evaluation_derived_checks
+    objective: Checks added after blind evaluation against the polish-scores dataset (OMR test v2, 277 notes, 94% pitch
+      and 97% duration accuracy); each targets an observed error class.
+    interpretation_rules:
+    - if: Any pitched note is about to be written into the reading (no exceptions, including parts read from crops when
+        staff or bar detection failed)
+      then: Tie the note to a detected notehead and take its staff step from the measurement; a pitch typed by eye is a
+        draft only. Run the per-staff verification (align the drafted notes with the detected heads, compare staff
+        steps under the active clef) and resolve every disagreement at 3x zoom or more before the staff counts as done
+      why: Boccherini G. 295 part books, first pass read by eye from 0.85x crops; three hollow dotted halves in violin I
+        were written two steps high (D5 for B flat 4) and the bar-length check could not catch it
+    - if: A hollow notehead (half or whole note) sits on a staff line
+      then: The line runs through the hole and the head can look as if it sat in a space; measure the centre of the oval
+        against the two neighbouring lines and confirm with the detector step; never place it from a downscaled crop
+      why: Hollow heads on the middle line were read as sitting on the fourth line (two steps high)
+    - if: A bar repeats the figure of an earlier bar
+      then: Read it again from the image; never copy the earlier bar's tokens, because a misreading is copied with it
+      why: One wrong reading in bar 2 was repeated in bars 6 and 11 because the bars share the figure
+    - if: A note is tied across a bar line and its accidental is printed only before the first note
+      then: The tied note keeps the accidental (kern encodes the pitch, not the sign); a later untied note of the same
+        letter without a sign follows the key signature, but flag it for review in pre-1800 prints, where accidentals
+        were often not repeated after the bar line
+      why: A tied E flat across a bar line was encoded as E natural
+    - if: An edit is made with a search-and-replace command
+      then: Verify that the replacement applied (count the matches before and after); a silent no-match leaves the old
+        error in place
+      why: A correction of cello II bar 6 failed silently and the wrong pitch stayed in the file
+    - if: A notehead sits above the top staff line or below the bottom line
+      then: Count the ledger lines one by one at 7x zoom or more, decide whether the head sits ON a ledger line or in the
+        space just beyond it, and confirm the result against the interval from the previous note in the same voice (a
+        stepwise run must stay stepwise); never rely on a projected grid alone in this range
+      why: A projected pitch grid drifts about one step three or more ledger lines out; 10 of 16 pitch errors in test v2
+        were high-ledger notes read one step too high
+    - if: A small-looking or tightly spaced note precedes a main note
+      then: Classify it as a grace note only if its head is visibly smaller than neighbouring heads or it carries a slash;
+        otherwise it is a real note with time value. If treating it as grace leaves the measure underfilled, it is a
+        real note
+      why: Normal-size sixteenths tucked close to the next note were read as grace notes and lost their duration
+    - if: The key signature is faint, partly cut or on a degraded scan
+      then: Count its accidentals at high zoom on every staff of the first system, confirm the count against the standard
+        order (B E A D G C F for flats), and cross-check with the opening harmony and the last chord before a cadence
+      why: A faint signature was counted as 5 flats instead of 4, corrupting every G and B that followed
+    - if: Inside one staff a rest and a note occur at the same onset, or stems point in both directions with independent
+        rhythms
+      then: Encode two voices (split spine), assign every glyph to one of them, and check that each voice adds up to the
+        full measure on its own; a long note in a lower voice keeps its own value (half, dotted half) even while the
+        upper voice moves
+      why: Both polyphonic bars in test v2 were wrong (one voice merged, one lower-voice half note given a quarter)
+    - if: A dark blob sits at the end of a beam or stem
+      then: Accept it as a notehead only if it is oval, has the notehead width and sits on a line or space; beam ends are
+        rectangular and slanted
+      why: A beam end was once read as an extra notehead
+    - if: A passage is under an 8va or 8vb line
+      then: Encode the printed (written) pitch together with the ottava interpretation (*8va ... *X8va) so the sounding
+        pitch can be derived; when the target dataset convention is sounding pitch, convert before export
+      why: The polish-scores reference encodes sounding pitch; a printed-pitch reading looks like an octave error unless
+        the ottava is recorded
+    - if: Small notes sit next to a beamed group and the bar seems to need them to add up
+      then: First fix the beam count of every normal-size group in the bar; only then test whether the small notes are
+        grace notes. Never shorten neighbouring notes to make room for an ornament
+      why: In test v3 four ornament notes were timed as 32nds and four real sixteenths were shortened to fit them
+    - if: A flag or short stem appears next to an arpeggio or chord
+      then: Treat it as a note of a separate voice until proven otherwise and look for its notehead and matching rests
+      why: An eighth note of a second voice was taken for a decorative flag and dropped
+    - if: Serializing pitches in a key with sharps or flats
+      then: Write the key-signature accidental on every affected note (kern does not apply *k[] automatically); run a final
+        check for notes whose letter is in the key signature but carry no accidental and no explicit natural
+      why: An E flat implied by the key signature was written as plain E
+    - if: No time signature is printed
+      then: Infer the meter from the clearest bar (one without tuplets or ornaments), apply it to every bar, and treat a
+        group of three beamed eighths that fills one beat as a triplet even without a printed 3. Never pad a bar with
+        invisible rests to reach an assumed meter
+      why: In test v4 an assumed 4/4 led to missed triplets and invented invisible rests
+    - if: A notehead sits on one staff but its stem or beam reaches into the other (cross-staff writing)
+      then: Read its pitch with the clef of the staff it sits on, but put it in the spine of the logical voice its beam
+        or stem belongs to (a beamed group stays in one spine, usually the hand whose staff holds most of the group)
+      why: Pitch comes from the staff, voice and hand come from the beam; in tests v4 to v6 both conventions were mixed up
+    - if: Writing out a measure
+      then: List every accidental in the measure first and apply each to later notes of the same letter and octave
+      why: A sharp earlier in the bar was not carried to a later note
+    - if: Encoding a pitch into a kern token
+      then: Derive the token mechanically from the measured staff step and clef (step -> letter and octave -> case and
+        letter count), never type it from memory; after encoding, decode every token back to a staff step and compare
+        with the detected notehead. Bass-clef notes from G2 to B2 are doubled capitals (GG AA BB), C3 to B3 single capitals
+      why: In iteration 5 a correctly read B2 was typed as B (B3) nine times; the reading was right, the token was wrong
+    - if: Inside a beamed run one notehead also carries a second stem pointing the other way
+      then: That stem is a separate voice note with its own value (often a quarter); add a voice and keep the beamed note
+        too
+      why: Two upper-voice quarters on top of an arpeggio were read only as part of the sixteenth run
+    - if: Key-signature accidentals while encoding
+      then: Generate tokens with a key-aware encoder that adds the signature accidental to every affected letter unless an
+        explicit accidental or natural is present in the bar
+      why: Three D flats in a four-flat key were written as D natural in iteration 6
+    - if: The notehead detector and the drawn pitch grid disagree by one step
+      then: Re-crop at 10x or more, count lines from the nearest clearly visible line, and decide; never silently prefer
+        one source
+      why: In iteration 6 the detector said D3 where the grid (correctly) said E3
+    - if: Two noteheads on one stem are horizontally offset
+      then: Offset heads mean a second only when they touch; heads that do not touch vertically are a third or wider
+      why: Two thirds were read as seconds
+    - if: An accompaniment bass note starts a beamed group but also carries its own longer stem or dot
+      then: Encode it in two voices, a longer lower-voice note (quarter or dotted quarter) and the beamed eighth
+      why: The longer bass voice was dropped in two pieces
+    - if: Starting any page
+      then: Mandatory first step - crop the key signature of the first system at 6x or more and count every sharp or flat
+        glyph in both staves; the two counts must agree and must follow the standard order. Do this even when the scan is
+        clean. Record the count before reading any note
+      why: In iteration 7 a clean five-sharp signature was read as four sharps, corrupting A sharp
+    - if: A notehead is within two steps of a ledger line region (below the treble staff or below the bass staff)
+      then: Take the pitch from the notehead detector's measured staff step and check it against the grid; report both and
+        reread at 10x when they differ
+      why: Notes just below the staves (Ab3 G3 under the treble staff, C2 under the bass staff, C#5 D#5 in chords) were
+        read one step off in iteration 7
+    - if: A note sits on the bass staff but is slurred or beamed into a treble-staff voice
+      then: Follow the reference convention of the target dataset (polish-scores places it in the upper voice spine); pitch
+        is unchanged, so this is a representation choice
+      why: Cross-staff ownership produced false voice mismatches in scoring
+    - if: A second (upper or lower) voice is created from a double stem
+      then: Give the note exactly the value its own shape shows (no dot unless an augmentation dot is printed next to that
+        head); the rest of that voice's time is covered by the rests printed for it, and only when the target dataset
+        requires a complete voice may invisible rests be added there, as an encoding convention marked yy and logged,
+        never to repair a reading (the polish-scores reference writes a quarter plus an eighth rest, not a dotted quarter)
+      why: In iteration 8 four double-stem notes were made dotted quarters to fill the beat; the print shows quarters
+    - if: Reading a note that sits exactly on a staff line next to a space reading (one-step ambiguity) in a clean print
+      then: Use the stem side and ledger count, then compare with the voice-leading of the neighbouring notes in the same
+        voice; when the detector is unavailable (head merged with a line or beam), re-measure with a column profile across
+        the head and assign the nearest line or space centre
+      why: Two remaining one-step pitch errors in iteration 8 were heads touching a line
+    - if: A bar looks like a sequence or harmonic variant of the previous bar
+      then: Still measure every notehead in the new bar; never derive pitches from the expected harmony, the melodic
+        pattern or an estimated staff slant
+      why: In iteration 9 a left-hand bar was guessed from the expected chord progression and five notes were wrong,
+        while the measured bars in the same piece were correct
+    - if: Starting a full page (more than one system)
+      then: Deskew the whole page first (rotation search that maximises staff-line projection), then locate the five
+        staff lines of every staff in every system separately; never reuse one system's line positions for another
+      why: On the full-page test (polish-scores 11) a 1.25 degree slant moved pitches by about two steps across the page
+        before deskewing
+    - if: Finishing the reading of each system
+      then: Anchor check - pick the first and last notehead of each staff in that system, re-measure them on a zoomed grid
+        crop (zoom 4) and compare with the tokens written; a constant offset (for example every note two steps low) means
+        the staff reference was wrong, so re-read the whole system, not single notes
+      why: On the full page, bars 2 to 4 (system 1) carried a constant two-step shift in one staff (about 20 notes)
+        while systems 2 to 5 were read at about 96% pitch accuracy
+    - if: An accidental is small or sits close to a beam or another accidental
+      then: Zoom to at least 4x and decide sharp versus natural by shape (natural has two vertical strokes offset with
+        open corners, sharp has two parallel slanted cross bars); an accidental in a key that already contains that
+        note, or that cancels an earlier accidental in the bar, is usually a natural
+      why: A C natural (ccn) cancelling an earlier C sharp was read as C sharp on the full page
+    - if: One notehead carries two stems (stem up into a 16th beam and stem down with a flag or into another voice)
+      then: Encode the note in both voices with each stem's own value (for example 8d 8cc# in the lower voice and 16cc#
+        in the upper voice)
+      why: A shared C#5 head was written only in the upper voice, so the reference's lower-voice copy was missing
+    - if: Two heads stacked at a beat start and only one stem direction is obvious
+      then: Follow each stem separately; a head whose stem goes down belongs to the lower voice even when it looks like
+        part of an upper chord, and a lower-voice tie end may be only an eighth followed by a new quarter
+      why: On the full page the lower voice was 8e] 4g (tie end then quarter), but it was read as a dotted quarter with
+        the G put in the upper chord, giving two duration errors
+    - if: Measuring staff lines for a system
+      then: Slant self-test - measure the top staff line at the left end and the right end of every staff; if they differ
+        by more than a quarter of the line spacing, deskew again or measure the lines locally for each bar (x window of
+        that bar only), never once for the whole system
+      why: On polish-scores 11 the top line sat about 10 px lower at the left edge than at mid-page; with one line
+        position per system the left bars read two steps low and the right bars two steps high
+    - if: The image is corrected in any way (deskew, crop, contrast) after reading has started
+      then: Discard every token from the earlier pass and regenerate the whole page from the corrected image; never keep
+        bars from the old pass, even bars that looked correct
+      why: After deskewing page 11, bar 2 (left hand) and bar 4 (right hand) were kept from the slanted pass and carried
+        the full two-step error into the result
+    - if: A bar has been written
+      then: Detector reconciliation - compare every written pitch with the notehead detector output for that bar's x range
+        (same order, same staff); list each mismatch and resolve it only with a zoomed grid crop, writing down which
+        source won; an unresolved mismatch keeps the detector value
+      why: In bar 3 of page 11 the detector had the correct pitches (G4 C5 D4 E4 F4) but the written bar repeated the
+        previous bar's figure; a mechanical comparison would have flagged all five notes
+    - if: Errors in one system have opposite signs at its two ends (left notes too low, right notes too high, or the
+        reverse)
+      then: Treat it as slant, not as misreading; fix the geometry and re-read the system
+      why: This was the signature of the page 11 system 1 errors
+    - if: Encoding pitches in a bar
+      then: Accidental state per bar - the encoder keeps, for each staff and each letter-plus-octave position, the current
+        accidental (start of bar = key signature; a printed sharp, flat or natural replaces it until the bar line; a tie
+        over the bar line keeps it for the tied note). Each note is entered with its printed sign (none, sharp, flat,
+        natural) and the encoder spells the pitch; never type the final spelling by hand
+      why: On polish-scores 11 a D sharp printed earlier in the bar was not carried to the second D at the same position
+        (written D instead of D sharp), and naturals were overridden by the key signature or by an earlier sharp
+    - if: Listing the accidentals of a bar
+      then: Count every accidental sign printed in the bar (detector or crop) and check that the same number of printed
+        signs was entered; classify each one at zoom 5x or more - natural = two thin vertical strokes, the left one
+        rising above and the right one dropping below a small box; sharp = two vertical strokes crossed by two thick
+        slanted bars; flat = one stem with a rounded belly
+      why: Three of the four accidental errors on page 11 were naturals (two missed in an inner voice, one read as a
+        sharp at 2x zoom)
+    - if: A notehead hangs directly below a ledger line under the treble staff
+      then: It is B3 (on the ledger = C4, below it = B3); do not move it a further step down
+      why: An inner-voice B3 under a C4 ledger line was read as A3 on page 11
+    - if: Ordering the sub-spines of a split staff
+      then: Decide from the stem direction in each bar - the stems-up voice (voice 1) is the left sub-spine and the
+        stems-down voice (voice 2) is the right sub-spine, whatever their note values; never fix the order by value
+        (for example always eighths first)
+      why: On page 11 the bass eighths were always put on the left; in bars 13 to 18 the quarters have stems up and the
+        reference puts them on the left. Fixing the order alone lowered CER from 10.9% to 4.9% and removed 22 scorer
+        duration hits
+    - if: The reference seems to contradict the print
+      then: Keep the reading that follows the print and standard notation rules, and log the bar as a possible reference
+        error instead of adapting the rules to it
+      why: On page 11 bar 13 the reference has F sharp on the third bass eighth, but the bar opens with F natural and
+        no new sign is printed, so F natural is correct
+    - if: Transcribing any page
+      then: Use the omrkern pipeline (prepare, reading, encode, verify). Never type a pitch or an accidental
+        spelling; refer to detected head ids, and let the encoder compute pitch from the measured step, the clef in
+        force, the key signature and the accidentals carried through the bar
+      why: On polish-scores 11 the same page went from 89% to 99% pitch once measuring and spelling moved into
+        code; a blind page (71) read this way reached 99.3% pitch and 98.9% pitch-plus-duration
+    - if: The encoder reports an unused head, a voice that does not fill the bar, or a head right of a later onset
+      then: Treat it as a reading error until a zoomed crop proves otherwise; ignore a head only after naming what
+        it is (beam fragment, slur, clef or accidental glyph)
+      why: These checks caught every rhythm and voice slip in the page 11 and 71 readings before scoring
+    - if: A note lies outside the staff
+      then: Decide line or space from the ledger lines printed at the head (a thin line through the head centre
+        means on a ledger, even step; otherwise between, odd step) and take the nearest step of that parity to
+        the measured position; never extrapolate the staff spacing alone
+      why: Extrapolated positions were half a step off on high bass ledger notes (G4 read as A4) and low D2 notes
+        (read as C2)
+    - if: Checking accidentals
+      then: Review accidentals.png and every flag reading ink left of head (sign?) with tiles at zoom 4 or more; a sign
+        fused with a neighbouring stem or beam is not detected and must be added as ID!#, ID!- or ID!n
+      why: On page 71 seven printed signs were fused or split and needed the reader's confirmation
+    - if: A small note with a flag (and often a slash) precedes a note
+      then: Encode it as a grace note (q) and measure its pitch from ledger lines like any other note; small heads
+        are often not detected, so check every small note on the crops
+      why: A grace note pitch typed by hand was one step off on page 71 (A5 for B-flat 5)
+    - if: A beamed figure has a note, a rest and a note inside one beat (note-rest-note)
+      then: Identify the rest by its hooks (one hook = eighth rest, two hooks = sixteenth rest) and count the beams at
+        each end of the figure separately (full beam only = eighth, extra partial beam = sixteenth); never choose the
+        values only so the beat adds up, because 16+8r+16 and 8+16r+16 both fill a quarter
+      why: On polish-scores 29 the figure 8 + 16r + 16 was read as 16 + 8r + 16 ten times; all bars added up, so the
+        encoder could not catch it, and it caused 15 of the 18 duration errors
+    - if: A beamed group under a tuplet number has more noteheads or chords than the number
+      then: Look for a second voice (a chord held under the tuplet, often with its own stem direction); split the staff
+        rather than stretching the tuplet
+      why: In page 29 bar 18 a quarter-note chord F#5 A5 held under an eighth triplet was merged into a four-note group
+    - if: Encoding grace notes for polish-scores
+      then: A single grace note with a slash is q, written after the pitch (8ffq); an unslashed group of small notes is
+        qq, written before the pitch (16qqe); in omrkern use q8:ID and qq16:ID
+      why: Page 29 reference uses qq for the three-note grace groups and q for the slashed single graces
+    - if: Reading markings for a bar
+      then: After notes and rhythm, list every curve, dot, dash, wedge, ornament sign, fermata, arpeggio line and
+        dynamic in the bar. Curve between different pitches = slur, between equal adjacent pitches = tie; a slur
+        that leaves the system ends on the last note of the system and restarts on the first of the next one. Dot
+        above or below the head = staccato (never confuse with an augmentation dot right of the head)
+      why: Markings were not encoded in the first tests (68 slurs, 10 ties and 14 mordents missing on page 29)
+    - if: Choosing beam groups
+      then: Follow the print, not the beat; let omrkern measure printed beams and override with explicit L/J only
+        when the measurement is wrong (a rest under a beam stays inside the group)
+      why: On page 29 an eighth followed by a dotted eighth and a sixteenth was beamed across the beat in the print
+    - if: A head is centred on a ledger line (the ledger is hidden under the head) or several heads of a chord merge
+      then: Trust the measured step when it is within 0.15 of a whole step; otherwise check the tile; never trust
+        ledger parity alone for chord tops above the bass staff
+      why: On page 29 the parity rule moved E6 to D6 and bass chord tops E4 to F4; the measured position was right
+    common_failures:
+    - Trusting the grid for notes far above or below the staff
+    - Calling every tightly spaced flagged note a grace note
+    - Counting a faint key signature once and never re-checking
+    - Writing one voice where the staff shows a rest under a note
+  decision_protocol:
+    classification_score:
+      geometry_and_attachment: 0.35
+      notation_grammar: 0.25
+      local_context: 0.2
+      rhythmic_consistency: 0.15
+      musical_plausibility: 0.05
+    constraint: Scores guide review, not automatic symbol replacement. Preserve all evidence and alternatives.
+    required_sidecar_fields:
+    - source_page
+    - system_id
+    - part_id
+    - staff_id
+    - measure_id
+    - voice_id
+    - bbox
+    - observed_symbol
+    - candidate_interpretations
+    - selected_interpretation
+    - confidence
+    - evidence
+    - validation_flags
+    abstain_when:
+    - missing clef anchor
+    - multiple plausible barline/stem readings remain
+    - meter conflict not resolved
+    - unclear voice attribution changes onset
+    - nonstandard historical notation beyond scope
+  additional_diagnostic_cases:
+  - id: long_stem_across_piano
+    evidence: thin vertical line touches notehead and beam, crosses staff gap
+    expected: stem, no measure boundary
+  - id: quartet_measure
+    evidence: four staves aligned with common barlines
+    expected: four simultaneous part measures, not one long concatenated measure
+  - id: two_voice_4_4
+    evidence: voice A whole note, voice B four quarters
+    expected: A=4 and B=4, both valid
+  - id: dotted_quarter
+    evidence: dot directly to right of filled head with stem
+    expected: 1.5 quarter units
+  - id: staccato
+    evidence: dot above filled head
+    expected: duration unchanged
+  - id: six_eight
+    evidence: 6/8, six eighth notes
+    expected: 3 quarter units, usually two compound beats
+  - id: alto_middle
+    evidence: C clef on middle line and note there
+    expected: C4
+  - id: cross_staff
+    evidence: beam joining noteheads on upper and lower piano staves
+    expected: one logical voice with separate display-staff assignments
+  - id: incomplete_bar
+    evidence: 4/4 voice totals 3, no pickup context
+    expected: flag underfill and investigate, do not add rest
+  - id: end_of_system
+    evidence: system ends without final barline and next begins with clef
+    expected: continue music, do not terminate part
+  - id: cross_staff_x_misalignment
+    evidence: LH rest and RH chord with fermatas sit at different x positions; a LH note sits near the RH beat-4 rest
+    expected: per-staff sequential counting puts both fermatas on the same beat; no extra voice
+  - id: plain_stem_after_beamed_pair
+    evidence: beamed 16.+32 chord pair followed by a chord whose stem has no beam or flag; visual gap before the pair
+    expected: final chord is a quarter; the gap is spacing, not a rest
+  - id: unbeamed_sixteenths_in_output
+    evidence: rendered **kern shows sixteenths and triplets with individual flags while the source beams them
+    expected: add L/J beam markers per source grouping (per beat, per tuplet)
+  lessons_learned:
+  - id: LL-001
+    date: '2026-10-17'
+    source: Boccherini Trio I, mvt 1, Violino Primo, page 1, bars 1 and 34
+    error: Final chord of bar 1 read as an eighth instead of a quarter; an eighth rest was invented to make the bar
+      total 4/4. Copied into bar 34.
+    root_cause:
+    - Durations were judged visually without verifying which stem the adjacent beams attach to; the notehead detector
+      reports pitch only, not stems, flags or beams.
+    - The measure-sum check was used as a repair target. A rest was inserted with no visible rest glyph, so the check
+      passed and hid the error.
+    corrective_rules:
+    - interpretation_handbook/05_duration_meter (note after a beamed group)
+    - interpretation_handbook/11_measure_sum_repair_discipline
+    - invariants (no rest without a visible glyph)
+  - id: LL-002
+    date: '2026-10-17'
+    source: Boccherini Trio I, mvt 1, Violino Primo, page 1
+    error: Sixteenths and sixteenth-note triplets were emitted without L/J beam markers, so each note rendered with
+      its own flag instead of the source's beamed groups.
+    root_cause:
+    - Beam groups were not part of the encoding step, and the renderer (Verovio) does not auto-beam **kern.
+    corrective_rules:
+    - kern_encoding/beams/policy
+    - interpretation_handbook/10_kern_serialization (beam rule)
+  - id: LL-003
+    date: '2026-10-18'
+    source: Beethoven Op. 2 No. 1, i, Artaria 1796 first edition, page 1, bar 7 (and bar 8)
+    error: Bar 7 was encoded as the top line only. The beat-1 chord was reduced to a grace chord, the RH lower notes
+      on beats 2 and 4 (stems running down into the LH chords) were dropped, and the beamed eighths were misread as a
+      dotted quarter plus turn copied from bars 5-6. Bar 8 lost its two small ornamental notes.
+    root_cause:
+    - The encoder supported only one RH voice at that point, and notes that did not fit were dropped instead of being
+      given a voice.
+    - The bar was read by analogy with bars 5-6 rather than glyph by glyph.
+    corrective_rules:
+    - invariants (never drop a visible note or rest; log any exclusion as noise)
+    - interpretation_handbook/11_measure_sum_repair_discipline (multi-voice rule)
+  - id: LL-004
+    date: '2026-10-18'
+    source: Beethoven Op. 2 No. 1, i, Artaria 1796 first edition, page 1, bar 8
+    error: Beats were assigned from horizontal position across staves. The LH G2 pickup and the fermata rest were judged
+      simultaneous, so a phantom second LH voice was created, and the fermatas were placed on different beats in the two
+      hands.
+    root_cause:
+    - In early hand-engraved prints, events on the same beat are not vertically aligned across staves; x position was
+      trusted over the sequential count of symbols within each staff.
+    - A new voice was added without positive evidence of simultaneity within the staff.
+    - Second attempt (RH) - the fermata was attached to the chord beside it instead of the rest under it, the two rests
+      after the chord were read as one, and a mark at the start of the measure was taken as a quarter rest to make up the
+      lost beat. Per-staff counting shows the chord on beat 2, aligned with the LH C4 by a shared stem.
+    corrective_rules:
+    - invariants (sequential beat counting; no voice from x position)
+    - interpretation_handbook/12_sequential_beat_counting
+  - id: LL-005
+    date: '2026-10-18'
+    source: Blind OMR evaluation v2 on btrkeks/polish-scores samples 7, 21, 44, 53, 87
+    error: High-ledger notes read one step high (10 notes); normal sixteenths read as grace notes (6); faint key signature
+      miscounted (3 notes affected); two polyphonic bars mis-encoded; one beam end read as a notehead.
+    root_cause:
+    - The projected pitch grid drifts far from the staff; ledger lines were not counted individually.
+    - Grace-note classification relied on spacing instead of head size.
+    - The key signature was counted once on a faint scan without cross-checking.
+    - Voice splitting was not forced when a rest and a note shared an onset.
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks
+  - id: LL-006
+    date: '2026-10-18'
+    source: Blind OMR evaluation v3 on btrkeks/polish-scores samples 64, 66, 72, 78, 109 (95% pitch, 95% duration, 5 of
+      6 polyphonic bars correct)
+    error: Ornament timed as real 32nds while real sixteenths were shortened; a second-voice eighth dropped as a flag; a
+      key-signature flat not written; ledger note above the bass staff read one step low.
+    root_cause:
+    - Grace-versus-real decision made before the beam count of neighbouring groups was settled.
+    - Flags next to arpeggios not checked for an independent voice.
+    - No final check that key-signature accidentals are written on every note.
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (beam-first, flag-as-voice, key accidental check)
+  - id: LL-007
+    date: '2026-10-18'
+    source: Blind OMR evaluation v4 on btrkeks/polish-scores samples 2, 12, 42, 45, 88 (95% pitch, 93% duration overall;
+      99% and 100% on the four pages with a clear meter)
+    error: On a page without a time signature, 4/4 was assumed; cross-staff triplets were read as plain eighths, invisible
+      rests were added, and bass-staff notes were given to the right hand. Two accidental errors elsewhere.
+    root_cause:
+    - Meter not inferred from a clear bar before encoding.
+    - Staff ownership taken from stem direction instead of notehead position.
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (unprinted meter, cross-staff ownership, accidental scope)
+  - id: LL-008
+    date: '2026-10-18'
+    source: OMR iteration 5 (polish-scores 1, 17, 19, 24, 74)
+    error: Octave typing slip (B for BB) on 9 notes; two double-stemmed notes not split into a voice; one pitch one step low.
+    root_cause:
+    - Kern tokens typed by hand instead of generated from the measured staff step.
+    - Double stems inside a beamed run not checked.
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (mechanical token encoding, double-stem voice)
+  - id: LL-009
+    date: '2026-10-18'
+    source: OMR iteration 6 (polish-scores 31, 40, 57, 65, 67; old prints, a manuscript replaced)
+    error: Key-signature flat dropped (3), detector preferred over grid (2), thirds read as seconds, longer bass voice
+      dropped, cross-staff group put in the wrong spine.
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (key-aware encoder, detector-grid conflict, offset heads,
+      bass double voice, cross-staff spine)
+  - id: LL-010
+    date: '2026-10-18'
+    source: OMR iteration 7 (polish-scores 39, 85, 90, 108, 5; manuscript 93 replaced)
+    error: Five-sharp key signature read as four; four notes just below the staves read one step off; chord tops in a
+      two-voice bar read one step high.
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (mandatory key-signature crop, detector-plus-grid near ledgers)
+  - id: LL-011
+    date: '2026-10-18'
+    source: OMR iteration 8 (polish-scores 106, 36, 43, 62, 98; three voice-and-piano pages)
+    result: 98.4% pitch, 96.7% duration
+    error: Double-stem upper notes given dotted values; two heads touching lines read one step low.
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (double-stem value, line-touching heads)
+  - id: LL-012
+    date: '2026-10-18'
+    source: OMR iteration 9 (polish-scores 97, 86, 16; 25 and 84 not transcribed)
+    error: Pitches of one bar inferred from harmony and pattern instead of measurement (5 notes); remaining one-step errors
+      on ledger notes.
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (measure every bar, no harmonic inference)
+  - id: LL-013
+    date: '2026-10-18'
+    source: Full-page test (polish-scores 11, 5 systems, 18 bars, 283 notes)
+    result: All 18 bar lines and bar lengths correct, voice count correct in every bar; pitch 90.1%, duration 93.6% of
+      reference notes (systems 2 to 5 alone 96.4% pitch, 97.3% duration)
+    error: Constant two-step shift in system 1 (bars 2 to 4), one bar copied from the previous bar's figure, five
+      accidental errors (natural read as sharp and the reverse), a shared notehead encoded in one voice only.
+    root_cause:
+    - System 1 was first read on the slanted scan with one staff-line position per staff; the staff ran about 10 px
+      lower at the left edge, so left bars read two steps low and right bars two steps high.
+    - After deskewing, only part of system 1 was re-read; bar 2 left hand and bar 4 right hand kept the old tokens.
+    - Bar 3 right hand was written by repeating the previous bar's figure although the detector gave the right pitches.
+    - Small accidentals read at 2x zoom.
+    verification: Re-generating bars 2 to 4 from the deskewed detector output raised the page to 96.8% pitch and 97.9%
+      duration (adjusted), CER 10.9% and SER 11.8% (normalized, no voice operations); this was a post-hoc check, not a
+      blind run
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (deskew whole page, per-system anchor check, sharp versus
+      natural by shape, shared notehead with two stems, follow each stem, slant self-test, discard and regenerate,
+      detector reconciliation, opposite-sign error signature)
+  - id: LL-014
+    date: '2026-10-18'
+    source: Accidental and sub-spine analysis of the page 11 full-page test
+    error: Two naturals in an inner voice ignored (key signature and an earlier sharp applied instead); one natural read
+      as a sharp at 2x zoom; an earlier D sharp not carried within the bar; bass sub-spines ordered by note value
+      instead of stem direction. One reported accidental error (bar 13 F natural) is a likely reference error.
+    root_cause:
+    - The key-aware encoder knew the key signature but not the accidentals printed earlier in the bar.
+    - Accidental signs were not counted and classified per bar.
+    - Sub-spine order was fixed by note value.
+    verification: With bars 2 to 4 regenerated and the bass sub-spines reordered by stem direction, page 11 scores CER
+      4.9%, SER 5.9%, LER 16.9% (normalized, no voice operations) and 97.9% duration; post-hoc, not blind
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (accidental state per bar, accidental count and shapes, head
+      below a ledger line, sub-spine order by stem direction, possible reference error)
+  - id: LL-015
+    date: '2026-10-18'
+    source: omrkern pipeline, polish-scores 11 (re-read) and 71 (blind)
+    result: Page 71 blind 99.3% pitch, 98.9% pitch and duration, CER 4.6% (normalised); page 11 re-read 99.3% and
+      98.6%, CER 1.9%
+    error: Remaining differences were a hand-typed grace pitch, one ledger note measured half a step off (fixed in
+      code by the ledger parity rule), a small note the reference treats as a 16th, probable reference errors and
+      notation conventions (q vs qq grace notes, trill T)
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (use the omrkern pipeline, encoder checks, ledger parity,
+      accidental review, grace notes)
+  - id: LL-016
+    date: '2026-10-18'
+    source: omrkern pipeline, polish-scores 29 (blind, Mikuli Op. 11, 19 bars, 253 notes)
+    result: Blind 98.4% pitch (all 253 pitches present), 92.9% pitch and duration, CER 9.3% (normalised); after fixing
+      the two reading errors below, 100% and CER 1.0%
+    error: Sixteenth rest read as an eighth rest in a repeated note-rest-note figure (10 times); a second voice missed
+      under a triplet; grace notation q vs qq; mordents not encoded
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (note-rest-note figure, tuplet with extra heads, grace
+      notation, ledger parity)
+  - id: LL-017
+    date: '2026-10-18'
+    source: omrkern full encoding, polish-scores 27 (blind, 22 bars, 325 notes)
+    result: 97.9% pitch, 97.2% pitch and duration, 0 accidental errors, slurs F1 0.92, ties F1 0.87, beams F1 0.83,
+      voice count equal in 38 of 44 bar-staves, raw CER 12.7%
+    error: Hollow stemless chord heads typed by hand one step low; a voice continuing across a bar given a rest; an
+      arpeggiated tied chord encoded as one chord where polish-scores writes one voice per tied note; beams of a
+      run whose first note shares a stem with a half note; a false repeat sign from noteheads next to a bar line
+    corrective_rules:
+    - Hollow heads are measured with omrkern probe or tiles before typing; never type their pitch from the crop alone
+    - For polish-scores, an arpeggiated chord whose notes are tied separately is split into one voice per tied note
+    - Repeat dots only at double or heavy bar lines (fixed in code)
+  - id: LL-018
+    date: '2026-10-18'
+    source: Boccherini G. 295 (Op. 25 No. 1), movement 1, five Artaria part books, compared with a SmartScore MusicXML
+    result: First pass 85.8% exact note agreement with the SmartScore file; spot checks against the scan confirmed
+      several first-pass misreadings (violin I bars 2, 6, 10 and 11, cello I bars 88 and 89, cello II bar 6)
+    error: Pitches typed by eye from downscaled crops; hollow heads on a line read two steps high; a repeated figure
+      copied from an earlier bar; a tied accidental dropped at the bar line; a failed text replacement not verified
+    root_cause:
+    - Staff detection missed staves and bar detection failed on single staves, so the measured-head reading was
+      bypassed entirely instead of being repaired; LL-017 (measure hollow heads) was not applied
+    - The only automatic check was bar duration, which cannot see pitch errors
+    corrective_rules:
+    - interpretation_handbook/13_evaluation_derived_checks (measure every note, hollow heads on lines, no copied bars,
+      tied accidentals, verify edits)
+    - Detect heads on every staff, also where the page detector missed the staff (re-run detection on a crop of that
+      staff), and keep the staff-by-staff reading so each note can be matched to a head
+  - id: LL-019
+    date: '2026-10-19'
+    source: User review of the Boccherini G. 295 transcription and handbook
+    error: Bars that did not add up were patched by adding rests that are not printed (viola bar 107, cello I bar 75),
+      augmentation dots were missed, and parts were read staff by staff from long crops, so bar boundaries and bar
+      checks were applied inconsistently
+    corrective_rules:
+    - invariants (never delete a printed note or rest, never invent one; repair rhythm only by re-reading existing glyphs)
+    - procedure/bar_by_bar_reading (straighten page, count systems and staves, clip each bar of each system, validate
+      the clip, read and check one bar at a time)
+    - interpretation_handbook/05_duration_meter (look for an augmentation dot on every note)
+    - interpretation_handbook/11_measure_sum_repair_discipline (ordered re-read of existing glyphs)
+  - id: LL-020
+    date: '2026-10-21'
+    source: polish-scores 25 (development page; piano, clef changes in both hands)
+    error: The bass staff of bar 1 changes to treble and back to bass inside the bar, and three more mid-bar changes
+      follow in bars 3, 4 and 6. Readers saw the changes but wrote them as header lines with an estimated page x
+      (clef b G2 @1:700); the pitches were typed directly, so the encoder had no notehead x to place the change and
+      dropped all five clef records. One x estimate was even outside the bar.
+    root_cause:
+    - The reading format offered only a position-based clef change, which needs measured heads.
+    corrective_rules:
+    - interpretation_handbook/03_pitch_and_clefs (mid-bar clef as an event in the staff sequence; kern clef record;
+      pitch check after the change)
+    - kern_encoding/clefs/mid_measure
+    - omrkern reading format - inline *clefG2 / *clefF4 tokens in the voice line; merge converts a leftover x-based
+      change into an inline token by estimated position as a fallback
+    verification: After a clef pass on systems 1 to 3, all 7 clef records of the reference appear at the same places;
+      raw CER 17.9% -> 15.8%, SER 21.2% -> 20.0%, LER 48.7% -> 47.4%
+

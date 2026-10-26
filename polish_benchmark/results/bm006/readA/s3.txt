@@ -1,0 +1,32 @@
+key 4#
+meter 2/4
+bar 15
+  a: 8:=B5+=B6 8r 4r
+  b: 8:=B3+=D4L (8:=A#3 8:=C4 8:=B3J
+// b15 conf=M half-bar content (looks 2/4); chord lower head B3 vs A3 uncertain
+bar 16
+  a: 2r
+  b: 8:=A#3L 8:=B3 q16:=D4 8:=C4 8:=B3J)
+// b16 conf=M whole-bar rest glyph written as 2r
+clef b F4 @17
+bar 17
+  a: 8r <"leggiero"> 4:=A5+=A6^ 8:=F5+=F6
+  b: (16:=B2L 16:=B3J *clefG2 16:=C5L 16:=B3 16:=C5 16:=B3 16:=A4 16:=B3J
+// b17 conf=M 8 sixteenths in staff b (2/4 looking); clef change after 2nd note
+bar 18
+  a: (8:=E#5+=E#6L 8:=F5+=F6) 8:=C5+=C6' 8:=D5+=D6'J
+  b: 16:=G4L 16:=B3 16:=A4 16:=B3J 16:=E4L 16:=B3 16:=F4 16:=B3J)
+// b18 conf=M
+bar 19
+  a: 8:=E5+=E6 (4:=G5+=G6 8:=C6+=C7
+  b: 16:=G4L 16:=B3 16:=E4 16:=G4J 16:=C5L 16:=G4 16:=E4 16:=B3J
+// b19 conf=M G4 vs A4 in 2nd chord uncertain
+bar 20
+  a: 8:=B5+=B6L) 8:=G5+=G6' 8:=E5+=E6' 8:=C5+=C6'J
+  b: 16:=B4L 16:=G4 16:=E4 16:=B3J 16:=B4L 16:=G4 16:=E4 16:=B3J
+// b20 conf=M
+clef b F4 @21
+bar 21
+  a: 8:=B4+=B5 (4:=A5+=A6 8:=F5+=F6)
+  b: (16:=B2L 16:=B3J *clefG2 16:=B#4L 16:=B3 16:=C5 16:=B3 16:=A4 16:=B3J
+// b21 conf=M first treble head B4 with sharp; possible dot after A6 ignored

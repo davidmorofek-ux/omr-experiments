@@ -1,0 +1,32 @@
+key 4#
+meter 2/4
+bar 22
+  a: 8:=E#6+=E#5 8:=F6+=F5 8:=C6+=C5 8:=D6+=D5
+  b: 16:=G4 16:=B3 16:=A4 16:=B3 16:=E4 16:=B3 16:=F4 16:=B3
+// b22 conf=M half-length bar (8 sixteenths), 8va raised in a
+bar 23
+  a: 8:=E6+=E5 4:=G6+=G5 8:=C7+=C6
+  b1: 16:=G4 16:=B3 16:=E4 16:=G4 16:=C5 16:=G4 16:=E4 16:=B3
+  b2: 4r 4:=C5
+// b23 conf=M extra down stem on C5 read as second voice; top chord C7 ledger count
+bar 24
+  a: 8:=B6+=B5 8:=G6+=G5 8:=E6+=E5 8:=Dn6+=Dn5
+  b1: 16:=B4 16:=G4 16:=E4 16:=B3 16:=B4 16:=G4 16:=E4 16:=B3
+  b2: 4:=B4 4:=B4
+// b24 conf=M
+bar 25
+  a: 4:=C6+=C5 8:=D#6+=D#5 8:=E#6+=E#5
+  b: 16:=E#4 16:=G4 16:=E4 16:=B3 16:=E4 16:=G4 16:=E4 16:=B3
+// b25 conf=M
+bar 26
+  a: 8:=F6+=F5 8:=G6+=G5 8.:=A6+=A5 16:=C6+=C5
+  b: 16:=F4 16:=A4 16:=F4 16:=C4 16:=A3 16:=C4 16:=F4 16:=A4
+// b26 conf=M group2 low notes A3 C4 F4 A4
+bar 27
+  a: 4:=C6+=C5 4:=Cn6+=Cn5
+  b: 16:=D4 16:=F4 16:=D4 16:=A3 16:=D4 16:=F4 16:=D4 16:=A3
+// b27 conf=M
+bar 28
+  a: 4:=C6+=C5 4:=B5+=B4
+  b: 16:=D4 16:=F4 16:=D4 16:=A3 16:=D4 16:=F4 16:=D4 16:=A3 *clefF4
+// b28 conf=M lower chord B4 vs A4 doubt

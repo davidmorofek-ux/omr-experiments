@@ -1,0 +1,26 @@
+key 3#
+meter 3/4
+bar 10
+  a1: (4:=F5 4:=E5 <"cresc.-poco-a-poco"> 4:=D5)
+  a2: 12:=F5L 12:=A4 12:=D#5J 12:=E5L 12:=G4 12:=C5J 12:=D5L 12:=F4 12:=A4J
+  b1: 2.r
+  b2: 2:=C3 4:=B#2
+// b10 conf=M B#2 sign read as sharp; a2 shares first heads with a1
+bar 11
+  a1: (4:=Dn5 4:=C5 4:=Cn5
+  a2: 12:=Dn5L 12:=E#4 12:=G4J 12:=C5L 12:=F4 12:=A4J 12:=Cn5L 12:=F4 12:=A4J
+  b1: 4r (4:=C4 4:=D#4
+  b2: 4:=Bn2 4:=A2 4:=A3
+// b11 conf=M signs (naturals/sharps) and D#4 chord head
+bar 12
+  a1: 2:=B4 4:=F5
+  a2: 12:=B4L 12:=B3 12:=G4J 12r (12:=B3L 12:=G4J) 12:=F5L 12:=A4 12:=B4J
+  b1: 4:=F4 4:=E4 4:=D#4)
+  b2: 2:=E3 4r
+// b12 conf=M bass upper heads on ledger lines
+bar 13
+  a1: 4:=F5 4:=E5) 4:=E5
+  a2: 12:=F5L 12:=G4 12:=B4J 12:=E5L 12:=Gn4 12:=B4J 12:=E5L 12:=E4 12:=A#4J
+  b1: (4:=Dn4 4:=C4 4:=Cn4
+  b2: 2.r
+// b13 conf=M

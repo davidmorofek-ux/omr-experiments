@@ -1,0 +1,14 @@
+key 0
+meter 3/4
+bar 15
+  a: 8.:=E6L 16:=D#6J 8:=E6L 8:=G6 8:=F6 8:=Dn6J
+  b: 16:=C3L 16:=G3 16:=E3 16:=G3J 16:=C3L 16:=G3 16:=E3 16:=G3J 16:=B2L 16:=G3 16:=D3 16:=G3J
+// b15 conf=H first note E (space); sharp then natural on D; 8va applied
+bar 16
+  a: (8.:=E6L 16:=D6J 16:=C6L 16:=B5 16:=D6 16:=C6J 16:=B5L 16:=A5 16:=G5 16:=F5J)
+  b: 16:=C3L 16:=G3 16:=E3 16:=G3J 16:=E3L 16:=C4 16:=G3 16:=C4J 16:=F3L 16:=D4 16:=A3 16:=D4J
+// b16 conf=H 8va ends before last four notes of treble
+bar 17
+  a: (16:=E5L 16:=G5 16:=F5 16:=D5J) (4:=D5 8:=C5) 8r
+  b: 8:=G3L 8:=G3+=B3+=F4J 8r (8:=G3+=B3+=F4L 8:=C4+=E4J) 8r
+// b17 conf=M 4th 16th same height as following quarter D5; 8va ended

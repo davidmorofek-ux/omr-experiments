@@ -1,0 +1,22 @@
+key 0
+meter 3/4
+bar 1
+  a: 8.:=C6+=C5 16:=B5+=B4 4.:=A5+=A4 8:=C6+=C5
+  b: 8.:=A3+=A2 16:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3
+// b1 conf=M bass chord middle heads and top ledger head uncertain
+bar 2
+  a: 8:=B5+=B4 16:=B5 16:=E6 4.:=E5 8:=G#5
+  b: 8.:=E3+=E2 16:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3
+// b2 conf=M
+bar 3
+  a: 16:=A5 16:=G#5 16:=A5 16:=B5 16:=C6 16:=B5 16:=C6 16:=D6 8:=E6 8:=C6
+  b: 8:=A2 8:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3
+// b3 conf=M
+bar 4
+  a: 8:=B5 16:=B5 16:=E6 4.:=E5 8:=G#5
+  b: 8.:=E3+=E2 16:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3 8:=D4+=B3+=E3
+// b4 conf=M
+bar 5
+  a: 16:=A5 16:=G#5 16:=C6 16:=B5 4:=B5+=D5 8:=A5+=C5 8r
+  b: 8.:=D4+=B3 16:=D4+=G#3+=E3 8r 8:=E3+=E2 8:=E3+=A2 8r
+// b5 conf=L third 16th, bass chords

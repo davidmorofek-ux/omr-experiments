@@ -1,0 +1,12 @@
+key 2#
+meter 4/4
+bar 2
+  a1: 32:=G#4 16..:=F4 2:=F5 4:=F5
+  a2: 4:=A#3 4:=F4+=A#4 4:=G#4+=B4 4:=A4
+  b1: 4r 4:=C4 4:=B3+=D4+=E#4 4:=En4+=C4
+  b2: 4:=C#3+=F2 2.:=F3
+// b2 conf=L second-part sum, accidentals on chords uncertain
+bar 3
+  a: 16..:=B5+=F5+=B4 32:=E5 28:=E5 28:=E5 28:=E5 28:=E5 28:=E5 28:=E5 28:=E5 8:=E5 32:=E5 32:=F5 32:=E5 32:=F5 32:=A5 32:=G5 32:=F6 32:=E6 32:=D6 32:=C6 32:=B5 32:=A5 32:=G#5 32:=G-5 32:=E5 32:=B4 32:=Bn4 32:=C5 32:=D5 32:=Dn5 32:=E5
+  b: 20:=E4+=B3+=G3 20:=G2 20:=E3 20:=B3 20:=G4 4r 20:=B1 20:=A2 20:=E3 20:=C4 20:=G4 4r
+// b3 conf=L long 32nd run, accidentals uncertain, bar continues

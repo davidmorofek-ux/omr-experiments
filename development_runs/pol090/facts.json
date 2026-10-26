@@ -1,0 +1,242 @@
+{
+ "key": "2-",
+ "meter": "3/4",
+ "meter_printed": true,
+ "tuplets": "none",
+ "notes": "Piano grand staff, 5 systems. Tempo di Valse, ma non troppo vivo. Key B-flat and E-flat (2 flats) on both staves. Grace notes (small notes) in S1, S2 bars. No clef changes, repeats or multirests. Opening bar starts with a grace note and chord (probably full bar). Each system ends with a printed single bar line.",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": "Piano"
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2-",
+   "barlines": [
+    {
+     "x": 765,
+     "kind": "single"
+    },
+    {
+     "x": 988,
+     "kind": "single"
+    },
+    {
+     "x": 1261,
+     "kind": "single"
+    },
+    {
+     "x": 1513,
+     "kind": "single"
+    },
+    {
+     "x": 1715,
+     "kind": "single"
+    },
+    {
+     "x": 1911,
+     "kind": "single"
+    },
+    {
+     "x": 2173,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2-",
+   "barlines": [
+    {
+     "x": 581,
+     "kind": "single"
+    },
+    {
+     "x": 840,
+     "kind": "single"
+    },
+    {
+     "x": 1090,
+     "kind": "single"
+    },
+    {
+     "x": 1350,
+     "kind": "single"
+    },
+    {
+     "x": 1627,
+     "kind": "single"
+    },
+    {
+     "x": 1885,
+     "kind": "single"
+    },
+    {
+     "x": 2175,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2-",
+   "barlines": [
+    {
+     "x": 551,
+     "kind": "single"
+    },
+    {
+     "x": 846,
+     "kind": "single"
+    },
+    {
+     "x": 1121,
+     "kind": "single"
+    },
+    {
+     "x": 1357,
+     "kind": "single"
+    },
+    {
+     "x": 1597,
+     "kind": "single"
+    },
+    {
+     "x": 1906,
+     "kind": "single"
+    },
+    {
+     "x": 2172,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2-",
+   "barlines": [
+    {
+     "x": 590,
+     "kind": "single"
+    },
+    {
+     "x": 869,
+     "kind": "single"
+    },
+    {
+     "x": 1208,
+     "kind": "single"
+    },
+    {
+     "x": 1529,
+     "kind": "single"
+    },
+    {
+     "x": 1857,
+     "kind": "single"
+    },
+    {
+     "x": 2174,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "2-",
+   "barlines": [
+    {
+     "x": 655,
+     "kind": "single"
+    },
+    {
+     "x": 990,
+     "kind": "single"
+    },
+    {
+     "x": 1356,
+     "kind": "single"
+    },
+    {
+     "x": 1645,
+     "kind": "single"
+    },
+    {
+     "x": 1941,
+     "kind": "single"
+    },
+    {
+     "x": 2173,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  }
+ ]
+}

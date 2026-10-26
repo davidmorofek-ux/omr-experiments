@@ -1,0 +1,32 @@
+key 3#
+meter 6/8
+bar 20
+  a: 8:=B4 8:=F4 8:=B4 8:=F5 8:=F5 8:=B5+=F6
+  b: 4:=D3+=F3+=B3 4r 4:=D2+=D3
+// b20 conf=M chord/octave readings
+bar 21
+  a: 4:=E#5+=B5+=E#6 8r 8:=E5 8:=B5 8:=E6
+  b: 4:=C2+=C3 *clefG2 4:=C4 4:=B4
+// b21 conf=L chord accidentals unclear, open head near C4 not read
+bar 22
+  a: 4:=G5+=D6+=A6 8r 8:=En5 8:=D5 8:=F5+=D6
+  b1: 4:=A4 4r 4:=A4
+  b2: 4:=C4 4:=B#3 4r
+// b22 conf=L lower voice and open shape unclear
+bar 23
+  a: 4:=C5+=E#5+=C6 8r 8:=C5 8:=G4 8:=G5
+  b: 4:=C4+=G4 *clefF4 4:=C3 4:=E#4
+// b23 conf=M
+bar 24
+  a: 4:=B4+=C5+=B5 8r 8:=G4 8:=A4 8:=B#4+=A5
+  b: 4:=F4 4:=C3 4:=F4
+// b24 conf=M
+bar 25
+  a: 4:=G4+=C5+=G5 8r 8:=G4 8:=C4 8:=C5
+  b: 4:=E#4 4:=C3 4:=B3
+// b25 conf=M
+bar 26
+  a: 4:=En4+=F4+=En5 8r 8:=E4 8:=D4 8:=F4+=D5
+  b1: 4:=A3 4r 4:=A3
+  b2: 4:=C3 4:=B#2 4r
+// b26 conf=L

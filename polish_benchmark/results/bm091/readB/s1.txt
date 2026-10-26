@@ -1,0 +1,14 @@
+key 3-
+meter 3/4
+bar 1
+  a: qq32:=E4 qq32:=G4 qq32:=C5 8..:=E5 32:=D5 2:=C5
+  b: qq32:=C2 qq32:=E2 qq32:=G2 8..:=C3 32:=C4+=E4 8:=C4+=E4 8:=C4+=E4 8:=C4+=E4 8:=C4+=E4
+// b1 conf=M dotting 8.. + 32 inferred from beams and bar sum
+bar 2
+  a: qq32:=G4 qq32:=C5 qq32:=E5 8..:=G5 32:=F5 2:=E5
+  b: qq32:=C2 qq32:=E2 qq32:=G2 8..:=C3 32:=C4+=E4 8:=C4+=E4 8:=C4+=E4 8:=C4+=E4 8:=C4+=E4
+// b2 conf=M
+bar 3
+  a: qq32:=C5 qq32:=E5 qq32:=G5 4:=C6+=C5 4:=E6+=E5 8r 48:=E6 48:=F6 48:=G6 48:=F6 48:=E6 48:=D6
+  b: qq32:=C2 qq32:=E2 qq32:=G2 8..:=C3 32:=C4+=E4 8:=C4+=E4 8:=C4+=E4 8:=C4+=E4 8:=C4+=E4
+// b3 conf=L ledger-line chords and six-note pitches uncertain; bass clef changes to G2 at bar end (not written)

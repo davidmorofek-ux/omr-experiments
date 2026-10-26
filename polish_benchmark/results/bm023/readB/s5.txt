@@ -1,0 +1,14 @@
+key 0
+meter 3/4
+bar 15
+  a: 8.:=E6 16:=G5+=Dn6 8:=E6 8:=G6 8:=F6 8:=Dn6
+  b: 16:=C3 16:=G3 16:=E3 16:=G3 16:=C3 16:=G3 16:=E3 16:=G3 16:=B2 16:=G3 16:=D3 16:=G3
+// b15 conf=M 8va applied; accidental before D read as natural; bass C3/B2 pitches near line
+bar 16
+  a: 8.:=E6 16:=G5+=D6 16:=C6 16:=B5 16:=D6 16:=C6 16:=B6 16:=A6 16:=G6 16:=F6
+  b: 16:=C3 16:=G3 16:=E3 16:=G3 16:=E3 16:=C4 16:=G3 16:=C4 16:=F3 16:=D4 16:=A3 16:=D4
+// b16 conf=M 8va applied
+bar 17
+  a: 16:=E6 16:=G6 16:=F6 16:=D6 4:=D6 8:=C6 8r
+  b: 8:=G3 8:=G3+=B3+=F4 8r 8:=G3+=B3+=F4 8:=C4+=E4 8r
+// b17 conf=M chord pitches near ledger lines

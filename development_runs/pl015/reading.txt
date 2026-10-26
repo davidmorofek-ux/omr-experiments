@@ -1,0 +1,88 @@
+key 5#
+meter 2/4 hidden
+clef a G2
+clef b F4
+bar 1
+  a: 4:=E4+=An4+=C5+=E5 4:=A4+=C5+=E5
+  b: <p> 8:=An1 8:=E3+=An3+=C4L 8:=A3+=C4+=E4 8:=E3+=A3+=C4J
+bar 2
+  a: 4:=E4+=An4+=C5+=E5 4:=A4+=C5+=E5
+  b: 8:=An1 8:=E3+=An3+=C4L 8:=A3+=C4+=E4 8:=E3+=A3+=C4J
+bar 3
+  a: 4:=E4+=An4+=Cn5+=E5 4:=A4+=C5+=E5
+  b: 8:=An1 8:=E3+=An3+=Cn4L 8:=A3+=C4+=E4 8:=E3+=A3+=C4J
+bar 4
+  a: 4:=E4+=Cn5+=E5 4:=F4+=C5+=E5
+  b: 8:=An1 8:=E3+=An3+=Cn4L 8:=A3+=C4+=E4 8:=E3+=A3+=C4J
+bar 5
+  a: (16:=Gn4+=B4+=E5L 16:=F5 16:=Gn5 16:=A#5J) 4:=B5
+  b: <cresc.> 8:=E2 8:=E3+=B3L 8:=Gn3+=E4 8:=E3+=B3J
+bar 6
+  a: 16:=B5L 16:=A5 16:=B5 16:=A5J 16:=Gn5L 16:=F5 16:=G5 16:=F5J
+  b: 8:=E2 8:=E3+=B3L 8:=Gn3+=E4 8:=E3+=B3J
+bar 7
+  a: (16:=E5L 16:=F5 16:=Gn5 16:=F5)J 8:=E5L 8:=E5J
+  b: 8:=E2 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+bar 8
+  a: 2:=E5[
+  b: 8:=E2 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+bar 9
+  a: 16:=E5]L 16:=F5 16:=Gn5 16:=A#5J 4:=B5[
+  b: 8:=E2 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+bar 10
+  a: (16:=B5]L 16:=E6 16:=Cn6 16:=B5J 16:=A5L 16:=B5 16:=A5 16:=Gn5J
+  b: 8:=E2 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+bar 11
+  a: 16:=F5L 16:=An5 16:=Gn5 16:=F5J 8:=E5L) 8:=E5J
+  b: 8:=E2 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+bar 12
+  a: 2:=E5[
+  b: 8:=E2 8:=E3+=B3L 8:=Gn3+=E4 8:=E3+=B3J
+bar 13
+  a: 4:=E5] 4:=E5^[
+  b: 8:=Gn2L 8:=Cn4+=E3 <cresc.> 8:=E4+=C4 8:=C4+=E3J
+bar 14
+  a: 4:=E5] 4:=E5^[
+  b: 8:=Gn2L 8:=Cn4+=E3 8:=E4+=C4 8:=C4+=E3J
+bar 15
+  a: 4:=E5] 4:=E5[
+  b: 8:=An2L 8:=Cn4+=E3 8:=E4+=C4 8:=C4+=E3J
+bar 16
+  a: 4:=E5] (4:=E5
+  b: <dim.> 8:=A#2L 8:=C#4+=F3 8:=E4+=C4 8:=C4+=F3J
+bar 17
+  a: 4:=D5) 4:=D5[
+  b: <pp> 8:=B2L 8:=B3+=D3 8:=D4+=F3 8:=B3+=D3J
+bar 18
+  a: 4:=D5'[ 4:=D5'_
+  b: 8r 8:=B3+=D3L 8:=D4+=F3 8:=B3+=D3J
+bar 19
+  a: 16:=D5]L (16:=F5 16:=E5 16:=D5J 16:=C5L) 16r (16:=C5 16:=B4J)
+  b: 8r 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+bar 20
+  a: 2:=D5[
+  b: 8r 8:=B3+=D3L 8:=D4+=F3 8:=B3+=D3J
+bar 21
+  a: 16:=D5]L (16:=F5 16:=E5 16:=D5J qq32:=C5 qq32:=D5 16:=C5L 16:=B4 16:=A-4 16:=Gn4J)
+  b: 8r 8:=B3+=E3L 8:=E4+=Gn3 8:=B3+=E3J
+bar 22
+  a: (q16:=D4 4:=F4) (8:=B4L 16:=A-4 16:=G4J)
+  b: 8r 8:=B3+=D3L 8:=D4+=F3 8:=B3+=D3J
+bar 23
+  a: (8:=F4L 16:=E4 16:=D4J) 16:=C4L 16r (16:=C4 16:=B3J)
+  b: 8:=B1 8:=F3+=B2L 8:=A3+=E3 8:=F3+=B2J
+bar 24
+  a: 2:=D4
+  b: 8:=B1 8:=F3+=B2L 8:=B3+=D3 8:=F3+=B2J
+bar 25
+  a: qq32:=D4 qq32:=F4 qq32:=B4 (4:=D5' 4:=D5')
+  b: <cresc.> 8:=B1 8:=B3+=D3L 8:=D4+=F3 8:=B3+=D3J
+bar 26
+  a: qq32:=D4 qq32:=F##4 qq32:=B4 (4:=D5' 4:=D5')
+  b: 8:=A1 8:=B3+=D3L 8:=D4+=F##3 8:=B3+=D3J
+bar 27
+  a: qq32:=D4 qq32:=G4 qq32:=B4 (16:=D5L 16:=F5 16:=E5 16:=D5J 16:=C5L) 16r (16:=C5 16:=B4J)
+  b: 8:=G1 8:=B3+=D3L 8:=D4+=G3 8:=B3+=D3J
+bar 28
+  a: qq32:=D4 qq32:=F4 qq32:=A4 2:=D5+=A4
+  b: 8:=F1 8:=A3+=D3L 8:=D4+=F3 8:=A3+=D3J

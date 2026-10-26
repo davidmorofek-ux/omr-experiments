@@ -1,0 +1,26 @@
+key 3#
+meter 6/8
+bar 14
+  a: 8:=F4 8:=E4 8:=C5 8:=E5 8:=C5 8:=C6
+  b: 4:=C4 4:=E3 4:=A2
+// b14 conf=H
+bar 15
+  a: 4:=E5+=A5+=E6 8r 8:=A4 8:=C5 8:=E5
+  b: 4:=F2 4:=A3 4:=E4
+// b15 conf=M bass A3 group has slur curl beside head
+bar 16
+  a: 8:=D5 8:=A4 8:=D5 8:=A5 8:=A5 8:=D6+=A6
+  b: 4:=D4+=A3+=F3 4r 4:=F2+=F3
+// b16 conf=M
+bar 17
+  a: 4:=G5+=D6+=G6 8r 8:=G4 8:=B4 8:=D5
+  b: 4:=E#2+=E#3 4:=G3 4:=D4
+// b17 conf=M
+bar 18
+  a: 8:=C5 8:=Gn4 8:=C5 8:=Gn5 8:=G5 8:=C6+=Gn6
+  b: 4:=En3+=Gn3+=C4 4r 4:=E2+=E3
+// b18 conf=M
+bar 19
+  a: 4:=F5+=C6+=F6 8r 8:=F4 8:=A#4 8:=C5
+  b: 4:=D2+=D3 4:=F3 4:=C4
+// b19 conf=M

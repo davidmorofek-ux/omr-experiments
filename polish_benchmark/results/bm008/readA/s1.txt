@@ -1,0 +1,11 @@
+key 2#
+meter 4/4
+bar 1
+  a: <f> q16:=C6 4:=F6;[ (64:=F6L] 64:=E#6 64:=D6 64:=C6 64:=En6 64:=D6 64:=C6 64:=B5 64:=C6 64:=B5 64:=A5 64:=G#5 64:=A5 64:=G5 64:=F5 64:=E#5 64:=F5 64:=E5 64:=D5 64:=C5 64:=En5 64:=D5 64:=C5 64:=B4 64:=C5 64:=B4 64:=A4 <p> 64:=G#4 64:=A4 64:=G4 64:=F4 64:=E#4 64:=A4 64:=G4 64:=F4 64:=E4 <"ritard."> 64:=A4 64:=G4 64:=F4 64:=E4 64:=A4 64:=G4 64:=F4 64:=E4 64:=A4 64:=G4 64:=F4 64:=E4 64:=E4) 64:=E4J <pp> 80:=E4L 80:=E4 80:=E4 80:=E4 80:=E4J
+  b: 4:=A2+=F3+=C4; q16:=A1+=B2 4.:=A1+=B2+=F3+=D4; 8r 8:=B2[+=G3+=D4[ 8:=B2]+=G#3+=D4]
+  // b1 conf=L unresolved-sum (treble 4.375): free cadenza run, durations of run (64ths assumed, final 5 quintuplet) guessed; accidentals read as #E6 nE6 #G5 #E5 nE5 #G4 #E4 (blurry); 4 AGFE groups
+bar 2
+  a1: 8.:=F4L 16:=G#4 8:=A4 8:=B4J 8.:=C5L (16:=C5J 8..:=E#4L) 32:=Gn4J
+  a2: 4.:=C4 8:=D4+=F4 4:=C4+=F4 4:=B3
+  b: 4.:=A2+=A3 8:=G#2+=G#3 8:=A2+=A3L 8:=B2J 4:=C3[
+  // b2 conf=L second part of the bar continues in the next system; upper-voice rhythm inferred from beams

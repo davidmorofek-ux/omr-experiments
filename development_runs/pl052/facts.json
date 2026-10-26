@@ -1,0 +1,215 @@
+{
+ "key": "0",
+ "meter": "2/4",
+ "meter_printed": false,
+ "tuplets": "none",
+ "notes": "Voice (a, lyrics below) plus piano (b treble, c bass). Meter 2/4 inferred (no time signature printed at start). Tempo: a tempo (S1), leggiero (piano S1), grazioso (S3), con duolo and ritard. (S4). Key signature 3 flats (Bb Eb Ab) and meter 6/8 printed after the double bar at the end of S4, applying to the next system. Grace notes (acciaccaturas) in piano treble S1 bars 1-4. Accidentals are written in the notes only.",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 533,
+     "kind": "single"
+    },
+    {
+     "x": 817,
+     "kind": "single"
+    },
+    {
+     "x": 1083,
+     "kind": "single"
+    },
+    {
+     "x": 1364,
+     "kind": "single"
+    },
+    {
+     "x": 1715,
+     "kind": "single"
+    },
+    {
+     "x": 2017,
+     "kind": "single"
+    },
+    {
+     "x": 2332,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "x of bars from overview scaling; bar at 1083 not in script list"
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 521,
+     "kind": "single"
+    },
+    {
+     "x": 873,
+     "kind": "single"
+    },
+    {
+     "x": 1227,
+     "kind": "single"
+    },
+    {
+     "x": 1411,
+     "kind": "single"
+    },
+    {
+     "x": 1698,
+     "kind": "single"
+    },
+    {
+     "x": 1993,
+     "kind": "single"
+    },
+    {
+     "x": 2320,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 589,
+     "kind": "single"
+    },
+    {
+     "x": 865,
+     "kind": "single"
+    },
+    {
+     "x": 1162,
+     "kind": "single"
+    },
+    {
+     "x": 1456,
+     "kind": "single"
+    },
+    {
+     "x": 1702,
+     "kind": "single"
+    },
+    {
+     "x": 2004,
+     "kind": "single"
+    },
+    {
+     "x": 2306,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bars at 1162 and 1702 missed by script"
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 589,
+     "kind": "single"
+    },
+    {
+     "x": 894,
+     "kind": "single"
+    },
+    {
+     "x": 1198,
+     "kind": "single"
+    },
+    {
+     "x": 1517,
+     "kind": "single"
+    },
+    {
+     "x": 1867,
+     "kind": "single"
+    },
+    {
+     "x": 2126,
+     "kind": "double"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bar at 589 missed by script; 3 flats and 6/8 after final double bar belong to next system"
+  }
+ ],
+ "title": "Polish-scores page 52 (development)"
+}

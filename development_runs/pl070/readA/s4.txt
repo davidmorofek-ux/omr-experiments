@@ -1,0 +1,25 @@
+key 5#
+meter 4/4
+bar 16
+  a: (4:=G5 4:=B4 4:=G4 4:=A4)
+  b: (4:=F3+=Dn4 4:=B3 4:=F3+=D4 4:=B3)
+// b16 conf=M natural before D4 chord 1, 2-note chords
+bar 17
+  a: qq16:=G4 qq16:=A4 (4:=G4 8:=A4L 8:=B4J) 2:=C5[
+  b: (4:=F3+=G3+=C4 4:=B3 4:=F3+=G3+=C4 4:=B3
+// b17 conf=H
+bar 18
+  a: 2:=C5] 2:=C5
+  b1: 4:=F3+=G3+=C4 4:=B3 4:=F3+=G3+=E#4 4:=B3)
+  b2: <"m.d."> 1:=B1
+// b18 conf=M sharp before E4 in chord 3; low whole B1 (2 ledgers, head below)
+bar 19
+  a: (4:=En5 4:=D5 4:=C5 4:=G4)
+  b1: (4:=F3+=G3+=En4 4:=B3 4:=F3+=G3+=E4 4:=B3
+  b2: 1r
+// b19 conf=M naturals before E5 and E4
+bar 20
+  a: 1:=C5[
+  b1: 4:=F3+=G3+=E4 4:=B3 4:=F3+=G3+=E4 4:=B3)
+  b2: 2:=B1 (2:=B1
+// b20 conf=M low halves B1; beat 1 head hidden by Ped sign, read like beat 3

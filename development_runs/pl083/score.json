@@ -1,0 +1,379 @@
+{
+ "reference": "dataset kern (btrkeks/polish-scores)",
+ "notes": {
+  "notes_ref": 346,
+  "notes_pred": 346,
+  "pitch_correct": 0.9566,
+  "exact": 0.9393,
+  "pitch_errors": 7,
+  "accidental_errors": 1,
+  "duration_errors": 6,
+  "missing": 7,
+  "extra": 7,
+  "cross_staff": 6,
+  "bars_ref": 34,
+  "bars_pred": 34,
+  "bar_length_errors": 0
+ },
+ "text": {
+  "raw": {
+   "CER": 0.1438,
+   "SER": 0.1528,
+   "LER": 0.3472
+  },
+  "normalised": {
+   "CER": 0.1078,
+   "SER": 0.1044,
+   "LER": 0.2442
+  }
+ },
+ "marks": {
+  "slur": {
+   "ref": 154,
+   "pred": 119,
+   "correct": 108,
+   "precision": 0.908,
+   "recall": 0.701,
+   "f1": 0.791
+  },
+  "tie": {
+   "ref": 11,
+   "pred": 18,
+   "correct": 8,
+   "precision": 0.444,
+   "recall": 0.727,
+   "f1": 0.552
+  },
+  "beam": {
+   "ref": 83,
+   "pred": 83,
+   "correct": 80,
+   "precision": 0.964,
+   "recall": 0.964,
+   "f1": 0.964
+  },
+  "grace": {
+   "ref": 1,
+   "pred": 1,
+   "correct": 1,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "error_kinds": {
+  "pitch": 7,
+  "extra": 7,
+  "missing": 7,
+  "duration": 6,
+  "accidental": 1
+ },
+ "per_bar": {
+  "1": {
+   "pitch": 1,
+   "extra": 2,
+   "mark:slur": 5,
+   "mark:tie": 1
+  },
+  "2": {
+   "mark:slur": 1
+  },
+  "3": {
+   "extra": 2,
+   "mark:slur": 4
+  },
+  "6": {
+   "mark:beam": 2,
+   "mark:slur": 1
+  },
+  "7": {
+   "mark:slur": 3
+  },
+  "8": {
+   "pitch": 1,
+   "mark:slur": 2
+  },
+  "11": {
+   "pitch": 1,
+   "missing": 1
+  },
+  "13": {
+   "mark:slur": 2
+  },
+  "14": {
+   "mark:slur": 2
+  },
+  "15": {
+   "pitch": 1,
+   "missing": 2
+  },
+  "16": {
+   "mark:tie": 2,
+   "mark:slur": 2
+  },
+  "17": {
+   "missing": 1,
+   "mark:slur": 2
+  },
+  "18": {
+   "mark:slur": 3,
+   "mark:tie": 1
+  },
+  "19": {
+   "missing": 1,
+   "mark:slur": 2
+  },
+  "20": {
+   "duration": 3,
+   "missing": 2,
+   "extra": 2,
+   "mark:slur": 3,
+   "mark:tie": 1
+  },
+  "21": {
+   "mark:slur": 3
+  },
+  "22": {
+   "accidental": 1,
+   "pitch": 1
+  },
+  "23": {
+   "mark:slur": 2,
+   "mark:tie": 1
+  },
+  "24": {
+   "pitch": 2,
+   "mark:slur": 1
+  },
+  "26": {
+   "mark:slur": 4,
+   "mark:tie": 1
+  },
+  "27": {
+   "extra": 1,
+   "mark:slur": 6,
+   "mark:tie": 5
+  },
+  "28": {
+   "mark:slur": 3,
+   "mark:tie": 1
+  },
+  "29": {
+   "duration": 3,
+   "mark:slur": 1,
+   "mark:beam": 2
+  },
+  "30": {
+   "mark:slur": 1,
+   "mark:beam": 1
+  },
+  "31": {
+   "mark:beam": 1,
+   "mark:slur": 3
+  }
+ },
+ "examples": [
+  [
+   "1",
+   "0",
+   "pitch +2 steps",
+   "B3",
+   "D4"
+  ],
+  [
+   "1",
+   "0",
+   "extra",
+   "C#2",
+   "1"
+  ],
+  [
+   "1",
+   "0",
+   "extra",
+   "C#3",
+   "1"
+  ],
+  [
+   "3",
+   "0",
+   "extra",
+   "D2",
+   "1"
+  ],
+  [
+   "3",
+   "0",
+   "extra",
+   "D3",
+   "1"
+  ],
+  [
+   "8",
+   "1",
+   "pitch -2 steps",
+   "D5",
+   "B-4"
+  ],
+  [
+   "11",
+   "1",
+   "pitch +2 steps",
+   "F#3",
+   "A3"
+  ],
+  [
+   "11",
+   "0",
+   "missing",
+   "B1",
+   "1"
+  ],
+  [
+   "15",
+   "0",
+   "pitch -1 steps",
+   "G#2",
+   "F#2"
+  ],
+  [
+   "15",
+   "0",
+   "missing",
+   "G#2",
+   "1"
+  ],
+  [
+   "15",
+   "0",
+   "missing",
+   "A3",
+   "2"
+  ],
+  [
+   "17",
+   "0",
+   "missing",
+   "G#3",
+   "2"
+  ],
+  [
+   "19",
+   "0",
+   "missing",
+   "F#3",
+   "2"
+  ],
+  [
+   "20",
+   "0",
+   "duration",
+   "B3",
+   "1",
+   "3/2"
+  ],
+  [
+   "20",
+   "0",
+   "duration",
+   "D3",
+   "1",
+   "3/2"
+  ],
+  [
+   "20",
+   "0",
+   "duration",
+   "F#3",
+   "1",
+   "3/2"
+  ],
+  [
+   "20",
+   "0",
+   "missing",
+   "D3",
+   "1"
+  ],
+  [
+   "20",
+   "0",
+   "missing",
+   "D2",
+   "1"
+  ],
+  [
+   "20",
+   "0",
+   "extra",
+   "D2",
+   "1/2"
+  ],
+  [
+   "20",
+   "0",
+   "extra",
+   "D3",
+   "1/2"
+  ],
+  [
+   "22",
+   "0",
+   "accidental",
+   "B3",
+   "B#3"
+  ],
+  [
+   "22",
+   "1",
+   "pitch +1 steps",
+   "G#6",
+   "A6"
+  ],
+  [
+   "24",
+   "1",
+   "pitch -2 steps",
+   "D5",
+   "B4"
+  ],
+  [
+   "24",
+   "1",
+   "pitch -2 steps",
+   "E5",
+   "C#5"
+  ],
+  [
+   "27",
+   "1",
+   "extra",
+   "D#4",
+   "1"
+  ],
+  [
+   "29",
+   "1",
+   "duration",
+   "G#4",
+   "1",
+   "1/2"
+  ],
+  [
+   "29",
+   "1",
+   "duration",
+   "C#5",
+   "1",
+   "1/2"
+  ],
+  [
+   "29",
+   "1",
+   "duration",
+   "G#5",
+   "1",
+   "1/2"
+  ]
+ ]
+}

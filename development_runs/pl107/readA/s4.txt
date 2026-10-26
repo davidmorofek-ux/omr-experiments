@@ -1,0 +1,31 @@
+key 4#
+meter 2/4
+bar 19
+  a1: (8:=F4L 16:=E4J) 16r 4r
+  a2: 16:=F4L 16:=A3 16:=E4J 16r 4r
+  b: (16:=E3L 16:=G3 16:=E3 16:=B2J 8:=E2) <f> (16:=E3L 16:=F3J
+ // b19 conf=M
+bar 20
+  a: 2r
+  b: 8:=G3wL 16:=F3 16:=E3J) (8:=An3WL 16:=G3 16:=F3J
+ // b20 conf=M
+bar 21
+  a: 2r
+  b: 8.:=B3'L) 16:=F3'J (8:=An3L 16:=G3 16:=F3J
+ // b21 conf=M
+bar 22
+  a: 2r
+  b: 16:=G3'L) 16:=E3' 16:=G3' 16:=C4'J 16:=B3'L 16:=F3' 16:=G3' 16:=A3'J
+ // b22 conf=M
+bar 23
+  a: 2r
+  b: 16:=G3'L 16:=E3' 16:=G3' 16:=C4'J 16:=B3'L 16:=F3' 16:=G3' 16:=A3'J
+ // b23 conf=M
+bar 24
+  a: 4r 8r <p> (16:=B3L 16:=C4J
+  b: 16:=G3'L 16:=E3' 16:=F3' 16:=Gn3'J 16:=F3'L 16:=E3' 16:=D3' 16:=C3'J
+ // b24 conf=M sign before 4th b note read as natural
+bar 25
+  a: 8:=D4WL 16:=C4 16:=B3J) (8:=E#4WL 16:=D4 16:=C4J
+  b: 8:=B2'L 8:=D3' 8:=G3' 8:=B2[J
+ // b25 conf=M E sharp printed

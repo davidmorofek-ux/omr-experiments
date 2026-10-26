@@ -1,0 +1,30 @@
+key 0
+meter 3/8
+bar 7
+  a: 8.r (16:=D5L 16:=C5 16:=B4J
+  b1: 16:=D3L 16:=D4 16:=C4 16:=B3 16:=A3 (16:=G#3J
+  b2: (4.:=D3
+// b7 conf=M dotted rest then 3 sixteenths; bar is 6/16
+bar 8
+  a: 8.:=F5L 16:=E5 16:=C5 16:=A4J)
+  b1: 16:=G3L) 16:=B3 16:=A3J 8.r
+  b2: 8.:=C3) 16r 8r
+// b8 conf=M b1 final rest added to fill voice
+bar 9
+  a1: 16:=E4L[ 16:=E4] 16:=D#4 (16:=E4+=C#4+=G3 16:=F4+=Dn4+=A3 16:=G4+=E4+=B-3J
+  a2: 16r 8:=A3 8.r
+  b: <dim.> 16r (16:=C3L 16:=B2 16:=B-2 16:=A2 16:=G2J
+// b9 conf=L chord pitches pos4-6 uncertain
+bar 10
+  a1: 8:=A4L 16:=E4+=G#4+=B3) (16:=A4+=F#4+=C4 16:=B4+=Fn4+=G4 16:=C5+=F4+=G4J
+  a2: 16:=E4+=A3L 16:=D4J 4r
+  b: 16:=F2L 16:=F3 16:=E3 16:=D#3 16:=Dn3 16:=C3J)
+// b10 conf=L dense chords
+bar 11
+  a: 16:=D5+=G#4+=F#4L) (16:=E5+=C#5[+=Gn4[ 16:=G5+=C#5]+=G4]^)  (16:=F5+=Cn5+=F4~ 16:=E5+=B4[+=G4~) 16:=D5+=B4]+=F4~J
+  b: 16:=B2L (16:=B-2+=B-1 16:=A2+=A1) (16:=A-2+=A-1 16:=G2+=G1) 16:=G3[+=G2[J
+// b11 conf=L chords and accidentals uncertain
+bar 12
+  a: (8.:=G5+=B4+=F4L 16:=C5+=E4J) 16r 16r
+  b: 8.:=G3]+=G2]L 16:=C2 16:=G2 16:=C3J
+// b12 conf=L bass: short beam stub sits on first chord, but C2 aligns with treble C5 (3/16), so read 8. 16 16 16

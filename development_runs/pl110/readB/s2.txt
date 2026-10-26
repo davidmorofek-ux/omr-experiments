@@ -1,0 +1,25 @@
+key 6-
+meter 3/4
+bar 6
+  a: 4:=F5+=C-5+=F4 12:=F3 12:=C4 12:=F4 12:=F4 12:=C5 12:=F5
+  b: 4:=Dn3+=Dn2 4r 4:=C-4+=A3
+// b6 conf=M triplets inferred, chord C-5 flat printed
+bar 7
+  a: 12:=E5 12:=E4 12:=B4 12:=E5[ 12:=E5] 12:=B5[ 4:=E5]+=B5]+=E6
+  b: 4:=B3+=G3 4r 4:=G3+=G2
+// b7 conf=M
+bar 8
+  a: 8r 8:=F-6+=A5 8:=G6+=B5 8:=F6+=A5 8:=E6+=G5 8:=D6+=F-5
+  b1: 4:=D-3+=D-2 4:=B3 4:=E-4
+  b2: 4r 2:=B3+=G3
+// b8 conf=M lower inner voice heads uncertain
+bar 9
+  a: 4:=C6[+=E5[ 8.:=C6]+=E5] 16:=C6+=E5 4:=A5+=C5
+  b1: 4:=E3+=E2 4:=C4 4:=E4
+  b2: 4r 2:=C4+=A3
+// b9 conf=M
+bar 10
+  a: 8r 8:=B5+=D5 8:=C6+=E5 8:=B5+=D5 8:=A5+=C5 8:=Gn5+=B4
+  b1: 4:=E3+=E2 4:=Gn3 4:=D4
+  b2: 4r 2:=G3+=E3
+// b10 conf=M

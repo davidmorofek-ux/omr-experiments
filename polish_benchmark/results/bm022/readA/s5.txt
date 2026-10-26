@@ -1,0 +1,23 @@
+key 1-
+meter 3/4
+key 4- @23
+bar 23
+  a: 4:=G4[ 16:=G4]L (16:=C5 16:=Bn4 16:=B-4J 16:=An4L 16:=A-4 16:=G4 16:=G-4J
+  b: (4:=En2 8:=G3+=C3) 8r 8r 16r 16:=D-2
+// b23 conf=M
+bar 24
+  a: qq16:=F4 qq16:=Gn4 8:=F4L) (8:=En4 8:=F4 8:=G4 8:=A4 8:=B-4J
+  b: 8:=Dn2 8r 4:=Dn3+=A3+=Bn3 8r 16r 16:=D-2
+// b24 conf=M grace accidental read as courtesy natural
+bar 25
+  a: 8:=Bn4L) 16r 16:=C5J (4.:=C6+=A5+=C5 8:=A5+=C5
+  b: 8:=C2 8r 2:=G3+=C4+=G4+=B4:
+// b25 conf=L bass half-note chord heads obscured, pitches guessed from ledger positions
+bar 26
+  a: 8:=Bn4+=A5L) 16r (16:=Bn4+=G5J 4:=Dn5+=Bn4 4:=En5+=B-4
+  b: <pp> 8:=C2L *clefC4 16r 16:=B2J[ 4:=G3+=B2] 4:=F3 *clefF4
+// b26 conf=M 16th rests read from scan; tenor clef B2 tied
+bar 27
+  a: 4:=F5+=A4) 8:=F6+=C6+=F5 8r 4r
+  b: 4:=F2 8:=F3+=C4+=A4 8r 4r
+// b27 conf=M top chord pitches uncertain

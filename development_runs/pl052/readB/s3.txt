@@ -1,0 +1,37 @@
+key 0
+meter 2/4
+bar 15
+  a: 8:=C5 16:=E5 16:=D5 8:=C5 8:=C5
+  b: 8r 8:=C4+=F4+=A4 8r 8:=A3+=C4+=F4
+  c: 8:=F2 8r 8:=F3 8r
+// b15 conf=M
+bar 16
+  a: 4:=C5 8:=D5 8:=C5
+  b: 8r 8:=C4+=F4+=C5 8r 8:=C4+=F4+=C5
+  c: 8:=A2 8r 8:=A-2 8r
+// b16 conf=M
+bar 17
+  a: 4:=Bn4 8:=G5 8:=B-4
+  b: 8r 8:=D4+=F4+=Bn4 8r 8:=D4+=F4+=B-4
+  c: 8:=G2 8r 8:=G3 8r
+// b17 conf=M
+bar 18
+  a: 4:=B-4 8:=C5 8:=B4
+  b: 8r 8:=D4+=E4+=B-4 8r 8:=C4+=E4+=B4
+  c: 8:=C3 8r 8:=C2 8r
+// b18 conf=M
+bar 19
+  a: 4.:=A4 8:=C5
+  b: 8r 8:=C4+=F4+=A4 8r 8:=C4+=F4+=A4
+  c: 8:=F2 8r 8:=F3 8r
+// b19 conf=M
+bar 20
+  a: 4:=C5 8:=B-4 8:=A4
+  b: 8r 8:=E-4+=A4+=C5 8:=D4+=G4+=B-4 8r
+  c: 8r 8:=F#2 8:=G2 8r
+// b20 conf=M
+bar 21
+  a: 4:=A4 8:=G4 8:=G4
+  b: 8r 8:=C4+=F#4+=A#4 8:=B-3+=D4+=G4 8r
+  c: 8r 8:=A2 8:=B-2 8r
+// b21 conf=L chords in b uncertain, last a note cut at tile edge

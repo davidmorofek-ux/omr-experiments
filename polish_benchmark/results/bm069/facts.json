@@ -1,0 +1,246 @@
+{
+ "key": "0",
+ "meter": "3/8",
+ "meter_printed": false,
+ "tuplets": "none seen",
+ "notes": "No key signature printed (no sharps/flats after clefs); all accidentals are inline. No time signature printed, 4/4 inferred (doubt). Tempo: 'leggiero sempre e piu vivo' quarter=108 above S3; 'a tempo' S4 and S6; 'riten.' S4; 'dolce' S1; 'pp' S3, S6; 'un poco crescendo' S5. Repeats: repeat_start after clef at S3 and S5 (not a bar line); repeat_end at right end of S4 and S6. Clef changes in lower staff (bass to treble and back): S1 seg4 end (x~1634) back to bass at end of seg6 (x~2287); S4 treble in seg1 (x~413), bass again end of seg3 (x~1830); S5 treble in seg2 (x~536), bass at start of seg4 (x~1340); S6 treble in seg1 (x~431), bass again in seg3 (x~1900). Bar lines x converted from strip pixels (approx). [orchestrator: meter 3/8, all readers]",
+ "grouping_note": "",
+ "systems": [
+  {
+   "system": 1,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 583,
+     "kind": "single"
+    },
+    {
+     "x": 991,
+     "kind": "single"
+    },
+    {
+     "x": 1344,
+     "kind": "single"
+    },
+    {
+     "x": 1683,
+     "kind": "single"
+    },
+    {
+     "x": 1983,
+     "kind": "single"
+    },
+    {
+     "x": 2296,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "meter inferred"
+  },
+  {
+   "system": 2,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 564,
+     "kind": "single"
+    },
+    {
+     "x": 868,
+     "kind": "single"
+    },
+    {
+     "x": 1258,
+     "kind": "single"
+    },
+    {
+     "x": 1693,
+     "kind": "single"
+    },
+    {
+     "x": 2063,
+     "kind": "single"
+    },
+    {
+     "x": 2296,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "bar line at x1693 found by eye (px1365 in strip), not a green tick"
+  },
+  {
+   "system": 3,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 364,
+     "kind": "single"
+    },
+    {
+     "x": 835,
+     "kind": "single"
+    },
+    {
+     "x": 1300,
+     "kind": "single"
+    },
+    {
+     "x": 1749,
+     "kind": "single"
+    },
+    {
+     "x": 2295,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "repeat_start after clef at x~270 not listed; last bar line at right end is single"
+  },
+  {
+   "system": 4,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 777,
+     "kind": "single"
+    },
+    {
+     "x": 1305,
+     "kind": "single"
+    },
+    {
+     "x": 1865,
+     "kind": "single"
+    },
+    {
+     "x": 2288,
+     "kind": "repeat_end"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  },
+  {
+   "system": 5,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 389,
+     "kind": "single"
+    },
+    {
+     "x": 889,
+     "kind": "single"
+    },
+    {
+     "x": 1338,
+     "kind": "single"
+    },
+    {
+     "x": 1826,
+     "kind": "single"
+    },
+    {
+     "x": 2296,
+     "kind": "single"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": "starts with repeat_start after clef (not a bar)"
+  },
+  {
+   "system": 6,
+   "x0": null,
+   "staves": [
+    {
+     "clef": "G2",
+     "name": ""
+    },
+    {
+     "clef": "F4",
+     "name": ""
+    }
+   ],
+   "key": "0",
+   "barlines": [
+    {
+     "x": 806,
+     "kind": "single"
+    },
+    {
+     "x": 1374,
+     "kind": "single"
+    },
+    {
+     "x": 2289,
+     "kind": "repeat_end"
+    }
+   ],
+   "continues": false,
+   "multirest": [],
+   "doubt": ""
+  }
+ ]
+}

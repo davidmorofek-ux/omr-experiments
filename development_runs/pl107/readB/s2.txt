@@ -1,0 +1,29 @@
+key 4#
+meter 2/4
+bar 7
+  a: 16:=G4 16:=E4 16:=B4 16:=C5 8:=D5 8:=Dn5+=E#4
+  b: 16:=G3 16:=A#3 16:=G3 16:=C3 16:=G3 16:=B3 16:=G3 16:=B2
+// b7 conf=L chord accidentals at beat 2 (natural on D5, sharp on E4) unclear; A#3 sharp unclear; dot under D5 read as staccato
+bar 8
+  a1: 8:=C5 16:=G4 16:=F4 8:=E4 16:=D4 16:=E4
+  a2: 8:=F4 8:=C4 4:=B#3
+  b: 16:=F3 16:=A3 16:=F3 16:=A2 16:=F3 16:=G3 16:=F3 16:=G2
+// b8 conf=M accidental before B3 read as sharp
+bar 9
+  a: 16:=D4 16:=G3 16:=C4 16:=E4 16:=D4 16:=A3 16:=D4 16:=F4
+  b: 8:=E3 4:=C2 8:=C2
+// b9 conf=M bass rhythm: odd rest-like mark above C2 ignored
+bar 10
+  a1: 8:=E4+=G4 8:=G4+=B4 8:=E4 8:=D4+=F4
+  a2: 16:=E4 16:=B3 16:=G4 16:=B3 16:=C4 16:=B3 16:=D4 16:=B3
+  b: 2:=E2
+// b10 conf=H
+bar 11
+  a1: 8:=F4+=A4 4:=E4+=G4 8:=E4
+  a2: 16:=F4 16:=B3 4r 8r
+  b: 8:=E2 24:=B2 24:=C3 24:=D3 16:=E3 16:=F3 16:=G3 16:=E3
+// b11 conf=M a2 rests added to fill voice, not printed
+bar 12
+  a: q8:=B4 16:=A4 16:=G4 16:=A4 16:=B4 16:=C5 16:=D5 16:=E5 16:=F5
+  b: 16:=C4 16:=B3 16:=C4 16:=D4 16:=E4 16:=C4 16:=B3 16:=A3
+// b12 conf=M

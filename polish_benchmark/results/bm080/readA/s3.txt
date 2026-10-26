@@ -1,0 +1,17 @@
+key 5#
+meter 4/4
+bar 7
+  a1: <sf> 4:=B3+=E4+=Gn4+=B4 4:=B6 4:=B5 4:=B4
+  a2: 4r (16:=E6L 16:=Gn6 16:=E6 16:=B5J 16:=E5L 16:=Gn5 16:=E5 16:=B4J 16:=E4L 16:=Gn4 16:=E4 16:=B3J)
+  b: (16:=C2L 16:=E3 16:=B2 16:=Gn2J 8:=C2) 8r 4:=C3+=Gn3+=B3+=E4: 4r
+// b7 conf=M 8va covers beat 2 group only (hook ends before group 3 at beat 3 start); Gn5 written n because natural printed earlier on G6 same bar; C2 eighth has no visible stem; chord ovals counted
+bar 8
+  a1: 8:=B4 8r (4:=B3+=B4 4:=An3+=An4 4:=Gn3+=Gn4
+  a2: 4r 2.:=E4
+  b: 16r (16:=E4L 16:=B3 16:=Gn3J 16:=C3L 16:=E3 16:=B2 16:=Gn2J 16:=C2L 16:=E3 16:=B2 16:=G2J 16:=C2L 16:=E3 16:=B2 16:=G2J)
+// b8 conf=M B3 in beat 2 assigned to the quarter chord with B4, hollow E4 dotted half own stem down
+bar 9
+  a1: 4:=F3+=F4) 4r 2:=F5[
+  a2: 2r 12:=F4L 12:=D5 12:=An4J 12:=F4L 12:=D5 12:=A4J
+  b: (12:=B#1L 12:=D3 12:=An2J 12:=B1L 12:=A2 12:=D3J 12:=B#2L 12:=D4 12:=An3J 12:=B2L 12:=D4 12:=A3J)
+// b9 conf=M triplet eighths not printed with a 3 in tile but 12 eighths in bass fill 4 beats only as triplets; B1/B2 follow bar sharp (first printed on B1 and B2)

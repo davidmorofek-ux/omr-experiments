@@ -1,0 +1,28 @@
+key 0
+key 5# @15
+meter 4/4
+bar 15
+  a1: 2:=C5] 2:=F4[
+  a2: 12:=C4L 12:=F4 12:=E4J 12:=C4L 12:=F4 12:=E4J 12:=F3L 12:=E4 12:=C4J 12:=F3L 12:=E4 12:=C4J
+  b: <cresc.> 4:=A1 4:=C2 4:=A1 4:=F1
+// b15 conf=M incoming tie on C5 assumed; F4 half to next bar slur not tie
+bar 16
+  a1: 2:=F4] 2:=B4[
+  a2: 12:=F3L 12:=D4 12:=B3J 12:=F3L 12:=D4 12:=B3J <"cresc.-un-poco"> 12:=B3L 12:=F4 12:=D4J 12:=B3L 12:=F4 12:=D4J
+  b: 4:=B1 4:=C2 4:=B1 4:=An1
+// b16 conf=M bass ledger count B1 vs A1
+bar 17
+  a1: 4:=B4] (4:=B4 4:=G5 4:=F5[)
+  a2: 12:=B3L 12:=F4 12:=Dn4J 12:=B3L 12:=F4 12:=D4J 12:=G4L 12:=Dn5 12:=B4J 12:=F4L 12:=D5 12:=B4J
+  b: 4:=G1 4:=Dn2 4:=B1 4:=G1
+// b17 conf=M
+bar 18
+  a1: 4:=F5] (4:=E#5 4:=B4 4:=Dn5[)
+  a2: 12:=F4L 12:=B4 12:=G4J 12:=E#4L 12:=B4 12:=G4J 12:=B3L 12:=G4 12:=Dn4J 12:=D4L 12:=B4 12:=G4J
+  b: 4:=C2 4:=G2 4:=E#2 4:=C2
+// b18 conf=M
+bar 19
+  a1: 4:=D5] (4:=Dn5 4:=C5 4:=B4)
+  a2: 12:=Dn4L 12:=B4 12:=G4J 12:=D4L 12:=B4 12:=G4J 12:=C4L 12:=B4 12:=G4J 12:=B3L 12:=G4 12:=D4J
+  b: 4:=E#2 4:=B2 4:=G2 4:=E2
+// b19 conf=M

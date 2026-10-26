@@ -1,0 +1,17 @@
+key 5#
+meter 4/4
+bar 4
+  a1: 4r 4:=B5 4:=B5 4:=B4
+  a2: 4:=F5+=F4 16:=F5 16:=G5 16:=F5 16:=B4 16:=F5 16:=G5 16:=F5 16:=B4 16:=F4 16:=G4 16:=F4 16:=B3
+  b: 16:=D3 16:=F3 *clefG2 16:=B3 16:=D4 8:=F4 8:=B4 8:=D5 8r 4r
+// b4 conf=M voice-1 beat-1 rest not printed, 8va passage written at notated pitch
+bar 5
+  a1: 4r 4r 4:=D5 4:=E5
+  a2: 4r 4:=F5+=F4 16:=D4 16:=B4 16:=C5 16:=B4 16:=E4 16:=B4 16:=C5 16:=B4
+  b: *clefF4 16:=G2 16:=B3 16:=C4 16:=B3 16:=G3 16:=B3 16:=C4 16:=B3 16:=G3 16:=B3 16:=C4 16:=B3 16:=G3 16:=B3 16:=C4 16:=B3
+// b5 conf=M
+bar 6
+  a1: 4r 4:=E6 4:=E6 4:=E5
+  a2: 4:=C6+=C5 16:=An5 16:=C6 16:=A5 16:=E5 16:=A5 16:=C6 16:=A5 16:=E5 16:=An4 16:=C5 16:=A4 16:=E4
+  b: *clefG2 16:=An3 16:=C4 16:=E4 16:=An4 8:=C5 8:=E5 8:=C6 8r 4r
+// b6 conf=H zoom-checked; voice-1 beat-1 rest not printed

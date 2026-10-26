@@ -1,0 +1,34 @@
+key 3#
+meter 6/8
+bar 20
+  a: 8:=B4L) (8:=F4 <cresc.> 8:=B4 8:=F5 8:=F5 8:=B5+=F6J)
+  b: 4.:=B3+=F3+=D3] 4r (8:=D3+=D2
+// b20 conf=M b chord stems up and down maybe two voices
+bar 21
+  a: 4:=E#5+=B5+=E#6) 8r (8:=E5L 8:=B5 8:=E6J
+  b1: 4:=C3+=C2) *clefG2 (4:=C4 4:=B4
+  b2: 4r 2:=C4[
+// b21 conf=M clef to treble in b; voice 2 rest inferred
+bar 22
+  a: 4:=G5+=D6+=A6) 8r <cresc.> (8:=En5L 8:=D5 8:=F5+=D6J
+  b1: 4:=A4) (4:=B#3 4:=A4
+  b2: 4:=C4] 2:=B#3[
+// b22 conf=M ledger notes
+bar 23
+  a: 4:=C5+=E#5+=C6) <p> 8r (8:=C5L 8:=G4 8:=G5J
+  b: 4:=G4+=C4] *clefF4 (4:=C3 4:=E#4
+// b23 conf=M top chord C6 vs D6 doubt
+bar 24
+  a: 4:=B4+=C5+=B5) 8r (8:=G4L 8:=A4 8:=B#4+=A5J
+  b: 4:=F4) (4:=C3 4:=F4
+// b24 conf=M
+bar 25
+  a: 4:=G4+=C5+=G5) <dim.> 8r (8:=G4L 8:=C4 8:=C5J
+  b1: 4r (4:=C3 4:=B3
+  b2: 4:=E#4) 2:=C3[
+// b25 conf=M voice 1 rest inferred
+bar 26
+  a: 4:=En4+=F4+=En5) 8r (8:=E4L 8:=D4 8:=F4+=D5J
+  b1: 4:=A3) (4:=B#2 4:=A3
+  b2: 4:=C3] 2:=B#2[
+// b26 conf=M

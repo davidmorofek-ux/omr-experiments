@@ -1,0 +1,10 @@
+key 2#
+meter 4/4
+bar 5
+  a: 8:=C5L 8:=B4J[ 24:=B4]L 24:=B4 24:=B-4J 24:=A4L 24:=G#4 24:=Gn4J <"cresc.-molto"> 4:=F4[ (28:=F4]L 28:=F4 28:=Fn4 28:=E4 28:=E-4 28:=D4 28:=C4J)
+  b: 20r (20:=G2L 20:=G3 20:=D4 20:=G4J) 4r 16r (16:=D2L 16:=D3 16:=A3J) 4r
+// b5 conf=L two printed 3-groups of 16ths, 7-group as 28, second bass group value guessed
+bar 6
+  a: 2:=Cn4[ 20:=C4]L 20:=C4 20:=C4 20:=C4 20:=C4J <"accelerando."> 32.:=C4L; (64:=D4 32:=C4 32:=D4) (32:=E4 32:=D4 32:=C4 32:=B3) (32:=B3 32:=D4 32:=C4 32:=B3J)
+  b: <f> 20r (20:=E1L 20:=E2 20:=Cn3 20:=A#3J) 4:=G4 4r
+// b6 conf=L unresolved-sum: first C4 head looks hollow (half), no dot; bass short a quarter

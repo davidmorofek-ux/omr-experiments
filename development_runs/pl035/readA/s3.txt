@@ -1,0 +1,26 @@
+key 2#
+meter 3/8
+bar 15
+  a: (8:=A5L^ 16:=F5 16:=D5 16:=G5 16:=E5J)
+  b: 4:=D3+=F3+=A3+=D4 8:=D3+=G3+=A3+=C4
+// b15 conf=M chord tops
+bar 16
+  a: (8:=A5L^ 16:=G5 16:=E5 16:=F5 16:=D5J)
+  b: 4:=D3+=F3+=A3+=D4 8:=D3+=F3+=A3+=D4
+// b16 conf=H
+bar 17
+  a: (16:=E5L 16:=B4J 8:=C5L 8:=A4J)
+  b: 4:=D3+=G3+=A3+=C4 8:=D3+=G3+=A3+=C4
+// b17 conf=M
+bar 18
+  a: (8.:=F5L^ 16:=D5 16:=A4 16:=F4J)
+  b: 4:=D3+=F3+=A3+=D4 8:=D3+=F3+=A3+=D4
+// b18 conf=H
+bar 19
+  a: <cresc.> (16:=B4L 16:=G4J 8:=C5L 8:=A4J)
+  b: 4:=D3+=G3+=A3+=E4 8:=D3+=G3+=A3+=E4
+// b19 conf=M
+bar 20
+  a: <dim.> (8.:=A5L^ 16:=F5 16:=D5 16:=A4J)
+  b: 4:=D3+=F3+=A3+=D4 8:=D3+=F3+=A3+=D4
+// b20 conf=H

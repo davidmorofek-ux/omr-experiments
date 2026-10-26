@@ -1,0 +1,37 @@
+key 0
+meter 2/4
+bar 1
+  a: 4:=E5 8:=C5 8:=B4
+  b: 4r q16:=E5 8:=G5+=E5 8r
+  c: 8:=C3 8:=E4+=G3 8:=C3 8:=E4+=G3
+// b1 conf=M grace and chord pitches
+bar 2
+  a: 8:=A4 8:=B4 8:=C5 16:=E5 16:=D5
+  b: 4r q16:=F5 8:=C6+=F5 8r
+  c: 8:=C3 8:=F4+=A3 8:=C3 8:=F4+=A3
+// b2 conf=M
+bar 3
+  a: 8:=C5 8:=B4 8:=A4 8:=G4
+  b: 4r q16:=F5 8:=D6+=F5 8r
+  c: 8:=C3 8:=F4+=G3 8:=C3 8:=F4+=G3
+// b3 conf=M beam count in a
+bar 4
+  a: 4:=C5 8:=G5 8:=G5
+  b: 4r q16:=E5 8:=G6+=E5 8r
+  c: 8:=C3 8:=E4+=G3 8:=C3 8:=E4+=G3
+// b4 conf=M
+bar 5
+  a: 4:=G5 8:=E5 8:=D5
+  b: 16r 16:=C5 16:=C6 16:=C5[ 8:=C5]+=C6 8r
+  c: 8:=E3 8:=G4+=C4 8:=E3 8:=B-4+=C4
+// b5 conf=M
+bar 6
+  a: 4:=C5 4:=F5
+  b: 8r 16:=C5[ 16:=C5]+=C6 8r 16:=C5[ 16:=C5]+=C6
+  c: 8:=F3 8:=A4+=C4 8:=A3 8:=F4+=C4
+// b6 conf=M
+bar 7
+  a: 8:=E5 16:=D5 16:=F5 8:=E5 8:=D5
+  b: 8r 16:=G5[ 16:=G5]+=G6 8r 16:=G5[ 16:=G5]+=G6
+  c: 8:=G3 8:=E4+=C4 8:=G3 8:=F4+=B3
+// b7 conf=M second b group cut off at tile edge
