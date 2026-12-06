@@ -1,0 +1,24 @@
+# Where every run's archive folder goes (log, costs, prompts, readings, kern, one image per system).
+# Overridden by --runs-dir or the OMR_RUNS_DIR environment variable. If this folder is not on the
+# computer (for example in a cloud session), the archive goes to ./runs next to omr.py.
+runs_dir: 'G:\My Drive\Academic\OMR Thesis\Runs'
+
+# Upload of every run's results to the git repository. After a run its archive folder is copied into
+# <repository>/<folder>/<run name>/, committed and pushed with the git program of this computer (git must be
+# installed and allowed to push to the repository; nothing is stored here).
+#   enabled      true / false. Off for one run: --no-git, or the environment variable OMR_GIT=0.
+#   repo_dir     a clone of the repository. Leave empty when this pipeline folder is inside the clone
+#                (the case after `git clone`); otherwise give the path of a clone, for example
+#                'C:\Users\me\omr-experiments'.
+#   folder       folder inside the repository that receives the runs.
+#   images       systems = the image of every system (default); all = also the full-page images; none.
+#   push         true = commit and push; false = commit only.
+#   max_file_mb  larger files are left out and named in the run's message.
+# A failed upload never fails the run; `python omr.py upload JOB` repeats it.
+git_results:
+  enabled: true
+  repo_dir: ''
+  folder: runs
+  images: systems
+  push: true
+  max_file_mb: 25

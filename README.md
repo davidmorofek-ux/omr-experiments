@@ -6,6 +6,8 @@ It contains:
 
 | Folder | What is in it |
 |---|---|
+| `omrkern-pipeline/` | The current pipeline (one command per page, default level `fable_low`: one Fable 5.2 reader per system). Install and use: `omrkern-pipeline/README.md` |
+| `runs/` | Results of runs of `omrkern-pipeline`, uploaded by the script after each run: one folder per run with `summary.md`, the kern, logs, prompts, readings and system images |
 | `general_reader/` | The general-purpose reader: handbook, runbook, code and the instructions for setting it up as a Claude project (see below) |
 | `polish_benchmark/` | Benchmark run 1 on 10 held-out pages of the Polish Scores dataset: protocol, frozen code, per-page outputs and scores, audit log, Word reports |
 | `development_runs/` | Development pages of the same dataset, used while building the pipeline (not held out) |

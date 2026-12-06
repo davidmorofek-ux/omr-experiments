@@ -1,0 +1,148 @@
+# The quality dial (redefined 2026-11-10 at David's request):
+#   basic     one reader only, no verification: a draft.
+#   good      the v3 pipeline as it was: two sonnet readers per system on image tiles (A and B), one opus
+#             verifier per system, marks, one sonnet final check per system. v3 measured 94.8% on page 4
+#             for $12.66 in 18 minutes; this preset must reproduce that.
+#   excellent good plus the measurement tools: a whole-page opus reader (route P) as a third reading, reader B
+#             on the pixel route, the page glossary, physical checks, rechecks by vote (3 votes, 2 must agree).
+#             Measured 98.5% on page 4 with P + B + opus verifiers ($25.76, 48 min).
+#   max       excellent plus a second whole-page opus reader and an opus final review.
+#   fable_low (2026-11-15) THE DEFAULT: solo with one Fable 5.2 reader at effort low (notes and marks in one pass),
+#             plus the targeted zoom step (8x on grace notes and ledger-adjacent heads). The cross-staff beam rule is in
+#             handbook/stage_briefs.yaml and applies to every level.
+#   solo      (2026-11-14) one reader per system that writes notes AND marks in one pass; no verifier, no marks
+#             stage, no final stage (7 to 8 agents per page). solo = Opus 5.5 high, solo_fable = Fable 5.2 high,
+#             solo_sonnet = Sonnet 5.5 high. Override the reader with --reader-model and --effort.
+#   solo_auto (2026-11-14) solo with a code-only router per system: clean, sparse systems to Sonnet 5.5 high,
+#             blurred or busy systems to Fable 5.2 low. No system is split, so no extra agents.
+# Experiment presets (including the old solo structure as solo_old, solo_fable_old, solo_sonnet_old) are in
+# levels_experiments.yaml; they run only when named explicitly.
+# `omr run --budget-per-bar X` picks the nearest level; `--page-readers N` splits a page reader into N blocks.
+levels:
+  basic:
+    budget_per_bar: 0.15
+    expected: about 45% on page 4 with the tile reader at medium effort (2026-11-09); one reader, no checks
+    facts_review: null
+    glossary: false
+    readers: [{effort: high, images: 6, model: sonnet, route: A, turns: 20}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 4, model: sonnet, turns: 16}
+    final: null
+  good:
+    budget_per_bar: 0.45
+    expected: v3 pipeline structure; measured 91.7% exact / 96.3% pitch on page 4, $18.76, 31 min (2026-11-10); v3 itself measured 94.8%
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 10, model: sonnet, route: A, turns: 26}, {effort: high, images: 10, model: sonnet, route: A, turns: 26}]
+    physcheck: false
+    risk_threshold: 2.0
+    verify: {effort: high, images: 5, model: opus, scope: all, turns: 25}
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+  excellent:
+    budget_per_bar: 1.0
+    expected: 98.5% measured on page 4 (2026-11-09) with the page reader, pixel reader and opus verifiers
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: {effort: high, images: 4, model: sonnet, turns: 16}
+    readers: [{effort: high, images: 35, model: opus, route: P, turns: 120}, {effort: high, images: 15, model: sonnet, route: A, turns: 24}, {effort: high, images: 10, model: sonnet, route: B, turns: 32}]
+    physcheck: true
+    risk_threshold: 2.0
+    verify: {effort: high, images: 5, model: opus, scope: all, turns: 25}
+    recheck_votes: 3
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+  max:
+    budget_per_bar: 1.8
+    expected: target 98 to 99%; 95.7% measured 2026-11-09 with a preset that has since changed
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: {effort: high, images: 4, model: opus, turns: 16}
+    readers: [{effort: high, images: 35, model: opus, route: P, turns: 120}, {effort: high, images: 35, model: opus, route: P, turns: 120}, {effort: high, images: 12, model: sonnet, route: B, turns: 36}]
+    physcheck: true
+    risk_threshold: 1.5
+    verify: {effort: high, images: 6, model: opus, scope: all, turns: 30}
+    recheck_votes: 3
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 4, model: opus, turns: 16}
+  solo:
+    budget_per_bar: 0.25
+    expected: 'one Opus 5.5 reader per system writing notes and marks in one pass; no verifier, no marks or final stage. Measured pages 1/4/6: 99.3 / 95.7 / 88.4 (93.6% pooled), $23.40, 30 min (2026-11-13)'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: claude-opus-5-5, route: A, turns: 34}]
+    reader_extra: "zoom at 8 or more (tiles or grid, one call for several bars) on every bar with a grace note or a head that touches a ledger line, and decide for each such head whether the ledger stroke runs through its centre (ON that ledger) or the head hangs below or sits above it (the next step). Write those pitches from the zoomed view."
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+  solo_sonnet:
+    budget_per_bar: 0.2
+    expected: as solo with a Sonnet 5.5 reader (high). Not yet measured with marks in the reader; old structure gave 97.7 / 75.2 / 86.0
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: sonnet, route: A, turns: 34}]
+    reader_extra: "zoom at 8 or more (tiles or grid, one call for several bars) on every bar with a grace note or a head that touches a ledger line, and decide for each such head whether the ledger stroke runs through its centre (ON that ledger) or the head hangs below or sits above it (the next step). Write those pitches from the zoomed view."
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+  solo_fable:
+    budget_per_bar: 0.4
+    expected: 'as solo with a Fable 5.2 reader (high). Measured pages 1/4/6: 99.3 / 97.5 / 92.8 (96.0% pooled), about $43, 30 min (2026-11-13)'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: claude-fable-5-2, route: A, turns: 34}]
+    reader_extra: "zoom at 8 or more (tiles or grid, one call for several bars) on every bar with a grace note or a head that touches a ledger line, and decide for each such head whether the ledger stroke runs through its centre (ON that ledger) or the head hangs below or sits above it (the next step). Write those pitches from the zoomed view."
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+  solo_auto:
+    budget_per_bar: 0.22
+    expected: "solo (marks in reader) with system-level routing: Sonnet 5.5 high for clean, sparse systems, Fable 5.2 low for the rest. Simulated on pages 1/4/6 from earlier runs: page 1 to Sonnet, pages 4 and 6 to Fable; about 0.5 points below all-Fable for $1.50 less. Not yet run as a level."
+    facts_review: {model: opus, effort: high, turns: 30, images: 10}
+    glossary: false
+    readers:
+      - {route: A, model: claude-fable-5-2, effort: low, turns: 34, images: 16}
+    router: {easy: sonnet, hard: claude-fable-5-2, max_blur: 0.42, max_small: 4.0, effort: {sonnet: high, claude-fable-5-2: low}}
+    reader_extra: "zoom at 8 or more (tiles or grid, one call for several bars) on every bar with a grace note or a head that touches a ledger line, and decide for each such head whether the ledger stroke runs through its centre (ON that ledger) or the head hangs below or sits above it (the next step). Write those pitches from the zoomed view."
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+  fable_low:
+    budget_per_bar: 0.2
+    expected: "DEFAULT (2026-11-15). One Fable 5.2 reader per system at effort low, notes and marks in one pass, tools loaded up front; no verifier, no marks or final stage (7 to 8 agents). Measured pages 1/4/6: 99.0 / 92.3 / 95.6 (95.6% pooled), $20.56, 16 min (2026-11-14)"
+    facts_review: {model: opus, effort: high, turns: 30, images: 10}
+    glossary: false
+    readers:
+      - {route: A, model: claude-fable-5-2, effort: low, turns: 34, images: 16}
+    reader_extra: "zoom at 8 or more (tiles or grid, one call for several bars) on every bar with a grace note or a head that touches a ledger line, and decide for each such head whether the ledger stroke runs through its centre (ON that ledger) or the head hangs below or sits above it (the next step). Write those pitches from the zoomed view."
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+cost_model:
+  # measured 2026-11-14 from all runs (1169 agents): average dollars per agent turn; agents use about 70% of their turn cap
+  cap_use: 0.7
+  sonnet: {per_turn: 0.019, per_image: 0}
+  opus: {per_turn: 0.037, per_image: 0}
+  fable: {per_turn: 0.095, per_image: 0}

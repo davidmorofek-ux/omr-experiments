@@ -1,0 +1,11 @@
+# python3 -m pip install -r requirements.txt
+numpy
+scipy
+opencv-python-headless
+pillow
+pyyaml
+claude-agent-sdk      # the agents; needs the Claude Code CLI on PATH: irm https://claude.ai/install.ps1 | iex (Windows) or curl -fsSL https://claude.ai/install.sh | bash
+verovio               # kern renderer for the layout images (if it will not install: python3 omr.py fallback-setup)
+editdistance          # scoring against a reference (optional)
+pytest                # python3 omr.py doctor runs the encoder tests (optional)
+pymupdf               # PDF pages (when poppler is not on PATH) and SVG to PNG for the layout images (no native cairo needed)

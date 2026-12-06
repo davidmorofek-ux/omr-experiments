@@ -3,3 +3,7 @@ __pycache__/
 ~$*
 .DS_Store
 jobs/
+omr_jobs/
+.pytest_cache/
+# local fallback of the run archive, next to omr.py; the uploaded results are in /runs
+/omrkern-pipeline/runs/
