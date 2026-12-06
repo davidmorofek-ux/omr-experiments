@@ -1,0 +1,61 @@
+# Compact rule sets inserted into the agent prompts of each stage ({RULES}). Taken from
+# music_reading_handbook_general_v3.yaml (stage_briefs) and extended for the measurement route and
+# the glossary stage. Set OMR_HANDBOOK to a full handbook file to use its stage_briefs instead.
+stage_briefs:
+  seg:
+  - Key signature, count every sharp or flat on both staves at zoom 4 or more, at the start of system 1 and after
+    every double bar. A signature printed after a double bar at a system end is the new key from the next bar on.
+  - No printed time signature, infer the meter from the clearest bar (no grace notes, no tuplets) and say inferred.
+  - Tuplets, list every beat that has three notes of equal value under one beam even when no 3 is printed (system,
+    bar, staff). These are unprinted triplets.
+  - Clef changes inside a system, give system, staff and bar.
+  glossary:
+  - Describe shapes as they print on THIS page, with measurements (px), not as they print in general.
+  - Give the one-beam thickness, the typical head height, the rest shapes (quarter, eighth, sixteenth), the grace
+    note style (slash or not, size), how ledger lines print relative to the staff spacing, and every recurring
+    beamed figure (for example 8th + 16th rest + 16th under one beam with a stub).
+  - Name the figures that are easy to confuse on this page (a stub for a head, a natural for a rest, a flat for a rest).
+  read:
+  - Never add a rest that is not printed and never drop a printed note. A bar that does not add up is re-read
+    (dots, beams, tuplets, grace notes, voices), never padded.
+  - Faint, light or hollow half notes and chords are printed notes, not show-through. Read every one.
+  - Small grace notes are notes (q8:=PITCH). A sign just left of a grace note belongs to it (often a natural); write it.
+  - Three equal notes under one beam in one beat are a triplet even without a printed 3 (eighths 12, sixteenths 24).
+    Small marks between beamed notes are accidentals when they sit right before a head at its height; rests sit in
+    the middle of the staff.
+  - Ledger notes, decide first whether a ledger line runs through the head (on a ledger) or not (in a space), then
+    count ledgers one by one from the staff. Bass, bottom line G2, first ledger below E2, second ledger C2. Treble,
+    first ledger below C4, first ledger above A5. Use the measured ledger strokes (green in grid, tagged without ~ in
+    pixdump); an extrapolated position can be half a step off.
+  - Key in force, apply the new key only from the first bar after a double bar; read accidentals before it against
+    the old key. Write only printed accidentals; the encoder applies the key.
+  - Look for an augmentation dot right of every head. In a note-rest-note figure count the rest hooks (one = eighth,
+    two = sixteenth) and the beams at each end separately.
+  - Beam count by thickness, one beam is about the page's one-beam thickness, two beams about twice; a stub at a
+    beam end is a 16th hook, not a head.
+  - "Cross-staff beams. A beam can carry heads on BOTH staves (piano). Follow every stem from the beam to its head,
+    whichever staff the head sits in; all those heads belong to that one beam group and to the voice of the staff
+    where most of the group lies. Read each head's pitch in the clef of the staff it sits in, write the whole group in
+    that one voice, and never give a head that hangs on another staff's beam to the voice of the staff it sits in.
+    Then count the group; three notes under one beam in one beat are a triplet (eighths 12), even when one of them
+    is printed on the other staff. A bar that only adds up after moving such a head to the other staff is wrong."
+  - "Every hard reading gets evidence (// bN ev: ...) and every unsettled one a doubt line with the alternative."
+  verify:
+  - Settle every A and B disagreement at zoom or on a pixel dump from the glyphs; neither reading is presumed right.
+  - Apply the read rules above again on every bar you touch (grace-note accidentals, unprinted triplets, ledger count,
+    faint half notes, key in force).
+  - Count the accidental signs printed in each bar and check the same number is written (on grace notes too).
+  - When the readers differ only in a duration (beam count, dot, flag count, hollow head) and exactly one of the two
+    readings makes every voice sum to the meter, take the summing reading unless you can point to a glyph that
+    contradicts it; a single thickness measurement is not such a glyph (engraved beams vary by 2 px). Say so in the
+    ev line. Never change pitches or add glyphs to make a sum work.
+  - A bar that still does not add up keeps its printed glyphs and is tagged conf=L unresolved-sum.
+  recheck:
+  - Use the grid crop and the pixel dump. Each head is ON a labelled line or ledger (the line runs through its
+    centre) or IN a labelled space; read the label, then check it against the neighbouring labels.
+  - Count ovals, not lines; a ledger line or a stem alone is never a head. Hollow heads in faint print count.
+  - An accidental belongs to the head immediately right of it, at that head's height, also for small grace notes.
+  marks:
+  - A tie joins two heads of the same pitch with nothing between; in a chord tie every head that has its own arc.
+  - Ties are often missed on chords held across a bar line; count arcs per bar in scan and rendering.
+  - Do not change pitches, values or rests.

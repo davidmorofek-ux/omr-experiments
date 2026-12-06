@@ -1,0 +1,364 @@
+# Experiment presets from 2026-11-09 to 2026-11-13 (see the project write-up). Run only by name: omr run ... --level NAME
+levels:
+  lean:
+    budget_per_bar: 0.3
+    expected: 90.8% exact / 93.6% pitch on page 4, $17.24, 31 min (2026-11-12)
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: sonnet, route: A, turns: 30}]
+    physcheck: false
+    risk_threshold: 1.0
+    verify: {effort: high, images: 8, model: opus, scope: all, self_read: true, turns: 30}
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+  solo_sonnet_nr:
+    budget_per_bar: 0.2
+    expected: 'experiment: as solo_sonnet but with no handbook stage rules in any prompt'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: sonnet, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+    handbook: false
+  solo_nr:
+    budget_per_bar: 0.35
+    expected: 'experiment: as solo but with no handbook stage rules in any prompt'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: claude-opus-5-5, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+    handbook: false
+  solo_fable_nr:
+    budget_per_bar: 0.4
+    expected: 'experiment: as solo_fable but with no handbook stage rules in any prompt'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: claude-fable-5-2, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+    handbook: false
+  solo_sonnet_nz:
+    budget_per_bar: 0.2
+    expected: 'experiment: as solo_sonnet but the reader has no grid, tiles or zoom tool (sheets and pixel dumps only)'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: sonnet, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+    zoom: false
+  solo_nz:
+    budget_per_bar: 0.35
+    expected: 'experiment: as solo but the reader has no grid, tiles or zoom tool (sheets and pixel dumps only)'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: claude-opus-5-5, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+    zoom: false
+  solo_fable_nz:
+    budget_per_bar: 0.4
+    expected: 'experiment: as solo_fable but the reader has no grid, tiles or zoom tool (sheets and pixel dumps only)'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: claude-fable-5-2, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+    zoom: false
+  fx_medium:
+    budget_per_bar: 0.4
+    expected: 'cost experiment: solo_fable at effort medium'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: medium, images: 16, model: claude-fable-5-2, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+  fx_onepass:
+    budget_per_bar: 0.4
+    expected: 'cost experiment: solo_fable, one writing pass, turns 16, images 10'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 10, model: claude-fable-5-2, route: A, turns: 16}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+    one_pass: true
+  fx_norules:
+    budget_per_bar: 0.4
+    expected: 'cost experiment: solo_fable without the handbook stage briefs'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: claude-fable-5-2, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+    handbook: false
+  fx_marksin:
+    budget_per_bar: 0.4
+    expected: 'cost experiment: solo_fable with marks written by the reader; no marks and no final stage'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: claude-fable-5-2, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+    marks_in_reader: true
+  sx_medium:
+    budget_per_bar: 0.2
+    expected: 'cost experiment: solo_sonnet at effort medium'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: medium, images: 16, model: sonnet, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+  sx_onepass:
+    budget_per_bar: 0.2
+    expected: 'cost experiment: solo_sonnet, one writing pass, turns 16, images 10'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 10, model: sonnet, route: A, turns: 16}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+    one_pass: true
+  sx_norules:
+    budget_per_bar: 0.2
+    expected: 'cost experiment: solo_sonnet without the handbook stage briefs'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: sonnet, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+    handbook: false
+  sx_marksin:
+    budget_per_bar: 0.2
+    expected: 'cost experiment: solo_sonnet with marks written by the reader; no marks and no final stage'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: sonnet, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+    marks_in_reader: true
+  cascade:
+    budget_per_bar: 0.35
+    expected: '2026-11-12 design: one Sonnet reader (high) per system; a Fable 5.2 verifier re-reads the low-confidence bars itself (conf=L, sum problems, doubts; risk >= 2) and settles them; systems with no such bar
+  skip the verifier'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: sonnet, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 2.0
+    verify: {effort: medium, images: 8, model: claude-fable-5-2, scope: flagged, self_read: true, turns: 30}
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+  fx_low:
+    budget_per_bar: 0.3
+    expected: 'cost experiment: solo_fable at effort low'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: low, images: 16, model: claude-fable-5-2, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+  fable:
+    budget_per_bar: 0.3
+    expected: 'combined lean Fable level (2026-11-13): one Fable 5.2 reader per system at medium effort, one pass with a 24-turn cap, marks written by the reader, no verifier, no marks or final stage; to be measured
+  on pages 1, 4, 6'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: medium, images: 12, model: claude-fable-5-2, route: A, turns: 24}]
+    one_pass: true
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+  fable_low_mk:
+    budget_per_bar: 0.25
+    expected: '2026-11-13: solo_fable at effort low with marks written by the reader; no marks and no final stage (pages 1, 4, 6)'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: low, images: 16, model: claude-fable-5-2, route: A, turns: 34}]
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+  f51_low:
+    budget_per_bar: 0.3
+    expected: '2026-11-13: solo structure with a Fable 5.1 reader at effort low (compare fx_low, Fable 5.2 low: 99.3 / 96.0 / 95.0)'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: low, images: 16, model: claude-fable-5-1, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+  f51_low_mk:
+    budget_per_bar: 0.5
+    expected: '2026-11-13: Fable 5.1 reader at effort low with marks written by the reader; no marks and no final stage (page 1)'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: low, images: 16, model: claude-fable-5-1, route: A, turns: 34}]
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+  opus_mk:
+    budget_per_bar: 0.3
+    expected: '2026-11-13: solo structure with an Opus 5.5 reader (effort high, as solo) writing the marks; no marks and no final stage (pages 1, 4, 6)'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: claude-opus-5-5, route: A, turns: 34}]
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+  opus_mk_med:
+    budget_per_bar: 0.25
+    expected: '2026-11-13: as opus_mk (Opus 5.5 solo, marks in reader, no marks or final stage) at effort medium (pages 1, 4, 6)'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: medium, images: 16, model: claude-opus-5-5, route: A, turns: 34}]
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+  solo_old:
+    budget_per_bar: 0.35
+    expected: 'OLD solo structure (separate marks and final stages), kept to reproduce 2026-11-12 runs: 90.5% exact / 91.7% pitch on page 4, $11.51, 19 min (2026-11-12); 3 bars left not summing'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: claude-opus-5-5, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+  solo_sonnet_old:
+    budget_per_bar: 0.2
+    expected: 'OLD solo structure (separate marks and final stages), kept to reproduce 2026-11-12 runs: 75.2% exact / 83.2% pitch on page 4, $7.82, 16.5 min (2026-11-12)'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: sonnet, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+  solo_fable_old:
+    budget_per_bar: 0.4
+    expected: 'OLD solo structure (separate marks and final stages), kept to reproduce 2026-11-12 runs: experiment: solo structure with a Fable 5.2 reader (34 turns, 16 images, zoom), no verifier'
+    facts_review: {effort: high, images: 10, model: opus, turns: 30}
+    glossary: false
+    readers: [{effort: high, images: 16, model: claude-fable-5-2, route: A, turns: 34}]
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: {effort: high, images: 5, model: sonnet, turns: 20}
+    final: {effort: high, images: 3, model: sonnet, turns: 14}
+  fl_dump:
+    budget_per_bar: 0.3
+    expected: "2026-11-14: solo, Fable 5.2 low, marks in reader, plus the rule: pixdump every grace note and every head touching a ledger line"
+    reader_extra: "pixdump every grace note and every head that touches a ledger line (one window per head: around=its x, half=10), and take its pitch from the row label at the head's centre: a ledger stroke through the centre means ON that ledger, the head's centre below or above the stroke means the next step. Write those pitches from the dumps."
+    facts_review: {model: opus, effort: high, turns: 30, images: 10}
+    glossary: false
+    readers:
+    - {route: A, model: claude-fable-5-2, effort: low, turns: 34, images: 16}
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
+  fl_zoom:
+    budget_per_bar: 0.3
+    expected: "2026-11-14: solo, Fable 5.2 low, marks in reader, plus the rule: zoom at 8x on every grace note and every head touching a ledger line"
+    reader_extra: "zoom at 8 or more (tiles or grid, one call for several bars) on every bar with a grace note or a head that touches a ledger line, and decide for each such head whether the ledger stroke runs through its centre (ON that ledger) or the head hangs below or sits above it (the next step). Write those pitches from the zoomed view."
+    facts_review: {model: opus, effort: high, turns: 30, images: 10}
+    glossary: false
+    readers:
+    - {route: A, model: claude-fable-5-2, effort: low, turns: 34, images: 16}
+    marks_in_reader: true
+    physcheck: false
+    risk_threshold: 99
+    verify: null
+    recheck_votes: 0
+    marks: null
+    final: null
